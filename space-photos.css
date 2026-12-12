@@ -1,0 +1,4 @@
+.space-photo{position:absolute;z-index:1;display:block;height:auto;mix-blend-mode:screen;pointer-events:none}
+.moon-photo{width:clamp(54px,12vw,154px);left:clamp(12px,12vw,210px);top:13%;opacity:.85;clip-path:circle(43% at 50% 51%);mask-image:radial-gradient(circle,#000 58%,transparent 72%)}
+.saturn-photo{width:clamp(100px,29vw,420px);right:clamp(2px,5vw,110px);top:15%;opacity:.88;mask-image:radial-gradient(ellipse,#000 44%,transparent 73%)}
+@media(max-width:700px){.moon-photo{left:2%;top:13%;width:clamp(48px,14vw,90px)}.saturn-photo{right:-2%;top:11%;width:clamp(97px,27vw,170px)}}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<!-- saved from url=(0075)https://wereldwijs-met-eduard.g-obbink.chatgpt.site/?utm_source=chatgpt.com -->
+<html lang="nl"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071b33">
+  <meta name="description" content="Ontdek landen, vlaggen en topografie met een rustige interactieve wereldbol.">
+  <title>Eduard ontdekt</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="wheel.css">
+  <link rel="stylesheet" href="space-photos.css">
+  <link rel="stylesheet" href="universe.css">
+</head>
+<body>
+  <div class="space-scene" aria-hidden="true">
+    <img class="space-photo moon-photo" src="moon-view.webp" alt="">
+    <img class="space-photo saturn-photo" src="saturn-view.webp" alt="">
+  </div>
+  <button class="saturn-trigger" type="button" aria-label="Ontdek Saturnus"></button>
+  <a class="universe-link" href="universum.html">✦ UNIVERSUM</a>
+  <dialog id="saturn-info" aria-labelledby="saturn-title">
+    <h2 id="saturn-title">Saturnus</h2>
+    <p id="saturn-fact">Saturnus is een reuzenplaneet. Zijn ringen bestaan vooral uit ontelbare stukjes ijs.</p>
+    <p id="saturn-next">Wil je net als Eduard meer weten over planeten? Klik dan op de knop rechtsonder in beeld: UNIVERSUM.</p>
+    <button id="listen-saturn" type="button">🔊 Luister</button>
+    <form method="dialog"><button>Sluiten</button></form>
+  </dialog>
+  <main class="game-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Wereldwijs met Eduard, startpagina">
+        <span class="brand-mark">W</span>
+        <span><strong>Eduard ontdekt</strong><small hidden="">met Eduard</small></span>
+      </a>
+      <button id="calmButton" class="quiet-button" type="button" aria-pressed="false">Rustige modus</button>
+    </header>
+
+    <section class="intro" aria-labelledby="pageTitle" hidden="">
+      <p class="eyebrow">Vlaggen • Landen • Topografie</p>
+      <h1 id="pageTitle">Ontdek de wereld.<br><span>Land voor land.</span></h1>
+      <p class="intro-copy">Kies een vlag. De wereldbol draait naar het land. Weet jij welk land het is?</p>
+    </section>
+
+    <section class="play-area wheel-layout" aria-label="Interactieve wereldbol">
+      <div class="globe-stage">
+        <div id="globe" class="globe globe-real learn" role="img" aria-label="Aarde vanuit de ruimte">
+          <div class="atmosphere"></div>
+          <svg class="world" viewBox="0 0 1000 500" aria-hidden="true">
+            <defs>
+              <lineargradient id="ocean" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0a7fb3"></stop><stop offset="1" stop-color="#073b75"></stop></lineargradient>
+              <lineargradient id="land" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#78b96b"></stop><stop offset="1" stop-color="#d6b66e"></stop></lineargradient>
+              <filter id="soft"><fegaussianblur stdDeviation="5"></fegaussianblur></filter>
+            </defs>
+            <rect width="1000" height="500" fill="url(#ocean)"></rect>
+            <g id="mapStrip" class="map-strip">
+              <g class="continents">
+                <path d="M80 86l77-35 77 19 41 59-21 41-47 10-18 51-38 30-45-49-33-61z"></path>
+                <path d="M218 255l50 18 24 65-19 92-36 45-27-67-18-70z"></path>
+                <path d="M425 92l45-17 42 21 24-10 33 25-16 35-48 12-33-18-40 9-27-25z"></path>
+                <path d="M475 172l68-15 44 55-4 86-47 98-44-44-18-81-32-53z"></path>
+                <path d="M535 87l92-41 141 17 111 62-30 47-83 2-38 45-81-10-47-51-65-12z"></path>
+                <path d="M790 304l79-19 65 39-22 60-74 19-53-47z"></path>
+                <path d="M938 95l26-17 20 24-25 20z"></path>
+              </g>
+              <g class="map-grid">
+                <path d="M0 125h1000M0 250h1000M0 375h1000M125 0v500M250 0v500M375 0v500M500 0v500M625 0v500M750 0v500M875 0v500"></path>
+              </g>
+              <g class="clouds" filter="url(#soft)" opacity=".8">
+                <path d="M28 105c90-54 161 30 242-14s149-23 222 10"></path>
+                <path d="M311 310c92-58 185 19 274-16s172-22 259 18"></path>
+                <path d="M660 125c60-34 140 10 227-15"></path>
+              </g>
+            </g>
+          </svg>
+          <div class="globe-grid" hidden=""></div>
+          <div class="globe-shade"></div>
+          <div id="targetPin" class="target-pin" aria-hidden="true"><span></span></div>
+        </div>
+        <p id="globeStatus" class="globe-status" aria-live="polite"></p>
+      </div>
+
+      <aside class="game-card" aria-labelledby="taskTitle"><div class="flag-wheel" aria-label="Vlaggenrad"><button class="neighbor" aria-label="Vorige vlag" style="visibility: visible;"><img alt="" src="flag-au.svg"></button><button class="active-flag" aria-label="Ontdek deze vlag" style="visibility: visible;"><img alt="" src="flag-nl.svg"></button><button class="neighbor" aria-label="Volgende vlag" style="visibility: visible;"><img alt="" src="flag-al.svg"></button></div><p>Tik op de middelste vlag</p><div class="reveal" aria-live="polite"></div><p class="country-fact" hidden=""></p><button class="replay quiet-button" type="button" aria-label="Luister opnieuw" hidden="">🔊</button></aside>
+    </section>
+
+    <footer><span>Geen tijdsdruk</span><span>Rustige stappen</span><span>Altijd opnieuw proberen</span></footer><a class="earth-credit" href="https://www.solarsystemscope.com/textures/" style="display: block; text-align: center; color: rgb(170, 192, 215); font-size: 0.8rem; margin-top: 12px;">Aardebeeld: Solar System Scope (CC BY 4.0)</a>
+  </main>
+  <script src="earth.js"></script>
+  <script src="europe.js"></script>
+  <script src="wheel.js"></script>
+  <script src="universe.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+.saturn-trigger{position:fixed;right:clamp(2px,5vw,110px);top:15%;width:clamp(100px,29vw,420px);aspect-ratio:2048/1418;z-index:2;border:0;border-radius:32%;background:transparent;cursor:pointer}
+.saturn-trigger:focus-visible{outline:2px solid #fff}
+.universe-link{position:fixed;z-index:3;right:1rem;bottom:1rem;padding:.85rem 1rem;border-radius:999px;background:#d8f6ff;color:#12243a;font-weight:800;text-decoration:none}
+body:has(.universe-link){padding-bottom:4rem}
+#saturn-info{max-width:min(420px,90vw);border:1px solid #53718b;border-radius:22px;padding:24px;color:white;background:#12243a}
+#saturn-info::backdrop{background:#030b18aa}
+#saturn-info form{display:inline}
+#saturn-info button{min-height:44px;padding:8px 14px;border:0;border-radius:10px;cursor:pointer}
+.universe-page{width:min(1020px,94%);margin:2rem auto}.universe-page a{color:inherit}.universe-page h1{font-size:clamp(2rem,7vw,4rem);margin-bottom:0}
+.planet-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:14px}
+.planet-card{display:flex;align-items:center;flex-direction:column;gap:8px;padding:12px;border:1px solid #486586;background:#091425;color:#fff;border-radius:18px;cursor:pointer;text-align:center}
+.planet-card canvas{width:min(100%,150px);height:auto}.planet-card span{line-height:1.45}.planet-card strong{font-size:1.2rem}.planet-sources{font-size:.875rem}
+@media(max-width:700px){.saturn-trigger{right:-2%;top:11%;width:clamp(97px,27vw,170px)}}
+.planet-wheel{display:grid;grid-template-columns:1fr 2.8fr 1fr;align-items:center;gap:clamp(4px,2vw,20px);max-width:780px;margin:12px auto 0;touch-action:pan-y;user-select:none}
+.planet-wheel .planet-card{display:block;width:100%;min-width:0;padding:0;border-color:transparent;background:transparent;overflow:hidden}
+.planet-wheel .planet-card canvas{display:block;width:100%;max-width:none;mix-blend-mode:screen;pointer-events:none}
+.planet-wheel .planet-neighbor{opacity:.52;filter:blur(2px);transform:scale(.88)}
+.planet-wheel .planet-card:focus-visible{outline:2px solid #ffc857;outline-offset:3px}
+.planet-story{text-align:center;min-height:140px}.planet-story h2{font-size:clamp(1.7rem,5vw,2.4rem);margin:0}.planet-story p{font-size:1.125rem;margin:.5rem auto;max-width:34rem}.planet-story button{min-height:44px}
+.solar-scene{position:relative;isolation:isolate;overflow:hidden;min-height:64svh;display:flex;flex-direction:column;justify-content:space-between;gap:12px;padding:clamp(14px,3vw,30px);border:1px solid #416080;border-radius:26px;background:radial-gradient(ellipse at 9% 47%,#322821,#0d1930 36%,#050b18 84%)}
+.solar-scene header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.solar-scene h2,.solar-scene p{margin:0}.solar-scene header button{min-height:44px}
+.solar-stars{position:absolute;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(circle at 8% 32%,#fff 0 1px,transparent 2px),radial-gradient(circle at 66% 28%,#d1e7ff 0 1px,transparent 2px),radial-gradient(circle at 81% 72%,#fff 0 1px,transparent 2px),radial-gradient(circle at 44% 17%,#fff 0 1px,transparent 2px)}
+.solar-stars i{position:absolute;top:17%;left:58%;width:40px;height:2px;background:linear-gradient(90deg,transparent,#e3f1ff);opacity:0;animation:meteoor 28s ease-out infinite}
+@keyframes meteoor{0%,90%,100%{opacity:0;transform:translate(0) rotate(-23deg)}92%{opacity:.55}96%{opacity:0;transform:translate(125px,-53px) rotate(-23deg)}}
+.solar-line{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));align-items:end;gap:8px}.solar-point{display:grid;justify-items:center;align-content:end;gap:3px;min-width:0;min-height:52px;padding:3px;color:#fff;background:transparent;border:1px solid transparent;border-radius:12px;cursor:pointer;font:inherit;font-size:.875rem}
+.solar-point:hover,.solar-point:focus-visible{border-color:#b4d7ff;background:#ffffff0b}
+.solar-point canvas,.solar-point img{display:block;width:min(100%,var(--diameter,28px));height:auto;mix-blend-mode:screen;animation:space-drift 13s ease-in-out infinite alternate}.solar-moon img{border-radius:50%}.solar-point:nth-child(even) canvas{animation-delay:-4s}
+@keyframes space-drift{from{transform:translateY(-3px)}to{transform:translateY(3px)}}
+.solar-story{min-height:112px;display:grid;gap:6px;justify-items:start;max-width:65ch}.solar-story strong{font-size:1.35rem}.solar-story button{min-height:44px}.solar-scene small{color:#c6d6ef}
+@media(max-width:720px){.solar-line{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.solar-point canvas,.solar-point img,.solar-stars i{animation:none}}
+.open-universe{background:#050a16}
+.open-universe .universe-page{width:min(1440px,100%);margin:0 auto;padding:24px clamp(14px,4vw,48px)}
+.open-universe .solar-scene{border:0;border-radius:0;min-height:0;padding:16px 0 32px;background:transparent;overflow:clip}
+.open-universe .solar-stars{background:radial-gradient(ellipse at 38% 42%,#113d63a0,transparent 58%),radial-gradient(ellipse at 74% 62%,#25224a9c,transparent 52%),radial-gradient(ellipse at 12% 53%,#50301585,transparent 36%);mask-image:linear-gradient(transparent,#000 12%,#000 85%,transparent)}
+.open-universe .solar-stars::before,.open-universe .solar-stars::after{content:"";position:absolute;inset:0;background-image:radial-gradient(circle,#d2e6ff80 0 1px,transparent 1.5px),radial-gradient(circle,#c1ddff60 0 .65px,transparent 1.2px);background-size:133px 97px,89px 127px;background-position:12px 19px,36px 71px}
+.open-universe .solar-stars::after{background:radial-gradient(circle at 62% 24%,#eff6ff 0 1px,transparent 5px),radial-gradient(circle at 83% 50%,#9fcbff 0 1px,transparent 4px);animation:far-stars 19s ease-in-out infinite}
+@keyframes far-stars{0%,55%,72%,100%{opacity:.08}64%{opacity:.8}}
+.open-universe .solar-stars i{height:1px;width:24px;animation-duration:34s}
+.open-universe .solar-line{display:block;position:relative;min-height:clamp(340px,59svh,650px)}
+.open-universe .solar-point{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);width:clamp(44px,var(--width),var(--max));min-height:44px;padding:0;gap:0;isolation:isolate}
+.open-universe .solar-point canvas,.open-universe .solar-point img{width:100%;animation:scene-float var(--speed,17s) ease-in-out infinite alternate;animation-delay:var(--delay,0s)}
+.open-universe .solar-point span{font-size:clamp(.65rem,1.3vw,.9rem);text-shadow:0 1px 5px #000;white-space:nowrap}
+.open-universe .solar-point:hover,.open-universe .solar-point:focus-visible{background:transparent}
+@keyframes scene-float{from{transform:translate(-3px,-6px) rotate(-2deg)}to{transform:translate(5px,7px) rotate(2deg)}}
+.solar-point[data-planet=sun]{--x:13%;--y:56%;--width:27%;--max:335px;--speed:24s;filter:drop-shadow(0 0 22px #ffc14c66)}
+.solar-point[data-planet=mercury]{--x:30%;--y:71%;--width:6%;--max:78px;--delay:-3s}
+.solar-point[data-planet=venus]{--x:39%;--y:50%;--width:10%;--max:126px;--delay:-7s}
+.solar-point[data-planet=earth]{--x:49%;--y:64%;--width:10%;--max:130px;--delay:-2s}
+.solar-point[data-planet=mars]{--x:57%;--y:40%;--width:7%;--max:86px;--delay:-8s}
+.solar-point[data-planet=jupiter]{--x:69%;--y:60%;--width:17%;--max:225px;--speed:22s}
+.solar-point[data-planet=saturn]{--x:81%;--y:32%;--width:20%;--max:245px;--delay:-6s}
+.solar-point[data-planet=uranus]{--x:85%;--y:73%;--width:9%;--max:105px;--delay:-4s}
+.solar-point[data-planet=neptune]{--x:94%;--y:53%;--width:9%;--max:105px;--delay:-11s}
+.open-universe .solar-moon{--x:52%;--y:82%;--width:4%;--max:50px}
+.open-universe .solar-story{margin:0 auto 10px;width:min(100%,65ch);min-height:0;text-align:center;justify-items:center}
+.open-universe .solar-scene small{text-align:center}
+@media(max-width:600px){.open-universe .solar-line{min-height:360px}.solar-point[data-planet=sun]{--x:16%;--y:53%;--width:32%}.solar-point[data-planet=mercury]{--x:28%;--y:78%}.solar-point[data-planet=venus]{--x:35%;--y:31%}.solar-point[data-planet=earth]{--x:44%;--y:60%;--width:13%}.open-universe .solar-moon{--x:48%;--y:86%}.solar-point[data-planet=mars]{--x:54%;--y:19%}.solar-point[data-planet=jupiter]{--x:65%;--y:49%;--width:21%}.solar-point[data-planet=saturn]{--x:83%;--y:21%;--width:29%}.solar-point[data-planet=uranus]{--x:72%;--y:79%}.solar-point[data-planet=neptune]{--x:91%;--y:62%}}
+@media(prefers-reduced-motion:reduce){.open-universe .solar-point canvas,.open-universe .solar-point img,.open-universe .solar-stars::after{animation:none}}
+.open-universe .solar-point span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.open-universe .solar-story:not([open]){display:none}
+.open-universe .solar-story[open]{width:min(510px,92vw);max-height:88svh;margin:auto;padding:20px;box-sizing:border-box;border:1px solid #536e94;border-radius:22px;background:#0a1427;color:#fff;gap:12px}
+.solar-story::backdrop{background:#030611d9}
+#solar-reveal{display:grid;place-items:center;background:transparent;color:inherit;border:0;border-radius:16px;width:min(100%,290px);padding:0;cursor:pointer}
+#solar-reveal canvas,#solar-reveal img{width:100%;height:auto;max-height:38svh;object-fit:contain;display:block}
+#solar-reveal img{clip-path:circle(43% at 50% 51%)}#solar-reveal:disabled{cursor:default}
+.solar-story [hidden]{display:none}
+.open-universe .universe-page{display:flex;flex-direction:column;align-items:stretch;min-height:100svh;box-sizing:border-box;padding:12px clamp(14px,4vw,48px)}
+.open-universe .universe-page>a{align-self:flex-start;text-decoration:none}
+.open-universe .universe-page h1{font-size:clamp(1.7rem,5vh,3rem);margin:8px 0 0}
+.open-universe .solar-scene{flex:1;padding:8px 0;gap:6px}
+.open-universe .solar-line{flex:1;min-height:clamp(210px,48svh,650px)}
+.planet-drawer>summary{cursor:pointer;width:max-content;padding:10px 16px;border:1px solid #536e94;border-radius:20px;margin:6px auto 0}
+.open-universe .solar-stars i{top:19%;left:12%;width:clamp(44px,9vw,108px);height:3px;background:linear-gradient(90deg,transparent,#9bcfff 75%,#fff);border-radius:100%;filter:drop-shadow(0 0 5px #87bfff);animation:meteor-right 24s linear infinite}
+.open-universe .solar-stars i+i{top:51%;left:78%;animation:meteor-left 24s linear infinite}
+@keyframes meteor-right{0%,9%,16%,100%{opacity:0}9%{transform:translate(0) rotate(23deg)}11%{opacity:.95}16%,100%{transform:translate(31vw,13vw) rotate(23deg)}}
+@keyframes meteor-left{0%,59%,66%,100%{opacity:0}59%{transform:translate(0) rotate(151deg)}61%{opacity:.95}66%,100%{transform:translate(-27vw,15vw) rotate(151deg)}}
+.open-universe .solar-point[data-planet=sun] canvas{animation:solar-warmth 16s ease-in-out infinite alternate}
+@keyframes solar-warmth{from{transform:rotate(-5deg) scale(.98);filter:brightness(.95)}to{transform:rotate(5deg) scale(1.045);filter:brightness(1.09)}}
+@media(prefers-reduced-motion:reduce){.open-universe .solar-point[data-planet=sun] canvas,.open-universe .solar-stars i{animation:none}}

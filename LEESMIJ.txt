@@ -1,0 +1,1 @@
+Open deze map in VS Code en start een lokale webserver (bijv. Live Server). Beide paginas zijn gekoppeld. Ontbrekende originele beelden: earth-day.jpg, sun-warm.webp, planet-mercury.jpg, planet-venus_atmosphere.jpg, planet-mars.jpg, planet-jupiter.jpg, planet-uranus.jpg, planet-neptune.jpg en diverse flag-*.svg. Nog niet gepubliceerd of getest op tablet.

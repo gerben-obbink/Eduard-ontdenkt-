@@ -88,7 +88,7 @@ function say(text){
   currentUtterance.onerror=e=>console.warn('Spraak:',e.error);
   synth.speak(currentUtterance);
 }
-function speak(){
+function speakCountry(){
   const [name,,,where,fact]=items[index];
   say(['Dit is de vlag van '+name+'.',where,fact].filter(Boolean).join(' '));
 }
@@ -100,11 +100,11 @@ buttons[1].onclick=()=>{
   nameBox.textContent=name; revealed=true; replay.hidden=!( 'speechSynthesis' in window);
   factBox.textContent=items[index][4];
   factBox.hidden=false;
-  speak();
+  speakCountry();
   window.focusEarth?.(lat,lon,name,false,regions[region]?.[2]??1);
   document.querySelector('#globeStatus').textContent='';
 };
-replay.onclick=()=>{if(revealed)speak()};
+replay.onclick=()=>{if(revealed)speakCountry()};
 wheel.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();move(e.key==='ArrowRight'?1:-1);buttons[1].focus()}});
 wheel.addEventListener('pointerdown',e=>{startX=e.clientX;startY=e.clientY});
 wheel.addEventListener('pointercancel',()=>startX=undefined);

@@ -1,5 +1,10 @@
 {
-  function speak(text){
+  function speak(text, audioKey){
+    if(audioKey&&window.EduardAudio){
+      window.EduardAudio.play(audioKey,text);
+      return;
+    }
+    window.EduardAudio?.stop();
     if(!('speechSynthesis' in window))return;
     speechSynthesis.cancel();
     const voice=new SpeechSynthesisUtterance(text);
@@ -8,10 +13,10 @@
   }
   const dialog=document.querySelector('#saturn-info');
   if(dialog){
-    const tell=()=>speak(['Saturnus.',document.querySelector('#saturn-fact').textContent,document.querySelector('#saturn-next').textContent].join(' '));
+    const tell=()=>speak(['Saturnus.',document.querySelector('#saturn-fact').textContent,document.querySelector('#saturn-next').textContent].join(' '),'planet:Saturnus-dialog');
     document.querySelector('.saturn-trigger').onclick=()=>{dialog.showModal();tell()};
     document.querySelector('#listen-saturn').onclick=tell;
-    dialog.addEventListener('close',()=>window.speechSynthesis?.cancel());
+    dialog.addEventListener('close',()=>window.EduardAudio?.stop());
   }
   const grid=document.querySelector('#planet-grid');
   if(grid){
@@ -45,10 +50,11 @@
       '', '', '', ''
     ];
     const solar=document.querySelector('#solar-line'), solarName=document.querySelector('#solar-name'), solarFact=document.querySelector('#solar-fact');
-    let solarSpeech=solarFact.textContent;
+    let solarSpeech=solarFact.textContent, solarAudioKey;
     const solarListen=document.querySelector('#solar-listen');
     const story=document.querySelector('#solar-story'), answer=document.querySelector('#solar-reveal'), hint=document.querySelector('#solar-hint');
-    function guess(image,name,fact,spoken){
+    function guess(image,name,fact,spoken,audioKey){
+      window.EduardAudio?.stop();
       window.speechSynthesis?.cancel();
       answer.replaceChildren(image);
       answer.disabled=false;
@@ -56,27 +62,27 @@
       solarListen.hidden=true;hint.hidden=false;
       answer.onclick=()=>{
         answer.disabled=true;hint.hidden=true;
-        solarName.textContent=name;solarFact.textContent=fact;solarSpeech=spoken;
-        solarListen.hidden=!('speechSynthesis' in window);
+        solarName.textContent=name;solarFact.textContent=fact;solarSpeech=spoken;solarAudioKey=audioKey;
+        solarListen.hidden=!window.EduardAudio&&!('speechSynthesis' in window);
         if(!solarListen.hidden)solarListen.focus();else story.querySelector('form button').focus();
-        speak(spoken);
+        speak(spoken,audioKey);
       };
       story.showModal();answer.focus();
     }
-    story.addEventListener('close',()=>window.speechSynthesis?.cancel());
-    solarListen.hidden=!('speechSynthesis' in window);
-    solarListen.onclick=()=>speak(solarSpeech);
+    story.addEventListener('close',()=>window.EduardAudio?.stop());
+    solarListen.hidden=!window.EduardAudio&&!('speechSynthesis' in window);
+    solarListen.onclick=()=>speak(solarSpeech,solarAudioKey);
     const nameTag=document.querySelector('#planet-name'), factTag=document.querySelector('#planet-fact'), listen=document.querySelector('#planet-listen');
     const cards=[];
     function tell(){
       const [name,,fact]=worlds[active];
-      speak(intro(name)+' '+details(active));
+      speak(intro(name)+' '+details(active),'planet:'+name);
     }
     function intro(name){return 'Dit is '+(['Zon','Aarde'].includes(name)?'de '+name.toLowerCase():name)+'.'}
     function details(idx){return [worlds[idx][2],sizes[idx],light[idx]?'Zelfs het licht van de zon doet er ongeveer '+light[idx]+' over om hier te komen.':'',travel[idx]].filter(Boolean).join(' ')}
     function reveal(){
       nameTag.textContent=worlds[active][0];factTag.textContent=details(active);revealed=true;
-      listen.hidden=!('speechSynthesis' in window);
+      listen.hidden=!window.EduardAudio&&!('speechSynthesis' in window);
     }
     function render(){
       [-1,0,1].forEach((step,i)=>{
@@ -88,6 +94,7 @@
       while(grid.children.length>3)grid.firstElementChild.remove();
     }
     function move(step,focus=false){
+      window.EduardAudio?.stop();
       window.speechSynthesis?.cancel();
       active=(active+step+worlds.length)%worlds.length; revealed=false;
       nameTag.textContent=factTag.textContent='';listen.hidden=true;render();
@@ -107,7 +114,7 @@
         if(!img.complete||!img.naturalWidth)return;
         const portrait=document.createElement('canvas');portrait.width=portrait.height=360;
         portrait.getContext('2d').drawImage(canvas,0,0);
-        guess(portrait,name,details(idx),intro(name)+' '+details(idx));
+        guess(portrait,name,details(idx),intro(name)+' '+details(idx),'planet:'+name);
       };
       card.onclick=e=>{
         if(e.detail&&performance.now()<suppressUntil)return;
@@ -170,7 +177,7 @@
         moon.innerHTML='<img src="moon-view.webp" alt=""><span>Maan</span>';
         moon.onclick=()=>{
           const fact='De maan is van steen en iets meer dan een kwart zo groot als de aarde. Apollo 8 deed ongeveer drie dagen over de reis van een baan rond de aarde naar een baan rond de maan.';
-          guess(moon.querySelector('img').cloneNode(),'Maan',fact,'Dit is de maan. '+fact);
+          guess(moon.querySelector('img').cloneNode(),'Maan',fact,'Dit is de maan. '+fact,'planet:Maan');
         };
         solar.append(moon);
       }
@@ -189,6 +196,6 @@
       e.preventDefault();if(performance.now()-lastWheel<280)return;
       lastWheel=performance.now();move((e.deltaX||e.deltaY)>0?1:-1);
     },{passive:false});
-    window.addEventListener('pagehide',()=>window.speechSynthesis?.cancel());
+    window.addEventListener('pagehide',()=>window.EduardAudio?.stop());
   }
 }

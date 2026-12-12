@@ -70,6 +70,7 @@ function move(by){
   const view=regions[region];
   if(view)window.focusEarth(view[0],view[1],region,true,view[2]);
   else window.resumeEarth();
+  window.EduardAudio?.stop();
   if('speechSynthesis' in window) speechSynthesis.cancel();
   index=wrap(index+by); revealed=false; nameBox.textContent=''; factBox.hidden=true; replay.hidden=true; render();
 }
@@ -77,6 +78,7 @@ let currentUtterance;
 function say(text){
   if(!window.speechSynthesis||!window.SpeechSynthesisUtterance)return;
   const synth=window.speechSynthesis;
+  window.EduardAudio?.stop();
   if(synth.speaking||synth.pending)synth.cancel();
   if(synth.paused)synth.resume();
   const voices=synth.getVoices();
@@ -90,14 +92,15 @@ function say(text){
 }
 function speakCountry(){
   const [name,,,where,fact]=items[index];
-  say(['Dit is de vlag van '+name+'.',where,fact].filter(Boolean).join(' '));
+  const story=['Dit is de vlag van '+name+'.',where,fact].filter(Boolean).join(' ');
+  window.EduardAudio?.play('country:'+name,story);
 }
 buttons[0].onclick=()=>move(-1);
 buttons[2].onclick=()=>move(1);
 buttons[1].onclick=()=>{
   if(performance.now()-swipedAt<350)return;
   const [name,lat,lon]=items[index];
-  nameBox.textContent=name; revealed=true; replay.hidden=!( 'speechSynthesis' in window);
+  nameBox.textContent=name; revealed=true; replay.hidden=!window.EduardAudio&&!('speechSynthesis' in window);
   factBox.textContent=items[index][4];
   factBox.hidden=false;
   speakCountry();

@@ -1,1 +1,14 @@
 Open deze map in VS Code en start een lokale webserver (bijv. Live Server). Beide paginas zijn gekoppeld. Ontbrekende originele beelden: earth-day.jpg, sun-warm.webp, planet-mercury.jpg, planet-venus_atmosphere.jpg, planet-mars.jpg, planet-jupiter.jpg, planet-uranus.jpg, planet-neptune.jpg en diverse flag-*.svg. Nog niet gepubliceerd of getest op tablet.
+
+Nederlandse audio
+- De lokale MP3-bestanden staan in audio/ en worden afgespeeld zonder Google Cloud-verbinding.
+- Bekijk eerst de kostenraming en controleer welke clips ontbreken of gewijzigd zijn: .local\python\python.exe tools\generate-audio.py
+- Genereer alleen die clips: .local\python\python.exe tools\generate-audio.py --generate
+- De generator gebruikt Application Default Credentials en stopt boven de ingestelde kostengrens.
+- Persoonlijke oorspronkelijke verhalen staan lokaal in .local\personal-country-stories.json. Deze map wordt door Git genegeerd; de generator verstuurt of publiceert die teksten niet.
+
+Goedgekeurde bedieningsafspraken voor audio
+- Een verhaal start alleen na een bewuste tik op de geselecteerde vlag of planeet.
+- Bij het kiezen van een andere vlag of planeet stopt lopende audio direct; selectie alleen start geen nieuw verhaal.
+- De vaste stemtoewijzing staat in audio/manifest.json. Toekomstige uitbreidingen behouden deze bediening en toewijzing.
+- Wijzig de bediening, animaties of vormgeving alleen na een afzonderlijk verzoek.

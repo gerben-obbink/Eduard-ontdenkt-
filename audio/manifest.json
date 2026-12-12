@@ -1,0 +1,664 @@
+{
+  "entries": [
+    {
+      "key": "country:Nederland",
+      "name": "Nederland",
+      "text": "Dit is de vlag van Nederland. Nederland staat bekend om tulpen, molens en gezellige feesten.",
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-nederland.mp3",
+      "sha256": "adf15545a5444c475f4fb8d6f2d03be9cb8694a0812583aa0ba5e22cc57f7d6c"
+    },
+    {
+      "key": "country:Albanië",
+      "name": "Albanië",
+      "text": "Dit is de vlag van Albanië. In Albanië kun je ’s morgens tussen hoge bergen wandelen en ’s middags aan de blauwe zee zwemmen!",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-albanie.mp3",
+      "sha256": "a8eb8dc60b04b75e6ac7c267e04e8d8e993a3d95e2d8c90a30c7b9ba9e576621"
+    },
+    {
+      "key": "country:Andorra",
+      "name": "Andorra",
+      "text": "Dit is de vlag van Andorra. Andorra is een piepklein land hoog in de Pyreneeën. In de winter kun je er heerlijk skiën!",
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-andorra.mp3",
+      "sha256": "8c77be60e6999b1c705b6ed23a0e15d12a1c159af232d7d362a7f2cd9a1f2bd4"
+    },
+    {
+      "key": "country:België",
+      "name": "België",
+      "text": "Dit is de vlag van België. Hou jij van chocolade, wafels en frietjes? Dan is België echt iets voor jou!",
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-belgie.mp3",
+      "sha256": "a95cf248d555c249cf78011a320092dfdd1b397d4cacf697ae78f5592fdcf26c"
+    },
+    {
+      "key": "country:Bosnië en Herzegovina",
+      "name": "Bosnië en Herzegovina",
+      "text": "Dit is de vlag van Bosnië en Herzegovina. In Bosnië en Herzegovina ligt een prachtige oude brug in Mostar. Durf jij van die hoge brug in het water te springen? Kijk liever hoe ervaren duikers dat doen!",
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-bosnie-en-herzegovina.mp3",
+      "sha256": "4626ec5bd365d6bb6fe6565a05c8ca8cb2c903bb47992ad64f8f16f8853a6259"
+    },
+    {
+      "key": "country:Bulgarije",
+      "name": "Bulgarije",
+      "text": "Dit is de vlag van Bulgarije. In Bulgarije groeien zoveel rozen dat een hele vallei ernaar is vernoemd. Kun jij je voorstellen hoe lekker dat ruikt?",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-bulgarije.mp3",
+      "sha256": "9e62c7c29ac11e704f80a1b4288b1b9ed8c3f3187020cb0c01a6ea4b180ec5ca"
+    },
+    {
+      "key": "country:Belarus",
+      "name": "Belarus",
+      "text": "Dit is de vlag van Belarus. In Belarus leven grote Europese bizons in een eeuwenoud bos. Die zijn een stuk groter dan een hond!",
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-belarus.mp3",
+      "sha256": "d7c4c3aa8d25e0bf7370b047c7bf6c827e1832e80bd41d2339d24c37ebca4146"
+    },
+    {
+      "key": "country:Denemarken",
+      "name": "Denemarken",
+      "text": "Dit is de vlag van Denemarken. Wist je dat LEGO in Denemarken is bedacht? Met die kleine steentjes kun je een hele wereld bouwen!",
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-denemarken.mp3",
+      "sha256": "eafe1c0703766448d354d7e2f731eae54c96d8fe29b4e98b46b2eca39e62ccae"
+    },
+    {
+      "key": "country:Duitsland",
+      "name": "Duitsland",
+      "text": "Dit is de vlag van Duitsland. Duitsland is het land van sprookjeskastelen en de lekkerste pretzels. Sommige kastelen staan hoog boven op een berg!",
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-duitsland.mp3",
+      "sha256": "613f239d7d8b38f2f6a0a306d6345f1f4ab1b6341f83f6e294e6c6ced6545f0b"
+    },
+    {
+      "key": "country:Estland",
+      "name": "Estland",
+      "text": "Dit is de vlag van Estland. Estland heeft meer dan duizend eilanden. Stel je voor dat je die allemaal met een boot zou bezoeken!",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-estland.mp3",
+      "sha256": "9b0e1bff585f8d933ea4e10d9844c1cb7df0d0c0dd91b73bccc3261ea090aa0b"
+    },
+    {
+      "key": "country:Finland",
+      "name": "Finland",
+      "text": "Dit is de vlag van Finland. Finland heeft duizenden meren en enorme bossen. In het noorden kun je soms het dansende noorderlicht zien!",
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-finland.mp3",
+      "sha256": "3c1380b16c8c42414ba8fd0442f526611e4f80cdda9a87946e63eac2e4aea888"
+    },
+    {
+      "key": "country:Frankrijk",
+      "name": "Frankrijk",
+      "text": "Dit is de vlag van Frankrijk. Bonjour! In Frankrijk staat de Eiffeltoren en eten mensen graag croissants. Een toren zo hoog als deze zie je niet iedere dag!",
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-frankrijk.mp3",
+      "sha256": "04c67350dcc8396fc291a504c6324cdcc0aab33dc2c8df6119fc662f89963889"
+    },
+    {
+      "key": "country:Griekenland",
+      "name": "Griekenland",
+      "text": "Dit is de vlag van Griekenland. In Griekenland vind je blauwe zee, witte huisjes en heel veel eilanden. De Olympische Spelen zijn hier lang geleden ontstaan!",
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-griekenland.mp3",
+      "sha256": "c24f282c22bc285ce740c564996285467753af02988e7a964d0fe90c4e738010"
+    },
+    {
+      "key": "country:Hongarije",
+      "name": "Hongarije",
+      "text": "Dit is de vlag van Hongarije. In Hongarije stroomt de Donau dwars door Boedapest. Je kunt er zelfs zwemmen in heerlijk warm bronwater!",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-hongarije.mp3",
+      "sha256": "f5ad5d12d88d682b83dbb4e967bc367ab3614da1b57f1201be2b7ac353bbdfa2"
+    },
+    {
+      "key": "country:Ierland",
+      "name": "Ierland",
+      "text": "Dit is de vlag van Ierland. Ierland wordt het groene eiland genoemd. Je vindt er groene heuvels, muziek en verhalen over kleine kabouters!",
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-ierland.mp3",
+      "sha256": "f341a2272222a7a933adc7b425c1da4a2ce5d838466afd31c83a60773e2bf554"
+    },
+    {
+      "key": "country:IJsland",
+      "name": "IJsland",
+      "text": "Dit is de vlag van IJsland. In IJsland spuit heet water soms zomaar uit de grond omhoog. Zo’n natuurlijke fontein heet een geiser!",
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-ijsland.mp3",
+      "sha256": "625d8cbdc71bab45d71de95875fe844ee9b603ada5b3e5bdcacf5ba45b55be63"
+    },
+    {
+      "key": "country:Italië",
+      "name": "Italië",
+      "text": "Dit is de vlag van Italië. Pizza, pasta en heerlijk ijs komen uit Italië. En daar staat ook een beroemde toren die helemaal scheef staat!",
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-italie.mp3",
+      "sha256": "5a765c5980831eaa665bc23150ef5e84bc5dc6428af9b2af523eafc81fb25d30"
+    },
+    {
+      "key": "country:Kroatië",
+      "name": "Kroatië",
+      "text": "Dit is de vlag van Kroatië. Kroatië heeft een prachtige kust met meer dan duizend eilanden en eilandjes. Pak je zwembroek maar!",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-kroatie.mp3",
+      "sha256": "484de941f179c4342bdd6b39bede1da71aa60660c64359c5140dbff5d68c7767"
+    },
+    {
+      "key": "country:Letland",
+      "name": "Letland",
+      "text": "Dit is de vlag van Letland. In Letland kun je lange wandelingen maken over zandstranden en door groene bossen. Misschien vind je wel een stukje barnsteen!",
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-letland.mp3",
+      "sha256": "ccf543628b691e25efb61f1607445707603365c43c841937d9d16af0421d9e69"
+    },
+    {
+      "key": "country:Liechtenstein",
+      "name": "Liechtenstein",
+      "text": "Dit is de vlag van Liechtenstein. Liechtenstein is zo klein dat het tussen twee andere kleine en grote berglanden past. Hoog boven de hoofdstad staat een echt kasteel!",
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-liechtenstein.mp3",
+      "sha256": "98d095c3ed204b09d28dc2a22ff56319eb4be565f4276c7d85da1a9e10ba8ca6"
+    },
+    {
+      "key": "country:Litouwen",
+      "name": "Litouwen",
+      "text": "Dit is de vlag van Litouwen. In Litouwen liggen enorme zandduinen aan zee. Het lijkt soms wel een kleine woestijn naast het water!",
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-litouwen.mp3",
+      "sha256": "e51a8a1ac88b3d221269bf3438de1a8b6f3b7654d6436c0f1ab301c499c68ce4"
+    },
+    {
+      "key": "country:Luxemburg",
+      "name": "Luxemburg",
+      "text": "Dit is de vlag van Luxemburg. Luxemburg is een klein land met kastelen, bruggen en diepe valleien. De hoofdstad ligt deels boven op rotsen!",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-luxemburg.mp3",
+      "sha256": "721bd8b4b4c22f36fe44a81efd104ae58322eb5bed22f9b05612bcab21801a0b"
+    },
+    {
+      "key": "country:Malta",
+      "name": "Malta",
+      "text": "Dit is de vlag van Malta. Malta is een zonnig eiland met tempels die ouder zijn dan de Egyptische piramides. Wat een oude stenen!",
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-malta.mp3",
+      "sha256": "9023cab42df8412401e0a556931150199961f0e1455dffd83657650b38ef80de"
+    },
+    {
+      "key": "country:Moldavië",
+      "name": "Moldavië",
+      "text": "Dit is de vlag van Moldavië. In Moldavië groeien veel druiven op groene heuvels. Je kunt er heerlijke druivensap maken!",
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-moldavie.mp3",
+      "sha256": "7cd8a11540303427e49fc36aedf5482d95186566da837a8bb6c293b638c83fed"
+    },
+    {
+      "key": "country:Monaco",
+      "name": "Monaco",
+      "text": "Dit is de vlag van Monaco. Monaco is een heel klein land aan de blauwe Middellandse Zee. Er rijden zelfs Formule 1-auto’s door de straten tijdens een race!",
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-monaco.mp3",
+      "sha256": "31e31a1ce0c6784f2dcf0c59495b58759cd943a5749c16d6a1162af700052f01"
+    },
+    {
+      "key": "country:Montenegro",
+      "name": "Montenegro",
+      "text": "Dit is de vlag van Montenegro. In Montenegro liggen hoge bergen vlak naast de zee. De baai van Kotor lijkt wel een landschap uit een sprookje!",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-montenegro.mp3",
+      "sha256": "5c013bab92e0702ccbf7928bc1a1a1414f3068034e2b9766849548815080d37e"
+    },
+    {
+      "key": "country:Noord-Macedonië",
+      "name": "Noord-Macedonië",
+      "text": "Dit is de vlag van Noord-Macedonië. In Noord-Macedonië ligt het prachtige Meer van Ohrid. Het is een van de oudste meren van Europa!",
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-noord-macedonie.mp3",
+      "sha256": "a5d3408bf493ce617e0a6bbd6a85c08e651c9c738c038ad4a42547f6e687c01d"
+    },
+    {
+      "key": "country:Noorwegen",
+      "name": "Noorwegen",
+      "text": "Dit is de vlag van Noorwegen. In Noorwegen stroomt de zee diep tussen hoge bergen. Dat noemen we fjorden. In het noorden kun je soms het noorderlicht zien!",
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-noorwegen.mp3",
+      "sha256": "20ea4619be73efd6883331aabe9f83db5ddbe89fe34547877a1845f22ae0474e"
+    },
+    {
+      "key": "country:Oekraïne",
+      "name": "Oekraïne",
+      "text": "Dit is de vlag van Oekraïne. In Oekraïne groeien prachtige gele zonnebloemen. De blauwe en gele vlag doet denken aan een blauwe lucht boven een geel veld!",
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-oekraine.mp3",
+      "sha256": "ca87715a463098a33d7e94b8ceb335b24f34aad0fd7c7ff49c676a2affbbc5fa"
+    },
+    {
+      "key": "country:Oostenrijk",
+      "name": "Oostenrijk",
+      "text": "Dit is de vlag van Oostenrijk. In Oostenrijk kun je in de winter skiën en in de zomer door de Alpen wandelen. En in Salzburg werd Mozart geboren!",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-oostenrijk.mp3",
+      "sha256": "e2368f15030300d9a8bc77a847fae350c0b2b222ff704454c262bb466aec322e"
+    },
+    {
+      "key": "country:Polen",
+      "name": "Polen",
+      "text": "Dit is de vlag van Polen. In Polen ligt de stad Krakau, waar een legende vertelt over een draak die onder een kasteel woonde!",
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-polen.mp3",
+      "sha256": "327b3267e0df9194c032c5e487b2ffd5f45543a03c238dad998a80abf89aef47"
+    },
+    {
+      "key": "country:Portugal",
+      "name": "Portugal",
+      "text": "Dit is de vlag van Portugal. In Portugal vind je mooie gekleurde tegels, grote golven en lekkere kleine gebakjes. Surfers komen er graag!",
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-portugal.mp3",
+      "sha256": "0e3046893539ebf6be5e94f326fb72a7c0a00f60e77df2edc56540fe27a1f690"
+    },
+    {
+      "key": "country:Roemenië",
+      "name": "Roemenië",
+      "text": "Dit is de vlag van Roemenië. In Roemenië liggen de Karpaten. In die grote bossen leven echte bruine beren!",
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-roemenie.mp3",
+      "sha256": "0d3fa51323c807efa630803c0d6740d283a3a411e2ebd911076d9a70b96ea01c"
+    },
+    {
+      "key": "country:Rusland",
+      "name": "Rusland",
+      "text": "Dit is de vlag van Rusland. Rusland is het grootste land ter wereld. Het ligt in Europa én Azië. In Moskou staan gebouwen met bijzondere kleurrijke koepels!",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-rusland.mp3",
+      "sha256": "9f764aacbd1f8b16ac19a74e60b643dd301cf2b3b15430b8c56d0712386ed454"
+    },
+    {
+      "key": "country:San Marino",
+      "name": "San Marino",
+      "text": "Dit is de vlag van San Marino. San Marino is een piepklein land op een berg, helemaal omringd door Italië. Er staan drie beroemde oude torens!",
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-san-marino.mp3",
+      "sha256": "93c77ae7bb8a488c14842896b55b367cb6624aa6e69714b5698a023ebaf40b2d"
+    },
+    {
+      "key": "country:Servië",
+      "name": "Servië",
+      "text": "Dit is de vlag van Servië. In Servië komen twee grote rivieren samen in Belgrado. Nikola Tesla, de uitvinder, had Servische ouders!",
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-servie.mp3",
+      "sha256": "e3ba838c1bd704886f8460f7c1285a58fbb96202c73289d202bd2e4cbe1b3c08"
+    },
+    {
+      "key": "country:Slovenië",
+      "name": "Slovenië",
+      "text": "Dit is de vlag van Slovenië. In Slovenië ligt het Meer van Bled met een klein eiland en een kerkje. Het lijkt wel een plaatje uit een sprookjesboek!",
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-slovenie.mp3",
+      "sha256": "78112eef287611d9a8192ce3701ae2450cdfd8594cf482190952ecf9ff2811d5"
+    },
+    {
+      "key": "country:Slowakije",
+      "name": "Slowakije",
+      "text": "Dit is de vlag van Slowakije. In Slowakije vind je hoge bergen, grotten en kastelen. Misschien zou jij er wel een ridder willen zijn!",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-slowakije.mp3",
+      "sha256": "7171dde208d8ae4e8c3357c84c454ae2f52bfee95b2bcf7641910742e1c2c963"
+    },
+    {
+      "key": "country:Spanje",
+      "name": "Spanje",
+      "text": "Dit is de vlag van Spanje. Spanje is het land van de zon, sinaasappels, lekkere tapas en vrolijke muziek. Hier kun je heerlijk aan zee wandelen!",
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-spanje.mp3",
+      "sha256": "d7753ce882ef5860b2252aecdbd2a56db9be9548e5690be52168ae4442679896"
+    },
+    {
+      "key": "country:Tsjechië",
+      "name": "Tsjechië",
+      "text": "Dit is de vlag van Tsjechië. In Tsjechië ligt Praag, een stad vol torens, kastelen en een beroemde oude brug met beelden!",
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-tsjechie.mp3",
+      "sha256": "82093065c70e4a08cf4116eec326eb9a78565a77ba743ca6140abb1a46c8b1c9"
+    },
+    {
+      "key": "country:Vaticaanstad",
+      "name": "Vaticaanstad",
+      "text": "Dit is de vlag van Vaticaanstad. Vaticaanstad is het kleinste land ter wereld. Het ligt midden in Rome en heeft een enorme kerk met een prachtige koepel!",
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-vaticaanstad.mp3",
+      "sha256": "05e1dc43c7a17a2d0a252985338a5cb37b9902dc1c6c5e6a6442bcf047e48da9"
+    },
+    {
+      "key": "country:Verenigd Koninkrijk",
+      "name": "Verenigd Koninkrijk",
+      "text": "Dit is de vlag van Verenigd Koninkrijk. In het Verenigd Koninkrijk vind je rode dubbeldekkerbussen, kastelen en de beroemde Big Ben. Hello Eduard!",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-verenigd-koninkrijk.mp3",
+      "sha256": "e05c26a2387066cd29e5d58f847515cbe1a6a243ff50296765f8e6eee6d2a49b"
+    },
+    {
+      "key": "country:Zweden",
+      "name": "Zweden",
+      "text": "Dit is de vlag van Zweden. In Zweden leven elanden in grote bossen. Ook Pippi Langkous komt uit Zweden. Ken jij haar?",
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-zweden.mp3",
+      "sha256": "86cad6f235f8526e1145f76f826f1d863f5f7913a5ccaafc9931a52ab23c059d"
+    },
+    {
+      "key": "country:Zwitserland",
+      "name": "Zwitserland",
+      "text": "Dit is de vlag van Zwitserland. In Zwitserland liggen hoge bergen, rijden treinen door de Alpen en maken mensen heerlijke chocolade!",
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-zwitserland.mp3",
+      "sha256": "d46fe28d4570e8f12046d398f9f70d9d5ab4ec288c10d44c1aa3b205eae9e4cf"
+    },
+    {
+      "key": "country:Kosovo",
+      "name": "Kosovo",
+      "text": "Dit is de vlag van Kosovo. Op de vlag van Kosovo zie je een gouden kaart van het land met zes witte sterren erboven. Kun jij ze tellen?",
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-kosovo.mp3",
+      "sha256": "483e6b64fa9491ed4bbaf5ee983e311f2c193712f0f6fce111dd519e515f232a"
+    },
+    {
+      "key": "country:Cyprus",
+      "name": "Cyprus",
+      "text": "Dit is de vlag van Cyprus. Cyprus is een zonnig eiland in de Middellandse Zee. In de zomer komen zeeschildpadden er op sommige stranden hun eieren leggen!",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-cyprus.mp3",
+      "sha256": "b66defc4609330e945c929c067884b6e45403f02a49ab6c9e6669177b64a0f0d"
+    },
+    {
+      "key": "country:Turkije",
+      "name": "Turkije",
+      "text": "Dit is de vlag van Turkije. In Istanbul kun je van Europa naar Azië reizen over een brug. Twee werelddelen in één stad!",
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-turkije.mp3",
+      "sha256": "b0af53686120dc4f2ebd3332d1ad0e0852845a174dc41ad53c2146c703068795"
+    },
+    {
+      "key": "country:Georgië",
+      "name": "Georgië",
+      "text": "Dit is de vlag van Georgië. In Georgië liggen de hoge bergen van de Kaukasus. Je kunt er brood eten dat eruitziet als een bootje met kaas en ei!",
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-georgie.mp3",
+      "sha256": "d3f599b6f670f6580f775c114ea05713b065459e9601f25d094985eb7d826058"
+    },
+    {
+      "key": "country:Armenië",
+      "name": "Armenië",
+      "text": "Dit is de vlag van Armenië. In Armenië staan eeuwenoude kloosters tussen hoge bergen. De abrikoos is er een bekende vrucht!",
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-armenie.mp3",
+      "sha256": "fd004efefbfc8c5935a97cfaf16915d2aea9b27d5df1cc63fc5f7d3ad5fdf02a"
+    },
+    {
+      "key": "country:Azerbeidzjan",
+      "name": "Azerbeidzjan",
+      "text": "Dit is de vlag van Azerbeidzjan. Azerbeidzjan wordt ook wel het land van vuur genoemd. Op sommige plekken brandt aardgas vanzelf aan de oppervlakte!",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-azerbeidzjan.mp3",
+      "sha256": "7e631edd34e3019444faeda61b8e2d105f92021e6e890f3262a8fb55fba994ab"
+    },
+    {
+      "key": "country:Kazachstan",
+      "name": "Kazachstan",
+      "text": "Dit is de vlag van Kazachstan. Kazachstan ligt voor het grootste deel in Azië en voor een klein deel in Europa. Er zijn enorme grasvlaktes waar paarden kunnen galopperen!",
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-kazachstan.mp3",
+      "sha256": "1a354f34ee70347b3337f56116c4c09a73029245a1d095769bcc809ca222372c"
+    },
+    {
+      "key": "country:Japan",
+      "name": "Japan",
+      "text": "Dit is de vlag van Japan. Japan ligt in Azië. Japan bestaat uit eilanden.",
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-japan.mp3",
+      "sha256": "6ae19463f907875ecc7903f5663ec4da6c0ec963be95684446691df04611b75d"
+    },
+    {
+      "key": "country:Zuid-Afrika",
+      "name": "Zuid-Afrika",
+      "text": "Dit is de vlag van Zuid-Afrika. Zuid-Afrika ligt in Afrika. Er leven olifanten.",
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-zuid-afrika.mp3",
+      "sha256": "be6af8ec18013343b1b34586125010fc527198d6f92f93d8914201bc2ef711f3"
+    },
+    {
+      "key": "country:Brazilië",
+      "name": "Brazilië",
+      "text": "Dit is de vlag van Brazilië. Brazilië ligt in Zuid-Amerika. Een groot deel van het Amazonewoud ligt hier.",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-brazilie.mp3",
+      "sha256": "428153cbadbb774ebd735db7e91592eea2ecd64bc53b7df85ef48f4266c23f85"
+    },
+    {
+      "key": "country:Australië",
+      "name": "Australië",
+      "text": "Dit is de vlag van Australië. Australië ligt in Oceanië. Hier leven kangoeroes.",
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-australie.mp3",
+      "sha256": "504f1872114c374d737513ffc5818af7529877314aaf92723d512e1ca5208ff1"
+    },
+    {
+      "key": "planet:Zon",
+      "name": "Zon",
+      "text": "Dit is de zon. De zon is een ster. Ze geeft ons licht en warmte. De zon is een ster van gloeiend heet gas. Ze is ongeveer 109 keer zo groot als de aarde.",
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "planet-zon.mp3",
+      "sha256": "bbd184bab21b8db2adde23b9655ffedf9de527d02fff3a973d5ad2b2b4b672e3"
+    },
+    {
+      "key": "planet:Mercurius",
+      "name": "Mercurius",
+      "text": "Dit is mercurius. Mercurius staat het dichtst bij de zon. Mercurius is van steen. Hij is ruim een derde zo groot als de aarde. Zelfs het licht van de zon doet er ongeveer 3 minuten over om hier te komen.",
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "planet-mercurius.mp3",
+      "sha256": "18ac22692565ee23fbeb8edd198612e631b1e0cb79797ffa0a90f24422e15bca"
+    },
+    {
+      "key": "planet:Venus",
+      "name": "Venus",
+      "text": "Dit is venus. Venus is de heetste planeet van ons zonnestelsel. Venus is van steen en bijna even groot als de aarde. Zelfs het licht van de zon doet er ongeveer 6 minuten over om hier te komen.",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "planet-venus.mp3",
+      "sha256": "3fd4bb425ec6c5e7ab1a0f71a503c374bf60ad127ac8424c172e4c602f45c114"
+    },
+    {
+      "key": "planet:Aarde",
+      "name": "Aarde",
+      "text": "Dit is de aarde. Hier wonen wij. Het blauwe dat je ziet, is water. De aarde is een planeet van steen, met veel water aan de buitenkant. Zelfs het licht van de zon doet er ongeveer 8 minuten over om hier te komen. Met Apollo 8 duurde de reis naar een baan rond de maan ongeveer drie dagen.",
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "planet-aarde.mp3",
+      "sha256": "3ac989b2d23c175bd2b4e1991f4990299a731190a503513d45d76e1a2a3e6d4e"
+    },
+    {
+      "key": "planet:Mars",
+      "name": "Mars",
+      "text": "Dit is mars. Mars heet ook wel de rode planeet. Mars is van steen en ongeveer half zo groot als de aarde. Zelfs het licht van de zon doet er ongeveer 13 minuten over om hier te komen. Een ruimtesonde van NASA deed ongeveer zeven en een halve maand over de reis naar Mars.",
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "planet-mars.mp3",
+      "sha256": "965b9b47a8b0195b808380fd706bb1fe6900605c9beb23ac33b87eb6d1e7aa23"
+    },
+    {
+      "key": "planet:Jupiter",
+      "name": "Jupiter",
+      "text": "Dit is jupiter. Jupiter is de grootste planeet van ons zonnestelsel. Jupiter bestaat vooral uit gas. Hij is ongeveer 11 keer zo groot als de aarde. Zelfs het licht van de zon doet er ongeveer 43 minuten over om hier te komen.",
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "planet-jupiter.mp3",
+      "sha256": "41e77c2621f70379286a66005c1437f5cce9c4965525bac037905c5e4d7f439b"
+    },
+    {
+      "key": "planet:Saturnus",
+      "name": "Saturnus",
+      "text": "Dit is saturnus. De ringen van Saturnus bestaan vooral uit stukjes ijs. Saturnus bestaat vooral uit gas. Hij is ongeveer 9 keer zo groot als de aarde, zonder zijn ringen. Zelfs het licht van de zon doet er ongeveer 80 minuten over om hier te komen.",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "planet-saturnus.mp3",
+      "sha256": "c536d760753e01fcb2249f80491d1b7f02931d8f033171817280f7a268db974e"
+    },
+    {
+      "key": "planet:Uranus",
+      "name": "Uranus",
+      "text": "Dit is uranus. Uranus draait als het ware op zijn zij. Uranus is een ijsreus: diep vanbinnen zit onder meer water onder grote druk. Hij is ongeveer 4 keer zo groot als de aarde. Zelfs het licht van de zon doet er ongeveer 2 uur en 40 minuten over om hier te komen.",
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "planet-uranus.mp3",
+      "sha256": "95a5fc3463075160ca2adad5a844c82d71bf7680f7c4f50f4eb1979d75f6eb9a"
+    },
+    {
+      "key": "planet:Neptunus",
+      "name": "Neptunus",
+      "text": "Dit is neptunus. Neptunus staat van de acht planeten het verst van de zon. Neptunus is ook een ijsreus. Hij is bijna 4 keer zo groot als de aarde. Zelfs het licht van de zon doet er ongeveer 4 uur en 10 minuten over om hier te komen.",
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "planet-neptunus.mp3",
+      "sha256": "47db63476adaf5abc32ae7f3b276b03587a90e72f161447e6c147e68f63e3a8a"
+    },
+    {
+      "key": "planet:Maan",
+      "name": "Maan",
+      "text": "Dit is de maan. De maan is van steen en iets meer dan een kwart zo groot als de aarde. Apollo 8 deed ongeveer drie dagen over de reis van een baan rond de aarde naar een baan rond de maan.",
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "planet-maan.mp3",
+      "sha256": "78355f494b434f8d29119094164795167b5fa647cf11f48728680f62946f08fb"
+    },
+    {
+      "key": "planet:Saturnus-dialog",
+      "name": "Saturnus-dialog",
+      "text": "Saturnus. Saturnus is een reuzenplaneet. Zijn ringen bestaan vooral uit ontelbare stukjes ijs. Wil je net als Eduard meer weten over planeten? Klik dan op de knop rechtsonder in beeld: UNIVERSUM.",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "planet-saturnus-dialog.mp3",
+      "sha256": "1114f904cc9e4cb6ab1d6852180934020a0314ca4dff004bbb5cb61d6df3127e"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 const europeFlags = [
-["Nederland",52.1,5.3,"","Dit is Nederland, het land waar Eduard woont! Nederland is het land van de tulpen, de molens en de gezellige mensen die heel goed kunnen feesten. Nederlanders kom je overal ter wereld tegen. En Eduard? Die houdt ervan om zijn vrienden een dikke knuffel te geven!","nl","Europa"],
+["Nederland",52.1,5.3,"","Nederland staat bekend om tulpen, molens en gezellige feesten.","nl","Europa"],
 ["Albanië",41,20,"","In Albanië kun je ’s morgens tussen hoge bergen wandelen en ’s middags aan de blauwe zee zwemmen!","al","Europa"],
 ["Andorra",42.55,1.58,"","Andorra is een piepklein land hoog in de Pyreneeën. In de winter kun je er heerlijk skiën!","ad","Europa"],
 ["België",50.8,4.4,"","Hou jij van chocolade, wafels en frietjes? Dan is België echt iets voor jou!","be","Europa"],
@@ -37,7 +37,7 @@ const europeFlags = [
 ["Servië",44,21,"","In Servië komen twee grote rivieren samen in Belgrado. Nikola Tesla, de uitvinder, had Servische ouders!","rs","Europa"],
 ["Slovenië",46.1,14.8,"","In Slovenië ligt het Meer van Bled met een klein eiland en een kerkje. Het lijkt wel een plaatje uit een sprookjesboek!","si","Europa"],
 ["Slowakije",48.7,19.5,"","In Slowakije vind je hoge bergen, grotten en kastelen. Misschien zou jij er wel een ridder willen zijn!","sk","Europa"],
-["Spanje",40,-4,"","Hola Eduard! Spanje is het land van de zon, sinaasappels, lekkere tapas en vrolijke muziek. Hier kun je heerlijk aan zee wandelen!","es","Europa"],
+["Spanje",40,-4,"","Spanje is het land van de zon, sinaasappels, lekkere tapas en vrolijke muziek. Hier kun je heerlijk aan zee wandelen!","es","Europa"],
 ["Tsjechië",49.8,15.5,"","In Tsjechië ligt Praag, een stad vol torens, kastelen en een beroemde oude brug met beelden!","cz","Europa"],
 ["Vaticaanstad",41.902,12.453,"","Vaticaanstad is het kleinste land ter wereld. Het ligt midden in Rome en heeft een enorme kerk met een prachtige koepel!","va","Europa"],
 ["Verenigd Koninkrijk",54,-2,"","In het Verenigd Koninkrijk vind je rode dubbeldekkerbussen, kastelen en de beroemde Big Ben. Hello Eduard!","gb","Europa"],

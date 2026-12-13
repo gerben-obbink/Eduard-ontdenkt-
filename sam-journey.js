@@ -5,13 +5,10 @@
   if (!behind || !foreground || images.some(image => !image)) return;
 
   const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
-  const greetingKey = 'avatar:Sam';
-  const greetingText = 'Hi Ed! Woef, woef!';
   let startTimer;
   let progressTimer;
   let animations = [];
   let travelling = false;
-  let greeted = false;
 
   function isJourneyPaused() {
     return document.hidden
@@ -42,6 +39,11 @@
 
   function startJourney() {
     startTimer = undefined;
+    if (
+      document.body.dataset.cockpit === 'world'
+      && matchMedia('(orientation: landscape) and (min-width: 701px)').matches
+      && !document.body.classList.contains('welcome-pending')
+    ) return;
     if (motionPreference.matches) return;
     if (isJourneyPaused()) {
       deferNextJourney(10000, 15000);
@@ -56,7 +58,6 @@
       return;
     }
 
-    greeted = false;
     behind.classList.remove('is-traveling');
     foreground.classList.remove('is-traveling');
     void behind.offsetWidth;
@@ -84,23 +85,6 @@
     }
 
     const elapsed = Number(animations[0].currentTime) || 0;
-    const activation = navigator.userActivation;
-    if (
-      !greeted
-      && elapsed >= 104000
-      && elapsed < 119000
-      && (!activation || activation.hasBeenActive)
-      && !window.EduardAudio?.isPlaying?.()
-    ) {
-      if (!window.EduardAudioFiles?.[greetingKey]) {
-        console.error('Sam begroet Eduard niet: het lokale begroetingsbestand ontbreekt.');
-        greeted = true;
-      } else {
-        greeted = true;
-        window.EduardAudio.play(greetingKey, greetingText);
-      }
-    }
-
     if (elapsed >= 120000) {
       endJourney(true);
       return;

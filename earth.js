@@ -243,7 +243,9 @@
         const mapX = Math.floor((worldU - Math.floor(worldU)) * sourceWidth);
         const mapY = Math.min(sourceHeight - 1, Math.max(0, Math.floor(worldV * sourceHeight)));
         const source = 4 * (mapY * sourceWidth + mapX);
-        const light = 0.58 + 0.42 * Math.max(0, 0.82 * z - 0.35 * u + 0.29 * v);
+        const directionalLight = 0.58 + 0.42 * Math.max(0, 0.82 * z - 0.35 * u + 0.29 * v);
+        const limb = Math.max(0, Math.min(1, (radius - 0.9) / 0.1));
+        const light = directionalLight + (0.92 - directionalLight) * limb;
         frame.data[i] = texture[source] * light;
         frame.data[i + 1] = texture[source + 1] * light;
         frame.data[i + 2] = texture[source + 2] * light;

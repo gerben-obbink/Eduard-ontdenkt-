@@ -13,8 +13,9 @@
   <link rel="stylesheet" href="v1.3.css">
   <link rel="stylesheet" href="avatar.css?v=1.8-universe">
   <link rel="stylesheet" href="welcome.css?v=1.0-welcome">
+  <link rel="stylesheet" href="cockpit.css?v=1.6-flag-lights">
 </head>
-<body class="welcome-pending">
+<body class="welcome-pending cockpit-page cockpit-world" data-cockpit="world">
   <div class="space-scene" aria-hidden="true">
     <div class="space-sun"></div>
     <div class="far-planets"><span></span><span></span><span></span></div>
@@ -49,7 +50,7 @@
     <button id="listen-saturn" type="button">🔊 Luister</button>
     <form method="dialog"><button>Sluiten</button></form>
   </dialog>
-  <main class="game-shell" id="worldApp" tabindex="-1" aria-hidden="true" inert>
+  <main class="game-shell cockpit-stage" id="worldApp" tabindex="-1" aria-hidden="true" inert>
     <header class="topbar">
       <a class="brand" href="index.html" aria-label="Wereldwijs met Eduard, startpagina">
         <span class="brand-mark">W</span>
@@ -109,12 +110,6 @@
     <footer><span>Geen tijdsdruk</span><span>Rustige stappen</span><span>Altijd opnieuw proberen</span></footer>
     <p class="earth-credit" style="display: block; text-align: center; color: rgb(170, 192, 215); font-size: 0.8rem; margin-top: 12px;">Aardebeeld: <a href="https://www.solarsystemscope.com/textures/">Solar System Scope, 8K Earth Day Map</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). Afbeelding ongewijzigd.</p>
   </main>
-  <div class="sam-journey sam-journey--behind" aria-hidden="true">
-    <img src="sam-astronaut.png" alt="" width="1254" height="1254" decoding="async">
-  </div>
-  <div class="sam-journey sam-journey--foreground" aria-hidden="true">
-    <img src="sam-astronaut.png" alt="" width="1254" height="1254" decoding="async">
-  </div>
   <aside class="eduard-host" id="eduardHost" data-speaking="false" aria-hidden="true" inert>
     <button type="button" aria-label="Luister naar Eduard" aria-pressed="false" disabled>
       <img src="eduard-avatar.png" alt="" width="806" height="900" decoding="async">
@@ -127,11 +122,11 @@
   <script src="earth.js?v=1.3"></script>
   <script src="country-data.js?v=1.4-personal"></script>
   <script src="audio-map.js?v=2.0-welcome"></script>
-  <script src="audio-playback.js?v=1.6-sam"></script>
-  <script src="wheel.js?v=1.4-personal"></script>
+  <script src="audio-playback.js?v=1.7-no-sam-greeting"></script>
+  <script src="wheel.js?v=1.6-carousel"></script>
   <script src="universe.js?v=1.9-sam"></script>
   <script src="avatar.js?v=1.8-universe"></script>
-  <script src="sam-journey.js?v=1.0"></script>
   <script src="welcome.js?v=1.1-welcome"></script>
+  <script src="cockpit.js?v=1.4-flag-lights"></script>
 </body>
 </html>

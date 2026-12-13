@@ -12,12 +12,9 @@ document.querySelector('.brand strong').textContent='Eduard ontdekt';
 document.querySelector('.brand small').hidden=true;
 document.querySelector('.intro').hidden=true;
 document.querySelector('.play-area').classList.add('wheel-layout');
-card.innerHTML='<div class="flag-wheel" aria-label="Vlaggenrad"><button class="neighbor" aria-label="Vorige vlag"></button><button class="active-flag" aria-label="Ontdek deze vlag"></button><button class="neighbor" aria-label="Volgende vlag"></button></div><p>Tik op de middelste vlag</p><div class="reveal" aria-live="polite"></div><button class="replay quiet-button" type="button" aria-label="Luister opnieuw" hidden>🔊</button>';
-const wheel=card.querySelector('.flag-wheel'), buttons=[...wheel.children], nameBox=card.querySelector('.reveal'), replay=card.querySelector('.replay');
-const factBox=document.createElement('p');
-factBox.className='country-fact';
-factBox.hidden=true;
-nameBox.after(factBox);
+card.innerHTML='<div class="flag-wheel" role="group" aria-label="Vlaggenrad"><button class="neighbor" type="button"></button><button class="neighbor" type="button"></button><button class="active-flag" type="button" aria-label="Ontdek deze vlag"></button><button class="neighbor" type="button"></button><button class="neighbor" type="button"></button></div><div class="flag-display"><p class="flag-prompt">Kies een vlag en ontdek het land</p><div class="reveal" aria-live="polite"></div><p class="country-fact" hidden></p><button class="replay quiet-button" type="button" aria-label="Luister opnieuw" hidden>🔊</button></div>';
+const wheel=card.querySelector('.flag-wheel'), buttons=[...wheel.children], nameBox=card.querySelector('.reveal'), replay=card.querySelector('.replay'), factBox=card.querySelector('.country-fact'), promptBox=card.querySelector('.flag-prompt');
+const flagDisplay=card.querySelector('.flag-display');
 const regionBar=document.createElement('nav');
 regionBar.className='continent-bar';
 regionBar.setAttribute('aria-label','Kies een continent');
@@ -31,6 +28,8 @@ for(const name of Object.keys(regions)){
     for(const button of regionBar.children)button.setAttribute('aria-pressed',String(button===b));
     index=0; revealed=false; replay.hidden=true;
     factBox.hidden=true;
+    promptBox.hidden=name==='Antarctica';
+    flagDisplay.classList.toggle('is-revealed',name==='Antarctica');
     nameBox.textContent=name==='Antarctica'?'Antarctica heeft geen landen. De True South-vlag is een onofficieel ontwerp.':'';
     const view=regions[name];
     if(view)window.focusEarth(view[0],view[1],name,true,view[2]);
@@ -44,11 +43,16 @@ let index=0, revealed=false, startX, startY, swipedAt=-Infinity;
 const wrap=n=>(n+items.length)%items.length;
 function render(){
   wheel.hidden=!items.length;
-  card.querySelector('p').hidden=!items.length;
+  promptBox.hidden=true;
   if(!items.length)return;
   buttons.forEach((b,k)=>{
-    b.style.visibility=items.length===1&&k!==1?'hidden':'visible';
-    const flag=items[wrap(index+k-1)][5];
+    const offset=k-2;
+    b.style.visibility=items.length===1&&offset!==0?'hidden':'visible';
+    const item=items[wrap(index+offset)];
+    const flag=item[5];
+    b.classList.toggle('active-flag',offset===0);
+    b.classList.toggle('neighbor',offset!==0);
+    b.setAttribute('aria-label',offset===0?`Ontdek de vlag van ${item[0]}`:`Toon de vlag van ${item[0]}`);
     b.innerHTML=/^[a-z]{2}(?:-[a-z]{2})?$/.test(flag)?'<img alt="" src="flag-'+flag+'.svg">':'<svg viewBox="0 0 90 60" aria-hidden="true">'+flag+'</svg>';
   });
 }
@@ -56,10 +60,14 @@ function move(by){
   if(items.length<2)return;
   window.EduardAudio?.stop();
   if('speechSynthesis' in window) speechSynthesis.cancel();
-  index=wrap(index+by); revealed=false; nameBox.textContent=''; factBox.hidden=true; replay.hidden=true; render();
+  index=wrap(index+by); revealed=false; nameBox.textContent=''; factBox.hidden=true; promptBox.hidden=true; flagDisplay.classList.remove('is-revealed'); replay.hidden=true; render();
   const [name,lat,lon,,,code]=items[index];
   window.focusEarth?.(lat,lon,name,false,undefined,code);
 }
+window.EduardFlagWheel={
+  previous:()=>move(-1),
+  next:()=>move(1)
+};
 let currentUtterance;
 function say(text){
   if(!window.speechSynthesis||!window.SpeechSynthesisUtterance)return;
@@ -83,20 +91,24 @@ function speakCountry(){
   const story=[items[index][9]||hasIntro?'':`Dit is de vlag van ${name}.`,where,fact].filter(Boolean).join(' ');
   window.EduardAudio?.play(items[index][9]||'country:'+name,story);
 }
-buttons[0].onclick=()=>move(-1);
-buttons[2].onclick=()=>move(1);
-buttons[1].onclick=()=>{
-  if(performance.now()-swipedAt<350)return;
-  const [name]=items[index];
-  nameBox.textContent=name; revealed=true; replay.hidden=!window.EduardAudio&&!('speechSynthesis' in window);
-  factBox.textContent=items[index][4];
-  factBox.hidden=false;
-  window.focusEarth?.(items[index][1],items[index][2],name,false,undefined,items[index][5]);
-  speakCountry();
-  document.querySelector('#globeStatus').textContent='';
-};
+buttons.forEach((button,buttonIndex)=>{
+  button.onclick=()=>{
+    const offset=buttonIndex-2;
+    if(offset){move(offset<0?-1:1);return}
+    if(performance.now()-swipedAt<350)return;
+    flagDisplay.classList.add('is-revealed');
+    const [name]=items[index];
+    promptBox.hidden=true;
+    nameBox.textContent=name; revealed=true; replay.hidden=!window.EduardAudio&&!('speechSynthesis' in window);
+    factBox.textContent=items[index][4];
+    factBox.hidden=false;
+    window.focusEarth?.(items[index][1],items[index][2],name,false,undefined,items[index][5]);
+    speakCountry();
+    document.querySelector('#globeStatus').textContent='';
+  };
+});
 replay.onclick=()=>{if(revealed)speakCountry()};
-wheel.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();move(e.key==='ArrowRight'?1:-1);buttons[1].focus()}});
+wheel.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();move(e.key==='ArrowRight'?1:-1);buttons[2].focus()}});
 wheel.addEventListener('pointerdown',e=>{startX=e.clientX;startY=e.clientY});
 wheel.addEventListener('pointercancel',()=>startX=undefined);
 wheel.addEventListener('pointerup',e=>{if(startX!==undefined&&Math.abs(e.clientX-startX)>30&&Math.abs(e.clientX-startX)>Math.abs(e.clientY-startY)){swipedAt=performance.now();move(e.clientX<startX?1:-1)} startX=undefined});

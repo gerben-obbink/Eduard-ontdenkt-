@@ -1,0 +1,580 @@
+@media (orientation: landscape) and (min-width: 701px) {
+  body.cockpit-page:not(.welcome-pending) {
+    display: flex;
+    min-height: 100vh;
+    min-height: 100dvh;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding-bottom: 0 !important;
+  }
+
+  body.cockpit-page:not(.welcome-pending) .space-sun,
+  body.cockpit-page:not(.welcome-pending) .far-planets,
+  body.cockpit-page:not(.welcome-pending) .space-photo,
+  body.cockpit-page:not(.welcome-pending) .space-meteor,
+  body.cockpit-page:not(.welcome-pending) .space-nebula,
+  body.cockpit-page:not(.welcome-pending) .space-asteroid,
+  body.cockpit-page:not(.welcome-pending) .space-ufo {
+    display: none !important;
+  }
+
+  .cockpit-stage {
+    position: relative;
+    isolation: isolate;
+    box-sizing: border-box;
+    width: min(100vw, 176.08466vh);
+    width: min(100vw, 176.08466dvh);
+    aspect-ratio: 1664 / 945;
+    min-height: 0;
+    margin: 0 auto;
+    padding: 0;
+    overflow: hidden;
+    background: #030b18;
+    z-index: 2;
+  }
+
+  .cockpit-art {
+    position: absolute;
+    z-index: 8;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    pointer-events: none;
+    user-select: none;
+  }
+
+  .cockpit-orbits {
+    position: absolute;
+    z-index: 4;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    pointer-events: none;
+    user-select: none;
+  }
+
+  .cockpit-blinks {
+    position: absolute;
+    z-index: 9;
+    inset: 0;
+    pointer-events: none;
+  }
+
+  .cockpit-blink-eye {
+    position: absolute;
+    width: 1.15%;
+    height: 1.25%;
+    border-radius: 50%;
+    opacity: 0;
+    transform: scaleY(0);
+    transform-origin: center;
+    pointer-events: none;
+  }
+
+  .cockpit-blink-eye--eduard {
+    background: radial-gradient(ellipse at 50% 35%, #f0bf99 0 52%, #cb8c6b 90%);
+    box-shadow: inset 0 -1px 0 #604337;
+    animation: cockpit-blink 6.4s ease-in-out -1.7s infinite;
+  }
+
+  .cockpit-blink-eye--sam {
+    background: radial-gradient(ellipse at 50% 34%, #b4763f 0 48%, #523525 92%);
+    box-shadow: inset 0 -1px 0 #211714;
+    animation: cockpit-blink 7.3s ease-in-out -4.3s infinite;
+  }
+
+  .cockpit-blink-eye--lisa {
+    background: radial-gradient(ellipse at 50% 34%, #d89c5b 0 48%, #734425 92%);
+    box-shadow: inset 0 -1px 0 #3f291b;
+    animation: cockpit-blink 5.7s ease-in-out -2.8s infinite;
+  }
+
+  @keyframes cockpit-blink {
+    0%, 91%, 100% { opacity: 0; transform: scaleY(0); }
+    93% { opacity: .96; transform: scaleY(1); }
+    95% { opacity: .12; transform: scaleY(.1); }
+  }
+
+  .cockpit-world .game-shell {
+    padding: 0;
+  }
+
+  .cockpit-world .topbar {
+    position: absolute;
+    inset: 0;
+    display: contents;
+  }
+
+  .cockpit-world .topbar .brand {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .cockpit-world .saturn-trigger,
+  .cockpit-world #calmButton,
+  .cockpit-world .intro,
+  .cockpit-world .continent-bar,
+  .cockpit-world .game-shell > footer {
+    display: none !important;
+  }
+
+  .cockpit-world .play-area {
+    position: static;
+    display: block;
+    margin: 0;
+    padding: 0;
+  }
+
+  .cockpit-world .globe-stage {
+    position: absolute;
+    z-index: 3;
+    top: 38%;
+    left: 50%;
+    display: grid;
+    justify-items: center;
+    width: min(40vh, 400px);
+    transform: translate(-50%, -50%);
+  }
+
+  .cockpit-world .globe {
+    width: min(25vw, 40vh, 400px);
+    max-width: 100%;
+    box-shadow: 0 0 12px 2px rgb(67 194 255 / 65%),
+      0 0 44px 10px rgb(22 114 255 / 36%);
+  }
+
+  .cockpit-world .globe.learn {
+    filter: none;
+  }
+
+  .cockpit-world .globe.learn > canvas:not(#country-boundaries-layer) {
+    filter: saturate(1.38) brightness(1.14) contrast(1.04);
+  }
+
+  .cockpit-world .globe-shade {
+    background: radial-gradient(circle at 22% 38%, rgb(255 204 131 / 20%), transparent 37%),
+      radial-gradient(circle at 33% 28%, rgb(255 255 255 / 20%), transparent 30%);
+  }
+
+  .cockpit-world .atmosphere {
+    border: 3px solid rgb(112 220 255 / 92%);
+    box-shadow: 0 0 9px 2px rgb(56 174 255 / 70%),
+      0 0 38px 8px rgb(17 106 255 / 36%),
+      inset 0 0 14px 3px rgb(42 155 255 / 55%),
+      inset 0 0 5px rgb(154 226 255 / 75%);
+  }
+
+  .cockpit-world .globe.learn .globe-grid {
+    opacity: 0;
+  }
+
+  .cockpit-world .game-card {
+    position: absolute;
+    z-index: 6;
+    inset: 0;
+    box-sizing: border-box;
+    width: 100%;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    color: #fff;
+    pointer-events: none;
+  }
+
+  .cockpit-world .flag-wheel {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    pointer-events: none;
+  }
+
+  .cockpit-world .flag-wheel button {
+    position: absolute;
+    display: grid;
+    place-items: center;
+    min-height: 0;
+    padding: 0;
+    overflow: visible;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    opacity: 1;
+    filter: none;
+    transform: none;
+    pointer-events: auto;
+    cursor: pointer;
+  }
+
+  .cockpit-world .flag-wheel button:nth-child(1) {
+    top: 76.93%;
+    left: 30.83%;
+    width: 4.21%;
+    height: 7.41%;
+  }
+
+  .cockpit-world .flag-wheel button:nth-child(2) {
+    top: 75.87%;
+    left: 35.82%;
+    width: 7.63%;
+    height: 7.94%;
+  }
+
+  .cockpit-world .flag-wheel .active-flag {
+    z-index: 2;
+    cursor: pointer;
+  }
+
+  .cockpit-world .flag-wheel button:nth-child(3) {
+    top: 74.29%;
+    left: 44.65%;
+    width: 10.64%;
+    height: 10.69%;
+  }
+
+  .cockpit-world .flag-wheel button:nth-child(4) {
+    top: 76.19%;
+    left: 56.61%;
+    width: 7.81%;
+    height: 7.41%;
+  }
+
+  .cockpit-world .flag-wheel button:nth-child(5) {
+    top: 76.93%;
+    left: 64.96%;
+    width: 4.81%;
+    height: 7.41%;
+  }
+
+  .cockpit-world .cockpit-flag-lights {
+    position: absolute;
+    z-index: 10;
+    inset: 0;
+    pointer-events: none;
+  }
+
+  .cockpit-world .cockpit-flag-light {
+    position: absolute;
+    display: block;
+    box-sizing: border-box;
+    pointer-events: none;
+  }
+
+  .cockpit-world .cockpit-flag-light--1 {
+    top: 76.93%;
+    left: 30.83%;
+    width: 4.21%;
+    height: 7.41%;
+  }
+
+  .cockpit-world .cockpit-flag-light--2 {
+    top: 75.87%;
+    left: 35.82%;
+    width: 7.63%;
+    height: 7.94%;
+  }
+
+  .cockpit-world .cockpit-flag-light--3 {
+    top: 74.29%;
+    left: 44.65%;
+    width: 10.64%;
+    height: 10.69%;
+  }
+
+  .cockpit-world .cockpit-flag-light--4 {
+    top: 76.19%;
+    left: 56.61%;
+    width: 7.81%;
+    height: 7.41%;
+  }
+
+  .cockpit-world .cockpit-flag-light--5 {
+    top: 76.93%;
+    left: 64.96%;
+    width: 4.81%;
+    height: 7.41%;
+  }
+
+  .cockpit-world .cockpit-flag-light--3 {
+    border: 2px solid rgb(255 226 137 / 98%);
+    border-radius: 9px;
+    box-shadow: 0 0 7px 3px rgb(255 210 66 / 95%),
+      0 0 21px 9px rgb(255 170 24 / 78%),
+      inset 0 0 8px 2px rgb(255 233 150 / 65%);
+  }
+
+  .cockpit-world .cockpit-flag-light:not(.cockpit-flag-light--3) {
+    border: 1px solid rgb(255 220 130 / 94%);
+    border-radius: 7px;
+    box-shadow: 0 0 6px 2px rgb(255 203 71 / 84%),
+      0 0 16px 6px rgb(255 177 45 / 58%),
+      inset 0 0 5px rgb(255 225 135 / 48%);
+  }
+
+  .cockpit-world .flag-wheel .active-flag img,
+  .cockpit-world .flag-wheel .active-flag svg {
+    width: 100%;
+    height: 100%;
+  }
+
+  .cockpit-world .flag-wheel img,
+  .cockpit-world .flag-wheel svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+  }
+
+  .cockpit-world .flag-wheel button:focus-visible {
+    outline: 2px solid #fff2a8;
+    outline-offset: -2px;
+  }
+
+  .cockpit-world .flag-display {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    pointer-events: none;
+    border: 0;
+  }
+
+  .cockpit-world .flag-prompt {
+    display: none !important;
+  }
+
+  .cockpit-world .flag-display .reveal {
+    min-height: 0;
+    color: #fff;
+    font-size: clamp(11px, 1.1vw, 16px);
+    font-weight: 800;
+    line-height: 1.1;
+  }
+
+  .cockpit-world .flag-display .country-fact {
+    max-width: 92%;
+    max-height: 2.5em;
+    margin: 2px 0 0;
+    overflow: auto;
+    color: #e8f7ff;
+    font-size: clamp(8px, 0.72vw, 11px);
+    line-height: 1.2;
+    text-align: center;
+  }
+
+  .cockpit-world .flag-display .replay {
+    position: absolute;
+    top: 50%;
+    right: 4%;
+    min-width: 32px;
+    min-height: 32px;
+    padding: 2px;
+    transform: translateY(-50%);
+    border-color: transparent;
+    background: transparent;
+    color: white;
+  }
+
+  .cockpit-world .cockpit-route {
+    position: absolute !important;
+    z-index: 12;
+    top: 73.5%;
+    right: auto;
+    bottom: auto;
+    left: 78%;
+    width: 18.5%;
+    height: 16.5%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    border: 0 !important;
+    border-radius: 44%;
+    background: transparent !important;
+    box-shadow: none !important;
+    color: transparent !important;
+    font-size: 0 !important;
+    text-indent: -9999px;
+    text-decoration: none;
+  }
+
+  .cockpit-world .cockpit-continent-controls,
+  .cockpit-world .cockpit-flag-controls {
+    position: absolute;
+    z-index: 12;
+    inset: 0;
+    pointer-events: none;
+  }
+
+  .cockpit-world .cockpit-arrow {
+    position: absolute;
+    display: block;
+    min-width: 0;
+    min-height: 0;
+    padding: 0;
+    overflow: hidden;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: transparent;
+    font-size: 0;
+    cursor: pointer;
+    pointer-events: auto;
+  }
+
+  .cockpit-world .cockpit-arrow:focus-visible {
+    outline: 3px solid #fff2a8;
+    outline-offset: -3px;
+    background: rgb(255 255 255 / 12%);
+  }
+
+  .cockpit-world .cockpit-arrow--continent-previous {
+    top: 61%;
+    left: 32.5%;
+    width: 7.6%;
+    height: 10%;
+  }
+
+  .cockpit-world .cockpit-arrow--continent-next {
+    top: 61%;
+    left: 60%;
+    width: 7.6%;
+    height: 10%;
+  }
+
+  .cockpit-world .cockpit-continent-label {
+    position: absolute;
+    z-index: 11;
+    top: 63.1%;
+    left: 43.5%;
+    display: grid;
+    width: 13%;
+    height: 4%;
+    place-items: center;
+    overflow: hidden;
+    background: transparent;
+    box-shadow: none;
+    color: #fff;
+    font-family: inherit;
+    font-size: clamp(10px, 1.5vw, 24px);
+    font-weight: 900;
+    line-height: 1;
+    pointer-events: none;
+    text-align: center;
+    text-transform: uppercase;
+    text-shadow: 0 1px 2px #00132e;
+    white-space: nowrap;
+    letter-spacing: -0.05em;
+  }
+
+  .cockpit-world .cockpit-continent-label.is-long {
+    font-size: clamp(12px, 1.25vw, 19px);
+    line-height: .9;
+    white-space: pre-line;
+  }
+
+  .cockpit-world .cockpit-world-button,
+  .cockpit-world .cockpit-land-button {
+    position: absolute;
+    z-index: 10;
+    display: block;
+    min-width: 0;
+    min-height: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: transparent;
+    font-size: 0;
+    cursor: pointer;
+  }
+
+  .cockpit-world .cockpit-world-button {
+    top: 53.5%;
+    left: 42%;
+    width: 16%;
+    height: 17%;
+  }
+
+  .cockpit-world .cockpit-land-button {
+    top: 73.5%;
+    left: 3.8%;
+    width: 16.5%;
+    height: 16.5%;
+  }
+
+  .cockpit-world .cockpit-world-button:focus-visible,
+  .cockpit-world .cockpit-land-button:focus-visible,
+  .cockpit-world .cockpit-route:focus-visible {
+    outline: 3px solid #fff2a8;
+    outline-offset: -3px;
+  }
+
+  .cockpit-world .cockpit-arrow--flag-previous {
+    top: 77.5%;
+    left: 25.8%;
+    width: 5.8%;
+    height: 9.5%;
+  }
+
+  .cockpit-world .cockpit-arrow--flag-next {
+    top: 77.5%;
+    right: 25.8%;
+    width: 5.8%;
+    height: 9.5%;
+  }
+
+  .cockpit-world .earth-credit {
+    position: absolute;
+    z-index: 13;
+    z-index: 11;
+    right: 34%;
+    bottom: 0.3%;
+    left: 34%;
+    width: 32%;
+    margin: 0 !important;
+    color: #d3e2ef !important;
+    font-size: 7px !important;
+    line-height: 1.1;
+    text-align: center !important;
+    text-shadow: 0 1px 3px #00132e;
+  }
+
+  .cockpit-world .earth-credit a {
+    color: #c9eeff;
+  }
+
+  .cockpit-world:not(.welcome-pending) .eduard-host,
+  .cockpit-world:not(.welcome-pending) .sam-journey {
+    display: none !important;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .cockpit-blink-eye {
+      display: none;
+      animation: none;
+    }
+  }
+}

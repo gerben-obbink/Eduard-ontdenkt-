@@ -10,6 +10,7 @@ window.EduardAudio = (() => {
   }
 
   function play(key, text) {
+    if (key === 'avatar:Sam') return;
     stop();
 
     const file = window.EduardAudioFiles?.[key];

@@ -78,7 +78,9 @@ function say(text){
 }
 function speakCountry(){
   const [name,,,where,fact]=items[index];
-  const story=[items[index][9]?'':`Dit is de vlag van ${name}.`,where,fact].filter(Boolean).join(' ');
+  const narration=[where,fact].filter(Boolean).join(' ');
+  const hasIntro=narration.toLocaleLowerCase('nl-NL').startsWith(`dit is ${name.toLocaleLowerCase('nl-NL')},`);
+  const story=[items[index][9]||hasIntro?'':`Dit is de vlag van ${name}.`,where,fact].filter(Boolean).join(' ');
   window.EduardAudio?.play(items[index][9]||'country:'+name,story);
 }
 buttons[0].onclick=()=>move(-1);

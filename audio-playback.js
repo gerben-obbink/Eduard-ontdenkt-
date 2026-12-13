@@ -20,7 +20,8 @@ window.EduardAudio = (() => {
       return;
     }
 
-    const audio = new Audio(file);
+    const separator = file.includes("?") ? "&" : "?";
+    const audio = new Audio(`${file}${separator}v=1.4-personal`);
     currentAudio = audio;
     audio.addEventListener("ended", () => {
       if (currentAudio === audio) currentAudio = undefined;

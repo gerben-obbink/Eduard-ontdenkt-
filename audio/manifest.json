@@ -3,7 +3,7 @@
     {
       "key": "country:Nederland",
       "name": "Nederland",
-      "text": "Dit is de vlag van Nederland. Nederland staat bekend om tulpen, molens en gezellige feesten.",
+      "text": "Dit is Nederland, het land waar Eduard woont! Nederland is het land van de tulpen, de molens en de gezellige mensen die heel goed kunnen feesten. Nederlanders kom je overal ter wereld tegen. En Eduard? Die houdt ervan om zijn vrienden een dikke knuffel te geven!",
       "countryCode": "nl",
       "region": "Europa",
       "sources": [],
@@ -11,7 +11,7 @@
       "gender": "Vrouw",
       "technology": "WaveNet",
       "filename": "country-nederland.mp3",
-      "sha256": "adf15545a5444c475f4fb8d6f2d03be9cb8694a0812583aa0ba5e22cc57f7d6c"
+      "sha256": "500fb30829dab79f56507881a3037f48443c6a48ce88a1e9a64da85e45f894a0"
     },
     {
       "key": "country:Albanië",
@@ -94,7 +94,7 @@
     {
       "key": "country:Denemarken",
       "name": "Denemarken",
-      "text": "Dit is de vlag van Denemarken. Wist je dat LEGO in Denemarken is bedacht? Met die kleine steentjes kun je een hele wereld bouwen!",
+      "text": "Dit is de vlag van Denemarken. Wist je dat LEGO uit Denemarken komt? Met die kleine gekleurde steentjes kun je huizen, auto's, vliegtuigen en zelfs hele planeten bouwen. De vlag van Denemarken is rood met een wit kruis. Het is een van de oudste nationale vlaggen ter wereld. En Eduard? Die wil natuurlijk heel graag een keer naar LEGOLAND!",
       "countryCode": "dk",
       "region": "Europa",
       "sources": [],
@@ -102,7 +102,7 @@
       "gender": "Man",
       "technology": "Chirp 3 HD",
       "filename": "country-denemarken.mp3",
-      "sha256": "eafe1c0703766448d354d7e2f731eae54c96d8fe29b4e98b46b2eca39e62ccae"
+      "sha256": "c65e6ec7774a8178bdf1b63eae0837e954ca975379672323529898088dbeb992"
     },
     {
       "key": "country:Duitsland",
@@ -120,7 +120,7 @@
     {
       "key": "country:Estland",
       "name": "Estland",
-      "text": "Dit is de vlag van Estland. Estland heeft meer dan duizend eilanden. Stel je voor dat je die allemaal met een boot zou bezoeken!",
+      "text": "Dit is de vlag van Estland. Estland is een prachtig land in het noorden van Europa, met veel bossen en een hele mooie hoofdstad: Tallinn. Eduard droomt ervan om naar Tallinn te gaan. Daar staan oude stadsmuren, prachtige torens en kastelen. Misschien gaat Eduard daar binnenkort zelf een kijkje nemen!",
       "countryCode": "ee",
       "region": "Europa",
       "sources": [],
@@ -128,7 +128,7 @@
       "gender": "Man",
       "technology": "WaveNet",
       "filename": "country-estland.mp3",
-      "sha256": "9b0e1bff585f8d933ea4e10d9844c1cb7df0d0c0dd91b73bccc3261ea090aa0b"
+      "sha256": "257906de373e98e6c430714d217ce5889ccca68df761f68c66faed002187b51c"
     },
     {
       "key": "country:Finland",
@@ -276,7 +276,7 @@
     {
       "key": "country:Luxemburg",
       "name": "Luxemburg",
-      "text": "Dit is de vlag van Luxemburg. Luxemburg is een klein land met kastelen, bruggen en diepe valleien. De hoofdstad ligt deels boven op rotsen!",
+      "text": "Dit is de vlag van Luxemburg. Luxemburg is een van de kleinste landen van Europa. Het heeft prachtige kastelen, groene bossen en hoge bruggen. Maar weet je wat Eduard ook heel leuk vindt aan Luxemburg? De lekkere hamburgers natuurlijk! Daar mag je Eduard best een keer mee verrassen!",
       "countryCode": "lu",
       "region": "Europa",
       "sources": [],
@@ -284,7 +284,7 @@
       "gender": "Man",
       "technology": "WaveNet",
       "filename": "country-luxemburg.mp3",
-      "sha256": "721bd8b4b4c22f36fe44a81efd104ae58322eb5bed22f9b05612bcab21801a0b"
+      "sha256": "359ac965497a2c9456e4fea88d5c3a348fa26180e4bba3ede4a277acbc19299b"
     },
     {
       "key": "country:Malta",
@@ -367,7 +367,7 @@
     {
       "key": "country:Oekraïne",
       "name": "Oekraïne",
-      "text": "Dit is de vlag van Oekraïne. In Oekraïne groeien prachtige gele zonnebloemen. De blauwe en gele vlag doet denken aan een blauwe lucht boven een geel veld!",
+      "text": "Dit is de vlag van Oekraïne. Oekraïne heeft een blauwe en gele vlag. Het blauw doet denken aan de mooie blauwe lucht en het geel aan de grote korenvelden. Oekraïne is een bijzonder land voor Eduard, want hier liggen de roots van Babushka en Dedushka. De hoofdstad van Oekraïne heet Kyiv.",
       "countryCode": "ua",
       "region": "Europa",
       "sources": [],
@@ -375,7 +375,7 @@
       "gender": "Vrouw",
       "technology": "WaveNet",
       "filename": "country-oekraine.mp3",
-      "sha256": "ca87715a463098a33d7e94b8ceb335b24f34aad0fd7c7ff49c676a2affbbc5fa"
+      "sha256": "5b1cf0b014490d4c5937985beb5f4944b7b94da3eed74bb1cecb98eea9b5a472"
     },
     {
       "key": "country:Oostenrijk",
@@ -497,7 +497,7 @@
     {
       "key": "country:Spanje",
       "name": "Spanje",
-      "text": "Dit is de vlag van Spanje. Spanje is het land van de zon, sinaasappels, lekkere tapas en vrolijke muziek. Hier kun je heerlijk aan zee wandelen!",
+      "text": "Dit is de vlag van Spanje. Spanje is het land van de zon, de palmbomen en de heerlijke sinaasappels. Eduard is graag in Spanje, want hier wonen ook zijn opa en oma. En natuurlijk zijn vrienden Sammy en Alejandro! In Spanje zeggen de mensen geen hallo, maar hola! En als je afscheid neemt, zeg je adiós!",
       "countryCode": "es",
       "region": "Europa",
       "sources": [],
@@ -505,7 +505,7 @@
       "gender": "Vrouw",
       "technology": "Chirp 3 HD",
       "filename": "country-spanje.mp3",
-      "sha256": "d7753ce882ef5860b2252aecdbd2a56db9be9548e5690be52168ae4442679896"
+      "sha256": "26a87c64268e965ec07737f2a05dc6e30a94bd190601f8d1de3e666d0411386f"
     },
     {
       "key": "country:Tsjechië",
@@ -627,7 +627,7 @@
     {
       "key": "country:Armenië",
       "name": "Armenië",
-      "text": "Dit is de vlag van Armenië. In Armenië staan eeuwenoude kloosters tussen hoge bergen. De abrikoos is er een bekende vrucht!",
+      "text": "Dit is de vlag van Armenië. Armenië is een heel bijzonder land voor Eduard, want ook hier liggen de roots van zijn voorouders. Armenië heeft prachtige bergen, eeuwenoude kerken en een eigen alfabet. De hoofdstad heet Jerevan. Vanuit Armenië kun je de indrukwekkende berg Ararat zien. Een stukje van de familiegeschiedenis van Eduard begint hier!",
       "countryCode": "am",
       "region": "Azië",
       "sources": [],
@@ -635,7 +635,7 @@
       "gender": "Vrouw",
       "technology": "WaveNet",
       "filename": "country-armenie.mp3",
-      "sha256": "fd004efefbfc8c5935a97cfaf16915d2aea9b27d5df1cc63fc5f7d3ad5fdf02a"
+      "sha256": "93832d18660ee19f6d44cfbd27cf9e65a718c8a87dd96980b68f945c22131d20"
     },
     {
       "key": "country:Azerbeidzjan",
@@ -666,7 +666,7 @@
     {
       "key": "country:Jamaica",
       "name": "Jamaica",
-      "text": "Dit is de vlag van Jamaica. Jamaica ligt in de Caribische Zee. Reggaemuziek komt daarvandaan.",
+      "text": "Dit is de vlag van Jamaica. Jamaica is een eiland in de Caribische Zee. Het heeft een prachtige vlag met drie kleuren: groen, geel en zwart. Jamaica is beroemd om zijn reggaemuziek en supersnelle hardlopers. Gerben, Marion, Jelle, Bart en Emke zijn allemaal al eens op Jamaica geweest. Daar is Eduard natuurlijk wel een beetje jaloers op. Wanneer mag hij eindelijk een keer mee naar Jamaica?",
       "countryCode": "jm",
       "region": "Noord-Amerika",
       "sources": [],
@@ -674,7 +674,7 @@
       "gender": "Vrouw",
       "technology": "Chirp 3 HD",
       "filename": "country-jamaica.mp3",
-      "sha256": "b489aafd55ae235201b9e0f8764e602520898c74abed96923a93651dcf1575b6"
+      "sha256": "d5886183ef68297624d70ddc88c67ff19f4b67e47b813ecf73abc7662027a432"
     },
     {
       "key": "country:Japan",
@@ -718,7 +718,7 @@
     {
       "key": "country:Australië",
       "name": "Australië",
-      "text": "Dit is de vlag van Australië. Australië ligt in Oceanië. Hier leven kangoeroes.",
+      "text": "Dit is de vlag van Australië. In Australië wonen dieren die je bijna nergens anders ter wereld tegenkomt. Kangoeroes springen door de natuur en koala's slapen hoog in de bomen. Australië ligt zo ver weg dat het daar soms al ochtend is, terwijl wij nog lekker in bed liggen. Australië staat ook op het verlanglijstje van Eduard. Dat wordt wel een hele lange vliegreis!",
       "countryCode": "au",
       "region": "Oceanië",
       "sources": [],
@@ -726,7 +726,7 @@
       "gender": "Vrouw",
       "technology": "Chirp 3 HD",
       "filename": "country-australie.mp3",
-      "sha256": "504f1872114c374d737513ffc5818af7529877314aaf92723d512e1ca5208ff1"
+      "sha256": "6a05a8a3430c321a9f3ff77c51e71082bc06a0b4b5bd6fb57ac3953211f3ed97"
     },
     {
       "key": "country:Verenigde Arabische Emiraten",
@@ -2681,7 +2681,7 @@
     {
       "key": "country:Verenigde Staten",
       "name": "Verenigde Staten",
-      "text": "Dit is de vlag van Verenigde Staten. De Verenigde Staten hebben hoge bergen, woestijnen, grote meren en de Grand Canyon.",
+      "text": "Dit is de vlag van Verenigde Staten. Amerika is een enorm groot land. Vanuit Florida worden raketten de ruimte in geschoten. Amerikaanse astronauten zijn zelfs op de maan geweest! Amerika staat zeker op het verlanglijstje van Eduard. Hij wil heel graag naar Disney World en de andere grote pretparken. Met al die achtbanen, attracties en mooie shows zal Eduard zich daar vast geen moment vervelen!",
       "countryCode": "us",
       "region": "Noord-Amerika",
       "sources": [
@@ -2691,7 +2691,7 @@
       "gender": "Man",
       "technology": "WaveNet",
       "filename": "country-verenigde-staten.mp3",
-      "sha256": "5c599ee7a32139fc0a4a8e4644332f74caaa398652cfb3809206d13c6f85c555"
+      "sha256": "e7ff67496805089ec7f731968238048bc137438a1016f43c73c4c1f4c7ad5f23"
     },
     {
       "key": "country:Uruguay",
@@ -2846,7 +2846,7 @@
     {
       "key": "territory:Aruba",
       "name": "Aruba",
-      "text": "Dit is de vlag van Aruba. In natuurpark Arikok vind je cactussen, rotsen en een ruige kust. Aruba ligt in het zonnige zuiden van de Cariben.",
+      "text": "Dit is de vlag van Aruba. Aruba is een zonnig eiland met witte stranden en een prachtige blauwe zee. Er leven bijzondere hagedissen en je kunt er flamingo's tegenkomen. Aruba hoort bij het Koninkrijk der Nederlanden. De vlag heeft een rode ster en twee gele strepen. Gerben heeft zelfs op Aruba gewoond en Katja is er ook al eens geweest. De volgende keer wil Eduard graag mee. Dan gaan we natuurlijk samen naar de marinierskazerne!",
       "countryCode": "aw",
       "region": "Noord-Amerika",
       "sources": [
@@ -2856,12 +2856,12 @@
       "gender": "Vrouw",
       "technology": "WaveNet",
       "filename": "territory-aruba.mp3",
-      "sha256": "945c3624f502d0b7fa8dd44557129c6e8309e8904ff01c0890f9047c48b91e05"
+      "sha256": "98aff460c70a3c3df45ad1ce8e06d9ea43c04cd948d4d391369a9848d9ced544"
     },
     {
       "key": "territory:Bonaire",
       "name": "Bonaire",
-      "text": "Dit is de vlag van Bonaire. Onder de golven van Bonaire liggen kleurrijke koraalriffen. Het eiland beschermt een groot zeereservaat waar vissen en zeeschildpadden leven.",
+      "text": "Dit is de vlag van Bonaire. Bonaire is een prachtig eiland in de Caribische Zee en hoort bij Nederland. Het water is er helderblauw en onder water zwemmen schildpadden en vissen in allerlei mooie kleuren. Maar let op, Eduard! Op Bonaire betalen de mensen niet met euro's, maar met Amerikaanse dollars. Gerben is hier al een paar keer geweest, maar de volgende keer wil Eduard natuurlijk ook mee!",
       "countryCode": "bq-bo",
       "region": "Noord-Amerika",
       "sources": [
@@ -2871,12 +2871,12 @@
       "gender": "Man",
       "technology": "WaveNet",
       "filename": "territory-bonaire.mp3",
-      "sha256": "cc06e5ee6e6244802875bd5b7e0ae4e021345b659114e947bca21aea72882568"
+      "sha256": "01a5e53a6adca70ae58c620fb31902cacdc104f7d4aed51cc398dbd3745d55e9"
     },
     {
       "key": "territory:Curaçao",
       "name": "Curaçao",
-      "text": "Dit is de vlag van Curaçao. In Willemstad staan kleurrijke huizen langs een natuurlijke haven. De historische binnenstad laat zien hoe Nederlandse bouwstijlen zijn aangepast aan het Caribische klimaat.",
+      "text": "Dit is de vlag van Curaçao. Curaçao heeft een mooie blauwe vlag met twee witte sterren en een gele streep. In de hoofdstad Willemstad staan huizen in allerlei vrolijke kleuren. De mensen spreken er onder andere Nederlands en Papiaments. Goedemorgen zeg je in het Papiaments zo: Bon dia! Gerben, opa en oma zijn allemaal al eens op Curaçao geweest. Eduard is natuurlijk heel benieuwd hoe mooi het daar is!",
       "countryCode": "cw",
       "region": "Noord-Amerika",
       "sources": [
@@ -2886,7 +2886,7 @@
       "gender": "Vrouw",
       "technology": "Chirp 3 HD",
       "filename": "territory-curacao.mp3",
-      "sha256": "6fd0516387b1dbdb210b2d6c6e641f25016300d286da0c2a0157a86f180f0735"
+      "sha256": "47bb8f73285b0d0e7ee96cc0c6f5ad24c20e03652ccf86658aaf03ce7cd7bf59"
     },
     {
       "key": "territory:Sint Maarten",
@@ -3027,7 +3027,7 @@
     {
       "key": "region:Antarctica",
       "name": "Antarctica",
-      "text": "Antarctica is het koudste continent en ligt onder een dikke laag ijs. Op en rond het ijs leven pinguïns en zeehonden. Wetenschappers onderzoeken hier het klimaat en de natuur. Antarctica heeft geen landen en geen officiële nationale vlag. True South is een voorgesteld, onofficieel vlagontwerp.",
+      "text": "Brrr, wat is het hier koud! Antarctica is het koudste werelddeel op aarde. Er zijn geen landen, maar Antarctica heeft wel een eigen onofficieel vlagontwerp. Bijna het hele werelddeel is bedekt met sneeuw en enorme hoeveelheden ijs. Hier leven keizerspinguïns en zeehonden. En weet je wat grappig is? Je zult hier nooit een ijsbeer tegenkomen. Die leven helemaal aan de andere kant van de wereld! Voor Eduard is het hier toch een beetje te koud. Die kan beter naar Aruba gaan!",
       "countryCode": "aq",
       "region": "Antarctica",
       "sources": [
@@ -3042,7 +3042,7 @@
       "gender": "Vrouw",
       "technology": "WaveNet",
       "filename": "region-antarctica.mp3",
-      "sha256": "00ba6acae041e3af19b4b703710ff3ef1d5b5df24f8eaff2e8f94e28e027fbb3"
+      "sha256": "600c371f46617a2585100da705b2640d842bc92b9881898d011ece29a8973e10"
     },
     {
       "key": "planet:Zon",

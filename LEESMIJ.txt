@@ -16,6 +16,7 @@ Wereldwijde landen- en gebiedsverhalen
 
 Nederlandse audio
 - De lokale MP3-bestanden staan in audio/ en worden afgespeeld zonder Google Cloud-verbinding.
+- Veertien expliciet goedgekeurde persoonlijke landverhalen zijn toegevoegd aan de openbare editie: Nederland, Spanje, Oekraïne, Armenië, Estland, Luxemburg, Denemarken, Bonaire, Curaçao, Aruba, Australië, Jamaica, de Verenigde Staten en Antarctica.
 - Bekijk eerst de kostenraming en controleer welke clips ontbreken of gewijzigd zijn: .local\python\python.exe tools\generate-audio.py
 - Genereer alleen die clips: .local\python\python.exe tools\generate-audio.py --generate
 - Voor een afzonderlijke land- of gebiedswijziging: controleer de raming met --only-country am (ISO-code of exacte naam), en genereer daarna alleen die clip met --generate --only-country am. Gebieden gebruiken de audiocodes territory:Naam.

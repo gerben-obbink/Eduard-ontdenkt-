@@ -38,6 +38,33 @@ PERSONAL_CONTENT_TERMS = {
     "babushka",
     "dedushka",
     "opa en oma nu ook",
+    "gerben",
+    "marion",
+    "jelle",
+    "bart",
+    "emke",
+    "katja",
+    "roots",
+    "voorouders",
+    "familiegeschiedenis",
+    "opa",
+    "oma",
+}
+PERSONAL_CONTENT_APPROVED_KEYS = {
+    "country:Nederland",
+    "country:Spanje",
+    "country:Oekraïne",
+    "country:Armenië",
+    "country:Estland",
+    "country:Luxemburg",
+    "country:Denemarken",
+    "territory:Bonaire",
+    "territory:Curaçao",
+    "territory:Aruba",
+    "country:Australië",
+    "country:Jamaica",
+    "country:Verenigde Staten",
+    "region:Antarctica",
 }
 def slug(value):
     replacements = {
@@ -50,7 +77,7 @@ def slug(value):
     return re.sub(r"[^a-z0-9-]+", "", value).strip("-")
 
 
-def country_entries():
+def country_entries(allow_personal_content=False):
     source = DATA.read_text(encoding="utf-8")
     block = source.split("const countryData = [", 1)[1].split("];", 1)[0]
     countries = []
@@ -63,7 +90,8 @@ def country_entries():
             voice_override = extras[0] if extras else ""
             sources = extras[1] if len(extras) > 1 else []
             audio_key = extras[2] if len(extras) > 2 and extras[2] else f"country:{name}"
-            prefix = "" if audio_key.startswith("region:") else f"Dit is de vlag van {name}. "
+            has_intro = story.casefold().startswith(f"dit is {name.casefold()},")
+            prefix = "" if audio_key.startswith("region:") or has_intro else f"Dit is de vlag van {name}. "
             countries.append({
                 "key": audio_key,
                 "name": name,
@@ -95,8 +123,18 @@ def country_entries():
     if len(names) != len(set(names)):
         raise RuntimeError("The country and special-region list contains duplicate names.")
     for entry in countries:
-        if any(term in entry["text"].casefold() for term in PERSONAL_CONTENT_TERMS):
-            raise RuntimeError(f"Personal family detail found in public narration for {entry['name']}.")
+        contains_personal_content = any(
+            re.search(rf"(?<!\w){re.escape(term)}(?!\w)", entry["text"].casefold())
+            for term in PERSONAL_CONTENT_TERMS
+        )
+        if contains_personal_content and (
+            not allow_personal_content
+            or entry["key"] not in PERSONAL_CONTENT_APPROVED_KEYS
+        ):
+            raise RuntimeError(
+                f"Personal family detail found in narration for {entry['name']}; "
+                "explicit opt-in is required for an approved story."
+            )
     return countries
 
 
@@ -307,13 +345,17 @@ def synthesize(entry, token):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Generate and cache safe, general Dutch narration MP3s.")
-    parser.add_argument("--generate", action="store_true", help="send only changed, non-personal narration to Google TTS")
-    parser.add_argument("--only-country", help="limit synthesis to one country or territory code or exact name")
+    parser = argparse.ArgumentParser(description="Generate and cache Dutch narration MP3s.")
+    parser.add_argument("--generate", action="store_true", help="send only changed narration to Google TTS")
+    parser.add_argument("--only-country", action="append", help="limit synthesis to a country, territory, or region code or exact name; may be repeated")
+    parser.add_argument("--allow-personal-content", action="store_true", help="explicitly allow the user-approved personal stories selected with --only-country")
     args = parser.parse_args()
 
+    if args.allow_personal_content and not args.only_country:
+        parser.error("--allow-personal-content requires one or more --only-country selections.")
+
     previous = load_manifest()
-    entries = country_entries() + planet_entries()
+    entries = country_entries(allow_personal_content=args.allow_personal_content) + planet_entries()
     voice_counts = assign_voices(entries, previous)
     pending = []
     for entry in entries:
@@ -333,18 +375,31 @@ def main():
 
     selected_entries = entries
     if args.only_country:
-        matches = [
-            entry for entry in entries
-            if entry["key"].startswith(("country:", "territory:"))
-            and (
-                entry["countryCode"].casefold() == args.only_country.casefold()
-                or entry["name"].casefold() == args.only_country.casefold()
-            )
-        ]
-        if len(matches) != 1:
-            raise RuntimeError(f"--only-country must match one country name or ISO code: {args.only_country}")
+        matches = []
+        for selected in args.only_country:
+            selected_matches = [
+                entry for entry in entries
+                if entry["key"].startswith(("country:", "territory:", "region:"))
+                and (
+                    entry["countryCode"].casefold() == selected.casefold()
+                    or entry["name"].casefold() == selected.casefold()
+                )
+            ]
+            if len(selected_matches) != 1:
+                raise RuntimeError(f"--only-country must match one country, territory, or region name or code: {selected}")
+            matches.extend(selected_matches)
+        if len({entry["key"] for entry in matches}) != len(matches):
+            raise RuntimeError("--only-country selections must not contain duplicates.")
+        if args.allow_personal_content:
+            unapproved = [entry["name"] for entry in matches if entry["key"] not in PERSONAL_CONTENT_APPROVED_KEYS]
+            if unapproved:
+                raise RuntimeError(
+                    "Personal-content opt-in is limited to the approved entries; "
+                    f"unapproved selection: {', '.join(unapproved)}."
+                )
         selected_entries = matches
-        pending = [entry for entry in pending if entry["key"] == matches[0]["key"]]
+        selected_keys = {entry["key"] for entry in matches}
+        pending = [entry for entry in pending if entry["key"] in selected_keys]
 
     estimates, total_cost = cost_estimate(pending)
     country_count = sum(item["key"].startswith("country:") for item in entries)
@@ -371,7 +426,7 @@ def main():
     if not pending:
         if not args.only_country:
             save_state(entries)
-        print("The selected MP3 is current; no Google TTS requests were made." if args.only_country else "All MP3s are current; no Google TTS requests were made.")
+        print("The selected MP3s are current; no Google TTS requests were made." if args.only_country else "All MP3s are current; no Google TTS requests were made.")
         return
 
     OUTPUT.mkdir(parents=True, exist_ok=True)
@@ -388,7 +443,10 @@ def main():
 
     if not args.only_country:
         save_state(entries)
-    print(f"Complete: generated {generated} MP3s. No personal story text was sent to Google.")
+    if args.allow_personal_content:
+        print(f"Complete: generated {generated} MP3s for explicitly approved story selections only.")
+    else:
+        print(f"Complete: generated {generated} MP3s. No personal story text was sent to Google.")
 
 
 if __name__ == "__main__":

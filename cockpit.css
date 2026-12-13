@@ -94,6 +94,13 @@
     animation: cockpit-blink 5.7s ease-in-out -2.8s infinite;
   }
 
+  .cockpit-blink-eye--eduard,
+  .cockpit-blink-eye--sam,
+  .cockpit-blink-eye--lisa {
+    display: none;
+    animation: none;
+  }
+
   @keyframes cockpit-blink {
     0%, 91%, 100% { opacity: 0; transform: scaleY(0); }
     93% { opacity: .96; transform: scaleY(1); }

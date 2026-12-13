@@ -4,7 +4,7 @@
   
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#071b33">
-  <meta name="description" content="Ontdek landen, vlaggen en topografie met een rustige interactieve wereldbol.">
+  <meta name="description" content="Ga met Eduard, Sam en Lisa op ontdekkingstocht langs landen, vlaggen en het universum.">
   <title>Eduard ontdekt</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="wheel.css">
@@ -12,8 +12,9 @@
   <link rel="stylesheet" href="universe.css?v=1.9-sam">
   <link rel="stylesheet" href="v1.3.css">
   <link rel="stylesheet" href="avatar.css?v=1.8-universe">
+  <link rel="stylesheet" href="welcome.css?v=1.0-welcome">
 </head>
-<body>
+<body class="welcome-pending">
   <div class="space-scene" aria-hidden="true">
     <div class="space-sun"></div>
     <div class="far-planets"><span></span><span></span><span></span></div>
@@ -27,7 +28,20 @@
       <div class="space-asteroid" id="space-asteroid"><i></i><i></i><i></i></div>
     </div>
   </div>
-  <a class="universe-link" href="universum.html">✦ UNIVERSUM</a>
+  <section class="welcome-screen" id="welcomeScreen" data-language="nl" role="main" aria-label="Welkom bij Eduard ontdekt">
+    <h1 class="visually-hidden">Welkom op de website van Eduard</h1>
+    <div class="welcome-stage">
+      <div class="welcome-art">
+        <picture>
+          <source media="(orientation: portrait) and (max-width: 900px)" srcset="Eduard%20en%20honden%20ontdekken%20de%20wereld%20telefoon.png">
+          <img src="Eduard%20en%20honden%20ontdekken%20de%20wereld%20pc.png" alt="Eduard met zijn honden Sam en Lisa in de ruimte, klaar om samen de wereld te ontdekken." fetchpriority="high" decoding="async">
+        </picture>
+        <button class="welcome-start" id="welcomeStart" type="button" aria-label="Start de ontdekkingstocht"></button>
+      </div>
+      <div class="welcome-wave" aria-hidden="true"></div>
+    </div>
+  </section>
+  <a class="universe-link" href="universum.html" aria-hidden="true" inert>✦ UNIVERSUM</a>
   <dialog id="saturn-info" aria-labelledby="saturn-title">
     <h2 id="saturn-title">Saturnus</h2>
     <p id="saturn-fact">Saturnus is een reuzenplaneet. Zijn ringen bestaan vooral uit ontelbare stukjes ijs.</p>
@@ -35,7 +49,7 @@
     <button id="listen-saturn" type="button">🔊 Luister</button>
     <form method="dialog"><button>Sluiten</button></form>
   </dialog>
-  <main class="game-shell">
+  <main class="game-shell" id="worldApp" tabindex="-1" aria-hidden="true" inert>
     <header class="topbar">
       <a class="brand" href="index.html" aria-label="Wereldwijs met Eduard, startpagina">
         <span class="brand-mark">W</span>
@@ -101,7 +115,7 @@
   <div class="sam-journey sam-journey--foreground" aria-hidden="true">
     <img src="sam-astronaut.png" alt="" width="1254" height="1254" decoding="async">
   </div>
-  <aside class="eduard-host" id="eduardHost" data-speaking="false">
+  <aside class="eduard-host" id="eduardHost" data-speaking="false" aria-hidden="true" inert>
     <button type="button" aria-label="Luister naar Eduard" aria-pressed="false" disabled>
       <img src="eduard-avatar.png" alt="" width="806" height="900" decoding="async">
       <span class="eduard-host__blink" aria-hidden="true"><i></i><i></i></span>
@@ -112,11 +126,12 @@
   <script src="d3-geo.min.js"></script>
   <script src="earth.js?v=1.3"></script>
   <script src="country-data.js?v=1.4-personal"></script>
-  <script src="audio-map.js?v=1.9-sam"></script>
+  <script src="audio-map.js?v=2.0-welcome"></script>
   <script src="audio-playback.js?v=1.6-sam"></script>
   <script src="wheel.js?v=1.4-personal"></script>
   <script src="universe.js?v=1.9-sam"></script>
   <script src="avatar.js?v=1.8-universe"></script>
   <script src="sam-journey.js?v=1.0"></script>
+  <script src="welcome.js?v=1.0-welcome"></script>
 </body>
 </html>

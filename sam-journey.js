@@ -13,6 +13,14 @@
   let travelling = false;
   let greeted = false;
 
+  function isJourneyPaused() {
+    return document.hidden
+      || window.scrollY > 40
+      || document.body.classList.contains('calm')
+      || document.body.classList.contains('welcome-pending')
+      || motionPreference.matches;
+  }
+
   function deferNextJourney(min = 15000, max = 30000) {
     clearTimeout(startTimer);
     startTimer = setTimeout(startJourney, min + Math.random() * (max - min));
@@ -20,7 +28,7 @@
 
   function pauseIfNeeded() {
     if (!travelling) return;
-    if (document.hidden || window.scrollY > 40 || document.body.classList.contains('calm') || motionPreference.matches) {
+    if (isJourneyPaused()) {
       clearTimeout(progressTimer);
       progressTimer = undefined;
       animations.forEach(animation => animation.pause());
@@ -35,7 +43,7 @@
   function startJourney() {
     startTimer = undefined;
     if (motionPreference.matches) return;
-    if (document.hidden || window.scrollY > 40 || document.body.classList.contains('calm')) {
+    if (isJourneyPaused()) {
       deferNextJourney(10000, 15000);
       return;
     }
@@ -70,7 +78,7 @@
   function checkProgress() {
     progressTimer = undefined;
     if (!travelling) return;
-    if (document.hidden || window.scrollY > 40 || document.body.classList.contains('calm') || motionPreference.matches) {
+    if (isJourneyPaused()) {
       pauseIfNeeded();
       return;
     }

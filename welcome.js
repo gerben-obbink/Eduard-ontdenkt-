@@ -85,4 +85,8 @@
     if (event.key === 'Enter' || event.key === ' ') startWelcomeSpeech();
   });
   startButton.addEventListener('click', startLaunch);
+
+  if (new URLSearchParams(window.location.search).get('skipWelcome') === '1') {
+    finishLaunch();
+  }
 })();

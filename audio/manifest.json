@@ -3153,6 +3153,16 @@
       "technology": "WaveNet",
       "filename": "planet-saturnus-dialog.mp3",
       "sha256": "1114f904cc9e4cb6ab1d6852180934020a0314ca4dff004bbb5cb61d6df3127e"
+    },
+    {
+      "key": "avatar:Eduard",
+      "name": "Eduard",
+      "text": "Hallo, ik ben Eduard! Ik ben geboren in 1998 en woon in Nederland.\n\nIk heb twee grote broers, Jelle en Bart, en een lief zusje, Emke. Ik hou heel veel van mijn familie.\n\nIk hou ook erg van reizen en ben regelmatig in Spanje. Ik reis veel samen met Pa Gerben en ontdek graag nieuwe landen.\n\nIk ga graag naar de sportschool. Mijn trainer heet Alejandro en hij is ook mijn goede vriend.\n\nIn Nederland werk ik graag op de zaak en daar is Noud mijn grote vriend. Ik ga ook graag naar de opvang, waar ik leuke dingen doe.\n\nAls ik in Spanje ben, doe ik altijd hele leuke dingen met Sammy.\n\nIk ga ook graag met Mama Katja en Pa Gerben naar een terrasje, want ik hou van gezelligheid en lekker eten. Oma Gerrie en oma Zoya kunnen allebei ontzettend goed koken. Daar kan ik echt van genieten!\n\nIk weet al heel veel over landen, vlaggen en planeten, maar er valt nog zoveel te ontdekken.\n\nDaarom heb ik mijn eigen website!\n\nGaan jullie met mij mee de wereld ontdekken?",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "eduard-intro-nl.mp3",
+      "sha256": "c4ff45cfe0afaba347c5e128bc27282feb6014cee0d6af792cece51c8f84486a"
     }
   ]
 }

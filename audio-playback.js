@@ -10,9 +10,7 @@ window.EduardAudio = (() => {
   }
 
   function play(key, text) {
-    currentAudio?.pause();
-    currentAudio = undefined;
-    window.speechSynthesis?.cancel();
+    stop();
 
     const file = window.EduardAudioFiles?.[key];
     if (!file) {
@@ -24,22 +22,40 @@ window.EduardAudio = (() => {
     const audio = new Audio(`${file}${separator}v=1.4-personal`);
     currentAudio = audio;
     audio.addEventListener("ended", () => {
-      if (currentAudio === audio) currentAudio = undefined;
+      if (currentAudio !== audio) return;
+      currentAudio = undefined;
+      window.dispatchEvent(new CustomEvent("eduard-audio-stopped", {
+        detail: { audio, reason: "ended" }
+      }));
     }, { once: true });
     audio.play().catch(error => {
       if (currentAudio !== audio) return;
       currentAudio = undefined;
+      window.dispatchEvent(new CustomEvent("eduard-audio-stopped", {
+        detail: { audio, reason: "error" }
+      }));
       console.warn('Lokale audio kon niet worden afgespeeld; lokale spraak wordt gebruikt.', error);
       speakLocally(text);
     });
+    return audio;
   }
 
-  function stop() {
-    currentAudio?.pause();
-    currentAudio = undefined;
+  function stop(expectedAudio) {
+    if (expectedAudio && currentAudio !== expectedAudio) return;
+    const stoppedAudio = currentAudio;
+    if (stoppedAudio) {
+      stoppedAudio.pause();
+      stoppedAudio.currentTime = 0;
+      currentAudio = undefined;
+    }
     window.speechSynthesis?.cancel();
+    if (stoppedAudio) {
+      window.dispatchEvent(new CustomEvent("eduard-audio-stopped", {
+        detail: { audio: stoppedAudio, reason: "stopped" }
+      }));
+    }
   }
 
-  window.addEventListener("pagehide", stop);
+  window.addEventListener("pagehide", () => stop());
   return { play, stop };
 })();

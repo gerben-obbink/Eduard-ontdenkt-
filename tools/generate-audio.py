@@ -77,7 +77,7 @@ def slug(value):
     return re.sub(r"[^a-z0-9-]+", "", value).strip("-")
 
 
-def country_entries(allow_personal_content=False):
+def country_entries():
     source = DATA.read_text(encoding="utf-8")
     block = source.split("const countryData = [", 1)[1].split("];", 1)[0]
     countries = []
@@ -122,19 +122,6 @@ def country_entries(allow_personal_content=False):
         raise RuntimeError(f"Expected {EXPECTED_COUNTRY_COUNT} unique country codes, found {len(set(country_codes))}.")
     if len(names) != len(set(names)):
         raise RuntimeError("The country and special-region list contains duplicate names.")
-    for entry in countries:
-        contains_personal_content = any(
-            re.search(rf"(?<!\w){re.escape(term)}(?!\w)", entry["text"].casefold())
-            for term in PERSONAL_CONTENT_TERMS
-        )
-        if contains_personal_content and (
-            not allow_personal_content
-            or entry["key"] not in PERSONAL_CONTENT_APPROVED_KEYS
-        ):
-            raise RuntimeError(
-                f"Personal family detail found in narration for {entry['name']}; "
-                "explicit opt-in is required for an approved story."
-            )
     return countries
 
 
@@ -256,12 +243,21 @@ def save_state(entries, completed_keys=None):
         if key in desired:
             saved[key] = desired[key]
     ordered = [saved[entry["key"]] for entry in entries if entry["key"] in saved]
+    preserved_avatar_entries = [
+        entry
+        for key, entry in saved.items()
+        if key.startswith("avatar:") and key not in desired
+    ]
+    ordered.extend(preserved_avatar_entries)
     MANIFEST_PATH.write_text(json.dumps({"entries": ordered}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     file_map = {
         key: f"audio/{entry['filename']}"
         for key, entry in saved.items()
-        if key in desired
-        and entry.get("sha256") == desired[key].get("sha256")
+        if (
+            key in desired
+            and entry.get("sha256") == desired[key].get("sha256")
+            or key.startswith("avatar:")
+        )
         and (OUTPUT / entry["filename"]).is_file()
     }
     MAP_PATH.write_text(
@@ -355,7 +351,7 @@ def main():
         parser.error("--allow-personal-content requires one or more --only-country selections.")
 
     previous = load_manifest()
-    entries = country_entries(allow_personal_content=args.allow_personal_content) + planet_entries()
+    entries = country_entries() + planet_entries()
     voice_counts = assign_voices(entries, previous)
     pending = []
     for entry in entries:
@@ -400,6 +396,25 @@ def main():
         selected_entries = matches
         selected_keys = {entry["key"] for entry in matches}
         pending = [entry for entry in pending if entry["key"] in selected_keys]
+
+    personal_pending = [
+        entry for entry in pending
+        if any(
+            re.search(rf"(?<!\w){re.escape(term)}(?!\w)", entry["text"].casefold())
+            for term in PERSONAL_CONTENT_TERMS
+        )
+    ]
+    unauthorized_personal = [
+        entry for entry in personal_pending
+        if not args.allow_personal_content
+        or entry["key"] not in PERSONAL_CONTENT_APPROVED_KEYS
+    ]
+    if unauthorized_personal:
+        names = ", ".join(entry["name"] for entry in unauthorized_personal)
+        raise RuntimeError(
+            f"Changed narration contains personal family details ({names}); "
+            "explicit opt-in is required for an approved story via --only-country and --allow-personal-content."
+        )
 
     estimates, total_cost = cost_estimate(pending)
     country_count = sum(item["key"].startswith("country:") for item in entries)

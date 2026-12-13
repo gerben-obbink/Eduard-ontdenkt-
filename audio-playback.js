@@ -56,6 +56,11 @@ window.EduardAudio = (() => {
     }
   }
 
+  function isPlaying() {
+    return Boolean(currentAudio && !currentAudio.ended)
+      || Boolean(window.speechSynthesis?.speaking || window.speechSynthesis?.pending);
+  }
+
   window.addEventListener("pagehide", () => stop());
-  return { play, stop };
+  return { play, stop, isPlaying };
 })();

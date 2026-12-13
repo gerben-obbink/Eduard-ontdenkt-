@@ -3273,6 +3273,16 @@
       "technology": "WaveNet",
       "filename": "eduard-universe-nl-10.mp3",
       "sha256": "a29a6dccbfa733c5adc5a41bf766d86774e62c6d1d95169ce035a8db54da03f2"
+    },
+    {
+      "key": "avatar:Sam",
+      "name": "Sam",
+      "text": "Hi Ed! Woef, woef!",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "sam-greeting-nl.mp3",
+      "sha256": "eaf3ea58ea2e8199f47f12b3f43341b42f73a86dd13f33d6310be1f46063011f"
     }
   ]
 }

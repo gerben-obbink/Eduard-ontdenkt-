@@ -200,10 +200,10 @@
   }
 
   const effects = document.querySelector('#space-effects');
-  const scene = document.querySelector('.solar-scene');
+  const scene = document.querySelector('.solar-scene') || document.querySelector('.space-scene');
   const storyUfo = document.querySelector('#story-ufo');
   const astronaut = document.querySelector('#eduardUniverseHost');
-  if (effects && scene && storyUfo && astronaut) {
+  if (effects && scene) {
     const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const twinkles = document.querySelector('#star-twinkles');
     let flight;
@@ -262,8 +262,11 @@
 
     function spawnAsteroid() {
       const points = [...scene.querySelectorAll('.solar-point[data-planet]:not([data-planet="sun"])')];
-      if (!points.length) return;
-      const target = points[Math.floor(Math.random() * points.length)].getBoundingClientRect();
+      const targetElement = points.length
+        ? points[Math.floor(Math.random() * points.length)]
+        : document.querySelector('#globe');
+      if (!targetElement) return;
+      const target = targetElement.getBoundingClientRect();
       const bounds = scene.getBoundingClientRect();
       const size = randomBetween(26, 54);
       const direction = Math.random() < .5 ? 1 : -1;
@@ -307,7 +310,7 @@
     function scheduleMajorEvent() {
       if (reducedMotion) return;
       schedule(() => {
-        if (document.hidden) {
+        if (document.hidden || document.body.classList.contains('calm')) {
           scheduleMajorEvent();
           return;
         }
@@ -329,7 +332,7 @@
         star.style.setProperty('--star-size', `${randomBetween(1, 3)}px`);
         twinkles.append(star);
         const sparkle = () => schedule(() => {
-          if (document.hidden) {
+          if (document.hidden || document.body.classList.contains('calm')) {
             sparkle();
             return;
           }
@@ -344,96 +347,98 @@
       scheduleMajorEvent();
     }
 
-    function setDepartureProgress(progress) {
-      if (!flight) return;
-      const time = Math.max(0, Math.min(1, progress)) * 1000;
-      flight.currentTime = time;
-      if (ufoFlight) ufoFlight.currentTime = time;
-    }
+    if (storyUfo && astronaut) {
+      function setDepartureProgress(progress) {
+        if (!flight) return;
+        const time = Math.max(0, Math.min(1, progress)) * 1000;
+        flight.currentTime = time;
+        if (ufoFlight) ufoFlight.currentTime = time;
+      }
 
-    window.UniverseEffects = {
-      showStoryUfo() {
-        if (astronaut.classList.contains('is-gone')) return;
-        storyUfo.classList.remove('is-departing');
-        storyUfo.classList.add('is-visible');
-      },
-      startDeparture() {
-        if (astronaut.classList.contains('is-departing')) return;
-        astronaut.classList.add('is-departing');
-        storyUfo.classList.add('is-departing');
-        const flightFrames = reducedMotion ? [
-          { transform: 'translate3d(0,0,0) scale(1)', opacity: 1, offset: 0 },
-          { transform: 'translate3d(24vw,-10vh,0) scale(.72)', opacity: .8, offset: .55 },
-          { transform: 'translate3d(60vw,-26vh,0) scale(.35)', opacity: 0, offset: 1 }
-        ] : [
-          { transform: 'translate3d(0,0,0) rotate(0deg) scale(1)', opacity: 1, offset: 0 },
-          { transform: 'translate3d(10vw,-8vh,0) rotate(8deg) scale(.9)', opacity: .98, offset: .2 },
-          { transform: 'translate3d(30vw,-27vh,0) rotate(20deg) scale(.58)', opacity: .9, offset: .5 },
-          { transform: 'translate3d(59vw,-53vh,0) rotate(38deg) scale(.25)', opacity: .7, offset: .8 },
-          { transform: 'translate3d(82vw,-72vh,0) rotate(62deg) scale(.02)', opacity: 0, offset: 1 }
-        ];
-        flight = astronaut.animate(flightFrames, { duration: 1000, easing: 'linear', fill: 'forwards' });
-        flight.pause();
-        const ufoFrames = reducedMotion ? [
-          { transform: 'translate3d(0,0,0) scale(1)', opacity: 1 },
-          { transform: 'translate3d(35vw,-12vh,0) scale(.35)', opacity: 0 }
-        ] : [
-          { transform: 'translate3d(0,0,0) scale(1)', opacity: 1 },
-          { transform: 'translate3d(52vw,-33vh,0) scale(.12)', opacity: 0 }
-        ];
-        ufoFlight = storyUfo.animate(ufoFrames, { duration: 1000, easing: 'linear', fill: 'forwards' });
-        ufoFlight.pause();
-      },
-      setDepartureProgress,
-      finishDeparture() {
-        if (!flight || astronaut.classList.contains('is-gone') || departureFinish) {
-          if (!departureFinish) this.completeStory();
-          return;
-        }
-        const from = (flight.currentTime || 0) / 1000;
-        const started = performance.now();
-        const finishFrame = now => {
-          const progress = Math.min(1, (now - started) / 1400);
-          setDepartureProgress(from + (1 - from) * progress);
-          if (progress === 1) {
-            departureFinish = undefined;
-            this.completeStory();
-          } else {
-            departureFinish = requestAnimationFrame(finishFrame);
+      window.UniverseEffects = {
+        showStoryUfo() {
+          if (astronaut.classList.contains('is-gone')) return;
+          storyUfo.classList.remove('is-departing');
+          storyUfo.classList.add('is-visible');
+        },
+        startDeparture() {
+          if (astronaut.classList.contains('is-departing')) return;
+          astronaut.classList.add('is-departing');
+          storyUfo.classList.add('is-departing');
+          const flightFrames = reducedMotion ? [
+            { transform: 'translate3d(0,0,0) scale(1)', opacity: 1, offset: 0 },
+            { transform: 'translate3d(24vw,-10vh,0) scale(.72)', opacity: .8, offset: .55 },
+            { transform: 'translate3d(60vw,-26vh,0) scale(.35)', opacity: 0, offset: 1 }
+          ] : [
+            { transform: 'translate3d(0,0,0) rotate(0deg) scale(1)', opacity: 1, offset: 0 },
+            { transform: 'translate3d(10vw,-8vh,0) rotate(8deg) scale(.9)', opacity: .98, offset: .2 },
+            { transform: 'translate3d(30vw,-27vh,0) rotate(20deg) scale(.58)', opacity: .9, offset: .5 },
+            { transform: 'translate3d(59vw,-53vh,0) rotate(38deg) scale(.25)', opacity: .7, offset: .8 },
+            { transform: 'translate3d(82vw,-72vh,0) rotate(62deg) scale(.02)', opacity: 0, offset: 1 }
+          ];
+          flight = astronaut.animate(flightFrames, { duration: 1000, easing: 'linear', fill: 'forwards' });
+          flight.pause();
+          const ufoFrames = reducedMotion ? [
+            { transform: 'translate3d(0,0,0) scale(1)', opacity: 1 },
+            { transform: 'translate3d(35vw,-12vh,0) scale(.35)', opacity: 0 }
+          ] : [
+            { transform: 'translate3d(0,0,0) scale(1)', opacity: 1 },
+            { transform: 'translate3d(52vw,-33vh,0) scale(.12)', opacity: 0 }
+          ];
+          ufoFlight = storyUfo.animate(ufoFrames, { duration: 1000, easing: 'linear', fill: 'forwards' });
+          ufoFlight.pause();
+        },
+        setDepartureProgress,
+        finishDeparture() {
+          if (!flight || astronaut.classList.contains('is-gone') || departureFinish) {
+            if (!departureFinish) this.completeStory();
+            return;
           }
-        };
-        departureFinish = requestAnimationFrame(finishFrame);
-      },
-      completeStory() {
-        if (!astronaut.classList.contains('is-departing')) return;
-        if (departureFinish) cancelAnimationFrame(departureFinish);
-        departureFinish = undefined;
-        setDepartureProgress(1);
-        astronaut.classList.add('is-gone');
-        storyUfo.classList.add('is-gone');
-      },
-      cancelStory() {
-        if (astronaut.classList.contains('is-departing')) return;
-        if (departureFinish) cancelAnimationFrame(departureFinish);
-        departureFinish = undefined;
+          const from = (flight.currentTime || 0) / 1000;
+          const started = performance.now();
+          const finishFrame = now => {
+            const progress = Math.min(1, (now - started) / 1400);
+            setDepartureProgress(from + (1 - from) * progress);
+            if (progress === 1) {
+              departureFinish = undefined;
+              this.completeStory();
+            } else {
+              departureFinish = requestAnimationFrame(finishFrame);
+            }
+          };
+          departureFinish = requestAnimationFrame(finishFrame);
+        },
+        completeStory() {
+          if (!astronaut.classList.contains('is-departing')) return;
+          if (departureFinish) cancelAnimationFrame(departureFinish);
+          departureFinish = undefined;
+          setDepartureProgress(1);
+          astronaut.classList.add('is-gone');
+          storyUfo.classList.add('is-gone');
+        },
+        cancelStory() {
+          if (astronaut.classList.contains('is-departing')) return;
+          if (departureFinish) cancelAnimationFrame(departureFinish);
+          departureFinish = undefined;
+          flight?.cancel();
+          ufoFlight?.cancel();
+          if (departureFinish) cancelAnimationFrame(departureFinish);
+          flight = undefined;
+          ufoFlight = undefined;
+          departureFinish = undefined;
+          storyUfo.classList.remove('is-visible', 'is-departing', 'is-gone');
+        }
+      };
+
+      window.addEventListener('pageshow', event => {
+        if (!event.persisted) return;
         flight?.cancel();
         ufoFlight?.cancel();
-        if (departureFinish) cancelAnimationFrame(departureFinish);
         flight = undefined;
         ufoFlight = undefined;
-        departureFinish = undefined;
+        astronaut.classList.remove('is-departing', 'is-gone');
         storyUfo.classList.remove('is-visible', 'is-departing', 'is-gone');
-      }
-    };
-
-    window.addEventListener('pageshow', event => {
-      if (!event.persisted) return;
-      flight?.cancel();
-      ufoFlight?.cancel();
-      flight = undefined;
-      ufoFlight = undefined;
-      astronaut.classList.remove('is-departing', 'is-gone');
-      storyUfo.classList.remove('is-visible', 'is-departing', 'is-gone');
-    });
+      });
+    }
   }
 }

@@ -121,3 +121,48 @@ body:has(.universe-link){padding-bottom:4rem}
 @keyframes sun-surface{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){.open-universe .solar-point[data-planet=sun] canvas,.open-universe .solar-stars i{animation:none}}
 @media(max-height:500px) and (orientation:landscape){.open-universe .universe-page{padding-top:6px;padding-bottom:6px}.open-universe .solar-scene{padding:2px 0;gap:4px}.open-universe .solar-line{min-height:clamp(140px,38svh,185px)}.planet-drawer>summary{margin-top:0}}
+.calm .space-effects{visibility:hidden}
+.calm .sam-journey.is-traveling{animation-duration:120s!important}
+.game-shell{z-index:2}
+.globe-shade{background:radial-gradient(circle at 22% 38%,rgba(255,204,131,.2),transparent 37%),radial-gradient(circle at 33% 28%,rgba(255,255,255,.2),transparent 30%),linear-gradient(90deg,rgba(0,0,0,.08),transparent 25%,transparent 57%,rgba(0,0,0,.58))}
+.sam-journey{position:fixed;inset:0 auto auto 0;z-index:1;width:clamp(74px,18vh,220px);aspect-ratio:1;opacity:0;pointer-events:none;visibility:hidden;transform-origin:center;contain:layout paint}
+.sam-journey img{display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none}
+.sam-journey--foreground{z-index:3}
+.sam-journey.is-traveling{visibility:visible;will-change:transform,opacity}
+.sam-journey--behind.is-traveling{animation:sam-flight-route 120s linear both,sam-flight-depth 120s linear both}
+.sam-journey--foreground.is-traveling{animation:sam-flight-route 120s linear both,sam-flight-foreground 120s linear both}
+@keyframes sam-flight-route{
+  0%{transform:translate3d(-4vw,42vh,0) scale(.012) rotate(-8deg)}
+  25%{transform:translate3d(14vw,38vh,0) scale(.055) rotate(4deg)}
+  50%{transform:translate3d(35vw,42vh,0) scale(.15) rotate(-4deg)}
+  58%{transform:translate3d(46vw,41vh,0) scale(.19) rotate(3deg)}
+  60%{transform:translate3d(49vw,40vh,0) scale(.2) rotate(5deg)}
+  66.67%{transform:translate3d(61vw,34vh,0) scale(.18) rotate(1deg)}
+  70%{transform:translate3d(65vw,34vh,0) scale(.22) rotate(-4deg)}
+  83.33%{transform:translate3d(min(73vw,calc(100vw - 125px)),clamp(45vh,54vh,58vh),0) scale(.45) rotate(3deg)}
+  88%{transform:translate3d(min(79vw,calc(100vw - 125px)),clamp(45vh,58vh,62vh),0) scale(.6) rotate(-3deg)}
+  95%{transform:translate3d(94vw,69vh,0) scale(.72) rotate(4deg)}
+  100%{transform:translate3d(115vw,65vh,0) scale(.5) rotate(10deg)}
+}
+@keyframes sam-flight-depth{
+  0%{opacity:.08}
+  25%{opacity:.28}
+  50%{opacity:.55}
+  58%{opacity:.7}
+  60%,66.67%{opacity:0}
+  68%{opacity:.55}
+  82%{opacity:.75}
+  83.33%,100%{opacity:0}
+}
+@keyframes sam-flight-foreground{
+  0%,82.8%{opacity:0}
+  83.33%{opacity:.78}
+  86%{opacity:.95}
+  92%{opacity:1}
+  97%{opacity:.82}
+  100%{opacity:0}
+}
+@media(max-width:600px){
+  .sam-journey{width:clamp(74px,18vh,170px)}
+}
+@media(prefers-reduced-motion:reduce){.sam-journey{display:none!important}}

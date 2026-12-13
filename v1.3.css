@@ -1,0 +1,265 @@
+.topbar {
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.topbar .brand {
+  margin-right: auto;
+}
+
+.saturn-trigger {
+  position: static;
+  top: auto;
+  right: auto;
+  width: auto;
+  aspect-ratio: auto;
+  min-height: 44px;
+  padding: 9px 14px;
+  border: 1px solid rgba(255,255,255,.25);
+  border-radius: 999px;
+  color: #dcedf8;
+  background: rgba(255,255,255,.08);
+  cursor: pointer;
+}
+
+.space-scene {
+  background:
+    radial-gradient(ellipse at 50% 45%, rgba(245,156,78,.11), transparent 34%),
+    radial-gradient(ellipse at 17% 72%, rgba(46,111,164,.18), transparent 38%),
+    radial-gradient(circle at 75% 23%, #142e49 0%, #09182c 55%, #050e20 100%);
+}
+
+.space-scene::before {
+  animation: star-shimmer 17s ease-in-out infinite alternate;
+}
+
+.space-scene::after {
+  animation: star-glimmer 9s ease-in-out infinite alternate;
+}
+
+.space-sun {
+  position: absolute;
+  left: 50%;
+  top: 45%;
+  width: clamp(240px, 48vw, 600px);
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,224,153,.22), rgba(255,161,70,.15) 31%, rgba(242,112,57,.06) 57%, transparent 72%);
+  filter: blur(7px);
+  animation: warm-sun 12s ease-in-out infinite alternate;
+}
+
+.far-planets {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.far-planets span {
+  position: absolute;
+  display: block;
+  width: 18px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  opacity: .68;
+  box-shadow: 0 0 18px currentColor;
+  animation: distant-drift 19s ease-in-out infinite alternate;
+}
+
+.far-planets span:nth-child(1) {
+  left: 12%;
+  top: 61%;
+  width: clamp(12px, 2vw, 24px);
+  color: #8bc9e8;
+  background: radial-gradient(circle at 34% 30%, #e0f4ff, #4488ae 58%, #1b385e);
+}
+
+.far-planets span:nth-child(2) {
+  right: 12%;
+  top: 71%;
+  width: clamp(20px, 3.2vw, 42px);
+  color: #d6a5ca;
+  background: radial-gradient(circle at 33% 30%, #ffe1d4, #aa658f 58%, #443057);
+  animation-delay: -7s;
+}
+
+.far-planets span:nth-child(3) {
+  left: 75%;
+  top: 8%;
+  width: clamp(10px, 1.5vw, 19px);
+  color: #d8c590;
+  background: radial-gradient(circle at 32% 28%, #fff3cc, #9f865c 61%, #403d43);
+  animation-delay: -12s;
+}
+
+.moon-photo {
+  animation: moon-drift 26s ease-in-out infinite alternate;
+}
+
+.saturn-photo {
+  animation: saturn-drift 31s ease-in-out infinite alternate;
+}
+
+.space-meteor {
+  position: absolute;
+  top: 29%;
+  left: 16%;
+  width: clamp(54px, 9vw, 124px);
+  height: 2px;
+  border-radius: 50%;
+  opacity: 0;
+  background: linear-gradient(90deg, transparent, #9ed5ff 75%, #fff);
+  filter: drop-shadow(0 0 5px #8fcaff);
+  transform: rotate(24deg);
+  animation: falling-star 23s linear infinite;
+}
+
+.space-meteor + .space-meteor {
+  top: 64%;
+  left: 76%;
+  width: clamp(42px, 7vw, 96px);
+  animation-name: falling-star-reverse;
+  animation-delay: -12s;
+}
+
+.globe .target-pin {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  pointer-events: none;
+}
+
+.globe .target-marker {
+  display: block;
+  width: 14px;
+  height: 14px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: #ffca66;
+  box-shadow: 0 0 0 5px rgba(255,202,102,.2), 0 0 22px 9px rgba(255,211,124,.82);
+}
+
+.globe .target-label {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 50%;
+  max-width: min(45vw, 220px);
+  padding: 6px 10px;
+  overflow: hidden;
+  border: 1px solid rgba(215,244,255,.72);
+  border-radius: 999px;
+  color: #fff;
+  background: rgba(5,26,47,.9);
+  box-shadow: 0 3px 14px rgba(0,0,0,.4);
+  font-size: clamp(.68rem, 2.4vw, .86rem);
+  font-weight: 800;
+  line-height: 1.15;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  transform: translateX(-50%);
+}
+
+.wheel-layout .globe-status.error {
+  display: block;
+  width: 100%;
+  min-height: 24px;
+  color: #ffd2bf;
+}
+
+.continent-bar {
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 7.25rem), 1fr));
+  gap: 8px;
+  padding: 0 clamp(0px, 2vw, 14px);
+}
+
+.continent-bar button {
+  min-width: 0;
+  min-height: 46px;
+  padding: 8px 10px;
+  line-height: 1.2;
+  white-space: normal;
+}
+
+.continent-bar button:focus-visible,
+.saturn-trigger:focus-visible {
+  outline: 3px solid #ffc857;
+  outline-offset: 3px;
+}
+
+@keyframes star-shimmer {
+  from { opacity: .2; }
+  to { opacity: .43; }
+}
+
+@keyframes star-glimmer {
+  0%, 100% { opacity: .15; }
+  42% { opacity: .38; }
+  67% { opacity: .23; }
+}
+
+@keyframes warm-sun {
+  from { opacity: .7; filter: blur(9px); }
+  to { opacity: 1; filter: blur(4px); }
+}
+
+@keyframes distant-drift {
+  from { transform: translate3d(-4px, -7px, 0); }
+  to { transform: translate3d(6px, 8px, 0); }
+}
+
+@keyframes moon-drift {
+  from { transform: translate3d(-3px, -6px, 0); }
+  to { transform: translate3d(5px, 8px, 0); }
+}
+
+@keyframes saturn-drift {
+  from { transform: rotate(-23deg) translateY(-5px); }
+  to { transform: rotate(-20deg) translateY(7px); }
+}
+
+@keyframes falling-star {
+  0%, 12%, 100% { opacity: 0; transform: translate(0, 0) rotate(24deg); }
+  14% { opacity: .9; }
+  19% { opacity: 0; transform: translate(27vw, 13vw) rotate(24deg); }
+}
+
+@keyframes falling-star-reverse {
+  0%, 53%, 100% { opacity: 0; transform: translate(0, 0) rotate(152deg); }
+  55% { opacity: .85; }
+  60% { opacity: 0; transform: translate(-24vw, 14vw) rotate(152deg); }
+}
+
+@media (max-width: 520px) {
+  .continent-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 420px;
+  }
+
+  .topbar .brand {
+    flex-basis: 100%;
+  }
+
+  .saturn-trigger,
+  #calmButton {
+    flex: 1 1 auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .space-scene::before,
+  .space-scene::after,
+  .space-sun,
+  .far-planets span,
+  .moon-photo,
+  .saturn-photo,
+  .space-meteor {
+    animation: none;
+  }
+}

@@ -54,12 +54,11 @@ function render(){
 }
 function move(by){
   if(items.length<2)return;
-  const view=regions[region];
-  if(view)window.focusEarth(view[0],view[1],region,true,view[2]);
-  else window.resumeEarth();
   window.EduardAudio?.stop();
   if('speechSynthesis' in window) speechSynthesis.cancel();
   index=wrap(index+by); revealed=false; nameBox.textContent=''; factBox.hidden=true; replay.hidden=true; render();
+  const [name,lat,lon,,,code]=items[index];
+  window.focusEarth?.(lat,lon,name,false,undefined,code);
 }
 let currentUtterance;
 function say(text){
@@ -86,12 +85,12 @@ buttons[0].onclick=()=>move(-1);
 buttons[2].onclick=()=>move(1);
 buttons[1].onclick=()=>{
   if(performance.now()-swipedAt<350)return;
-  const [name,lat,lon]=items[index];
+  const [name]=items[index];
   nameBox.textContent=name; revealed=true; replay.hidden=!window.EduardAudio&&!('speechSynthesis' in window);
   factBox.textContent=items[index][4];
   factBox.hidden=false;
+  window.focusEarth?.(items[index][1],items[index][2],name,false,undefined,items[index][5]);
   speakCountry();
-  window.focusEarth?.(lat,lon,name,false,regions[region]?.[2]??1);
   document.querySelector('#globeStatus').textContent='';
 };
 replay.onclick=()=>{if(revealed)speakCountry()};

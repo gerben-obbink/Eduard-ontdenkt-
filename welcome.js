@@ -67,6 +67,7 @@
     startWelcomeSpeech();
     startButton.classList.add('is-pressed');
     startButton.disabled = true;
+    window.setTimeout(() => startButton.classList.remove('is-pressed'), 900);
     screen.classList.add('is-launching');
 
     const launchSound = new Audio('audio/space-launch.wav?v=1.0-welcome');

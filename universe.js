@@ -162,7 +162,7 @@
           if(now-last<65)return;
           const dt=Math.min(100,now-last);last=now;
           if(document.hidden||story.open||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-          turn=(turn+dt/85000)%1;
+          turn=(turn+dt/65385)%1;
           for(const [i,u,y,l] of samples){
             const j=4*(y*img.width+Math.floor(((u+turn)%1)*img.width));
             frame.data[i]=data[j]*l;frame.data[i+1]=data[j+1]*l;frame.data[i+2]=data[j+2]*l;frame.data[i+3]=255;
@@ -197,5 +197,243 @@
       lastWheel=performance.now();move((e.deltaX||e.deltaY)>0?1:-1);
     },{passive:false});
     window.addEventListener('pagehide',()=>window.EduardAudio?.stop());
+  }
+
+  const effects = document.querySelector('#space-effects');
+  const scene = document.querySelector('.solar-scene');
+  const storyUfo = document.querySelector('#story-ufo');
+  const astronaut = document.querySelector('#eduardUniverseHost');
+  if (effects && scene && storyUfo && astronaut) {
+    const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const twinkles = document.querySelector('#star-twinkles');
+    let flight;
+    let ufoFlight;
+    let departureFinish;
+    let previousEvent;
+
+    function randomBetween(min, max) {
+      return min + Math.random() * (max - min);
+    }
+
+    function schedule(callback, min, max) {
+      return setTimeout(callback, randomBetween(min, max));
+    }
+
+    function makeMeteor(startX, startY, direction, length, duration) {
+      const meteor = document.createElement('i');
+      const distance = randomBetween(18, 38);
+      meteor.className = 'space-meteor';
+      meteor.style.left = `${startX}%`;
+      meteor.style.top = `${startY}%`;
+      meteor.style.setProperty('--meteor-length', `${length}px`);
+      meteor.style.setProperty('--meteor-duration', `${duration}s`);
+      meteor.style.setProperty('--meteor-dx', `${Math.cos(direction) * distance}vw`);
+      meteor.style.setProperty('--meteor-dy', `${Math.sin(direction) * distance}vw`);
+      meteor.style.setProperty('--meteor-angle', `${direction * 180 / Math.PI}deg`);
+      meteor.style.setProperty('--meteor-glow', randomBetween(.35, .9).toFixed(2));
+      effects.append(meteor);
+      meteor.addEventListener('animationend', () => meteor.remove(), { once: true });
+    }
+
+    function createUfo(className) {
+      const ufo = document.createElement('div');
+      ufo.className = className;
+      ufo.setAttribute('aria-hidden', 'true');
+      ufo.innerHTML = '<span class="space-ufo__body"><i></i><i></i><i></i></span>';
+      return ufo;
+    }
+
+    function spawnAmbientUfo() {
+      const direction = Math.random() < .5 ? 1 : -1;
+      const distance = randomBetween(72, 118);
+      const scale = randomBetween(.45, 1.15);
+      const ufo = createUfo('space-ufo space-ufo--ambient');
+      ufo.style.left = direction > 0 ? '-16%' : '116%';
+      ufo.style.top = `${randomBetween(12, 76)}%`;
+      ufo.style.setProperty('--ufo-dx', `${direction * distance}vw`);
+      ufo.style.setProperty('--ufo-dy', `${randomBetween(-15, 15)}vh`);
+      ufo.style.setProperty('--ufo-scale', scale.toFixed(2));
+      ufo.style.setProperty('--ufo-end-scale', (scale * .68).toFixed(2));
+      ufo.style.setProperty('--ufo-duration', `${randomBetween(7, 12).toFixed(1)}s`);
+      ufo.style.zIndex = Math.random() < .5 ? '1' : '3';
+      effects.append(ufo);
+      ufo.addEventListener('animationend', () => ufo.remove(), { once: true });
+    }
+
+    function spawnAsteroid() {
+      const points = [...scene.querySelectorAll('.solar-point[data-planet]:not([data-planet="sun"])')];
+      if (!points.length) return;
+      const target = points[Math.floor(Math.random() * points.length)].getBoundingClientRect();
+      const bounds = scene.getBoundingClientRect();
+      const size = randomBetween(26, 54);
+      const direction = Math.random() < .5 ? 1 : -1;
+      const dx = direction * randomBetween(24, 38);
+      const dy = randomBetween(-8, 8);
+      const gap = size * randomBetween(1.05, 1.45);
+      const x = target.left + target.width / 2 - bounds.left - (dx / 2) * bounds.width / 100;
+      const y = target.top + target.height / 2 - bounds.top + gap - (dy / 2) * bounds.height / 100;
+      const asteroid = document.querySelector('#space-asteroid');
+      asteroid.style.left = `${(x / bounds.width) * 100}%`;
+      asteroid.style.top = `${(y / bounds.height) * 100}%`;
+      asteroid.style.setProperty('--rock-size', `${size}px`);
+      asteroid.style.setProperty('--rock-dx', `${dx}vw`);
+      asteroid.style.setProperty('--rock-dy', `${dy}vw`);
+      asteroid.style.setProperty('--rock-half-dx', `${dx * .52}vw`);
+      asteroid.style.setProperty('--rock-half-dy', `${dy * .52}vw`);
+      asteroid.style.setProperty('--rock-duration', `${randomBetween(8, 13).toFixed(1)}s`);
+      asteroid.style.zIndex = Math.random() < .5 ? '1' : '3';
+      asteroid.classList.remove('is-moving');
+      void asteroid.offsetWidth;
+      asteroid.classList.add('is-moving');
+    }
+
+    function spawnMeteorEvent(shower) {
+      const count = shower ? Math.floor(randomBetween(3, 6)) : 1;
+      const direction = randomBetween(-Math.PI, Math.PI);
+      for (let index = 0; index < count; index += 1) {
+        const delay = index * randomBetween(80, 190);
+        setTimeout(() => {
+          makeMeteor(
+            shower ? randomBetween(8, 82) : randomBetween(18, 78),
+            shower ? randomBetween(8, 68) : randomBetween(12, 72),
+            direction + randomBetween(-.16, .16),
+            shower ? randomBetween(90, 190) : randomBetween(72, 135),
+            randomBetween(1.1, 2.4)
+          );
+        }, delay);
+      }
+    }
+
+    function scheduleMajorEvent() {
+      if (reducedMotion) return;
+      schedule(() => {
+        if (document.hidden) {
+          scheduleMajorEvent();
+          return;
+        }
+        const events = ['ufo', 'asteroid', 'meteor', 'shower'].filter(item => item !== previousEvent);
+        const selected = events[Math.floor(Math.random() * events.length)];
+        previousEvent = selected;
+        if (selected === 'ufo') spawnAmbientUfo();
+        else if (selected === 'asteroid') spawnAsteroid();
+        else spawnMeteorEvent(selected === 'shower');
+        scheduleMajorEvent();
+      }, previousEvent ? 12000 : 7000, previousEvent ? 23000 : 15000);
+    }
+
+    if (!reducedMotion && twinkles) {
+      for (let index = 0; index < 24; index += 1) {
+        const star = document.createElement('i');
+        star.style.left = `${randomBetween(2, 98)}%`;
+        star.style.top = `${randomBetween(4, 96)}%`;
+        star.style.setProperty('--star-size', `${randomBetween(1, 3)}px`);
+        twinkles.append(star);
+        const sparkle = () => schedule(() => {
+          if (document.hidden) {
+            sparkle();
+            return;
+          }
+          star.classList.add('is-bright');
+          star.addEventListener('animationend', () => {
+            star.classList.remove('is-bright');
+            sparkle();
+          }, { once: true });
+        }, 1200, 8000);
+        sparkle();
+      }
+      scheduleMajorEvent();
+    }
+
+    function setDepartureProgress(progress) {
+      if (!flight) return;
+      const time = Math.max(0, Math.min(1, progress)) * 1000;
+      flight.currentTime = time;
+      if (ufoFlight) ufoFlight.currentTime = time;
+    }
+
+    window.UniverseEffects = {
+      showStoryUfo() {
+        if (astronaut.classList.contains('is-gone')) return;
+        storyUfo.classList.remove('is-departing');
+        storyUfo.classList.add('is-visible');
+      },
+      startDeparture() {
+        if (astronaut.classList.contains('is-departing')) return;
+        astronaut.classList.add('is-departing');
+        storyUfo.classList.add('is-departing');
+        const flightFrames = reducedMotion ? [
+          { transform: 'translate3d(0,0,0) scale(1)', opacity: 1, offset: 0 },
+          { transform: 'translate3d(24vw,-10vh,0) scale(.72)', opacity: .8, offset: .55 },
+          { transform: 'translate3d(60vw,-26vh,0) scale(.35)', opacity: 0, offset: 1 }
+        ] : [
+          { transform: 'translate3d(0,0,0) rotate(0deg) scale(1)', opacity: 1, offset: 0 },
+          { transform: 'translate3d(10vw,-8vh,0) rotate(8deg) scale(.9)', opacity: .98, offset: .2 },
+          { transform: 'translate3d(30vw,-27vh,0) rotate(20deg) scale(.58)', opacity: .9, offset: .5 },
+          { transform: 'translate3d(59vw,-53vh,0) rotate(38deg) scale(.25)', opacity: .7, offset: .8 },
+          { transform: 'translate3d(82vw,-72vh,0) rotate(62deg) scale(.02)', opacity: 0, offset: 1 }
+        ];
+        flight = astronaut.animate(flightFrames, { duration: 1000, easing: 'linear', fill: 'forwards' });
+        flight.pause();
+        const ufoFrames = reducedMotion ? [
+          { transform: 'translate3d(0,0,0) scale(1)', opacity: 1 },
+          { transform: 'translate3d(35vw,-12vh,0) scale(.35)', opacity: 0 }
+        ] : [
+          { transform: 'translate3d(0,0,0) scale(1)', opacity: 1 },
+          { transform: 'translate3d(52vw,-33vh,0) scale(.12)', opacity: 0 }
+        ];
+        ufoFlight = storyUfo.animate(ufoFrames, { duration: 1000, easing: 'linear', fill: 'forwards' });
+        ufoFlight.pause();
+      },
+      setDepartureProgress,
+      finishDeparture() {
+        if (!flight || astronaut.classList.contains('is-gone') || departureFinish) {
+          if (!departureFinish) this.completeStory();
+          return;
+        }
+        const from = (flight.currentTime || 0) / 1000;
+        const started = performance.now();
+        const finishFrame = now => {
+          const progress = Math.min(1, (now - started) / 1400);
+          setDepartureProgress(from + (1 - from) * progress);
+          if (progress === 1) {
+            departureFinish = undefined;
+            this.completeStory();
+          } else {
+            departureFinish = requestAnimationFrame(finishFrame);
+          }
+        };
+        departureFinish = requestAnimationFrame(finishFrame);
+      },
+      completeStory() {
+        if (!astronaut.classList.contains('is-departing')) return;
+        if (departureFinish) cancelAnimationFrame(departureFinish);
+        departureFinish = undefined;
+        setDepartureProgress(1);
+        astronaut.classList.add('is-gone');
+        storyUfo.classList.add('is-gone');
+      },
+      cancelStory() {
+        if (astronaut.classList.contains('is-departing')) return;
+        if (departureFinish) cancelAnimationFrame(departureFinish);
+        departureFinish = undefined;
+        flight?.cancel();
+        ufoFlight?.cancel();
+        if (departureFinish) cancelAnimationFrame(departureFinish);
+        flight = undefined;
+        ufoFlight = undefined;
+        departureFinish = undefined;
+        storyUfo.classList.remove('is-visible', 'is-departing', 'is-gone');
+      }
+    };
+
+    window.addEventListener('pageshow', event => {
+      if (!event.persisted) return;
+      flight?.cancel();
+      ufoFlight?.cancel();
+      flight = undefined;
+      ufoFlight = undefined;
+      astronaut.classList.remove('is-departing', 'is-gone');
+      storyUfo.classList.remove('is-visible', 'is-departing', 'is-gone');
+    });
   }
 }

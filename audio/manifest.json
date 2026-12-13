@@ -3173,6 +3173,106 @@
       "technology": "WaveNet",
       "filename": "eduard-universe-nl.mp3",
       "sha256": "3caf208855779b694e37a11813c4bb11e3793e1524a1d6692687a540eeec1733"
+    },
+    {
+      "key": "avatar:Eduard-Universum-01",
+      "name": "Astronaut Eduard",
+      "text": "Hallo allemaal! Hier is astronaut Eduard! Toen ik nog klein was, vond ik de planeten, de maan en de sterren al ontzettend interessant. Inmiddels weet ik er al heel veel van, maar ik wil nog veel meer ontdekken!",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "eduard-universe-nl-01.mp3",
+      "sha256": "b4cc23cd6d13bc0fece01ab41136626356eca121d3de495c1f5da58d00a7638e"
+    },
+    {
+      "key": "avatar:Eduard-Universum-02",
+      "name": "Astronaut Eduard",
+      "text": "Ik vind Saturnus met zijn prachtige ringen heel bijzonder. Jupiter is de grootste planeet van ons zonnestelsel. En de zon? Dat is eigenlijk een enorme, gloeiende ster!",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "eduard-universe-nl-02.mp3",
+      "sha256": "dd6cda7609098f431adf46c70b0151b542051533b4634bca7efad57e84970d11"
+    },
+    {
+      "key": "avatar:Eduard-Universum-03",
+      "name": "Astronaut Eduard",
+      "text": "Maar ik heb nog een hele belangrijke vraag. Zouden er ergens in het grote heelal buitenaardse wezens leven? En bestaan er echt vliegende schotels?",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "eduard-universe-nl-03.mp3",
+      "sha256": "38d29a587794825a7a3fba10d91a5ddee178d5749d67772c618bdbb0913f4740"
+    },
+    {
+      "key": "avatar:Eduard-Universum-04",
+      "name": "Astronaut Eduard",
+      "text": "Ik heb zelf nog nooit een UFO gezien. Maar misschien kom ik er tijdens mijn ruimtereis wel eentje tegen. Wie weet!",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "eduard-universe-nl-04.mp3",
+      "sha256": "620bdfbe4185a6274122fe5f2c29256d85920c5e147e756df0e15e49b12793b6"
+    },
+    {
+      "key": "avatar:Eduard-Universum-05",
+      "name": "Astronaut Eduard",
+      "text": "Daarom heb ik besloten om zelf op ontdekkingsreis te gaan. Mijn astronautenpak heb ik al aan en ik ben helemaal klaar voor vertrek.",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "eduard-universe-nl-05.mp3",
+      "sha256": "7eb3993f416100189b18f8331bcfe09a36c72563bb2c52acb026c2df55b604b5"
+    },
+    {
+      "key": "avatar:Eduard-Universum-06",
+      "name": "Astronaut Eduard",
+      "text": "Hé, wacht eens even!",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "eduard-universe-nl-06.mp3",
+      "sha256": "2f737a1afb38cb01623901c371b8d67ee942a2641262f5ea0a04e92d9489c87b"
+    },
+    {
+      "key": "avatar:Eduard-Universum-07",
+      "name": "Astronaut Eduard",
+      "text": "Wat vliegt daar voorbij?",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "eduard-universe-nl-07.mp3",
+      "sha256": "fc37d0c309a37dd55c328ff3404ffcbb12bd94b53078dd4cb4ae79f900c28bb3"
+    },
+    {
+      "key": "avatar:Eduard-Universum-08",
+      "name": "Astronaut Eduard",
+      "text": "Dat lijkt wel een UFO!",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "eduard-universe-nl-08.mp3",
+      "sha256": "b280b0fa360b98db411f9ef3c1bfb04d351c7761b30c2eca31947f63ba9ab939"
+    },
+    {
+      "key": "avatar:Eduard-Universum-09",
+      "name": "Astronaut Eduard",
+      "text": "Daar ga ik snel achteraan, want daar wil ik meer over weten!",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "eduard-universe-nl-09.mp3",
+      "sha256": "202be9e4dfac215b85bf959ce7316efed61ff09ec98956cd2f190d44e2dd3068"
+    },
+    {
+      "key": "avatar:Eduard-Universum-10",
+      "name": "Astronaut Eduard",
+      "text": "Tot straks allemaal! Ik ga het heelal ontdekken!",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "eduard-universe-nl-10.mp3",
+      "sha256": "a29a6dccbfa733c5adc5a41bf766d86774e62c6d1d95169ce035a8db54da03f2"
     }
   ]
 }

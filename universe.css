@@ -43,7 +43,7 @@ body:has(.universe-link){padding-bottom:4rem}
 .open-universe .solar-point span{font-size:clamp(.65rem,1.3vw,.9rem);text-shadow:0 1px 5px #000;white-space:nowrap}
 .open-universe .solar-point:hover,.open-universe .solar-point:focus-visible{background:transparent}
 @keyframes scene-float{from{transform:translate(-3px,-6px) rotate(-2deg)}to{transform:translate(5px,7px) rotate(2deg)}}
-.solar-point[data-planet=sun]{--x:13%;--y:56%;--width:27%;--max:335px;--speed:24s;filter:drop-shadow(0 0 22px #ffc14c66)}
+.solar-point[data-planet=sun]{--x:13%;--y:38%;--width:27%;--max:335px;--speed:24s;filter:drop-shadow(0 0 22px #ffc14c66)}
 .solar-point[data-planet=mercury]{--x:30%;--y:71%;--width:6%;--max:78px;--delay:-3s}
 .solar-point[data-planet=venus]{--x:39%;--y:50%;--width:10%;--max:126px;--delay:-7s}
 .solar-point[data-planet=earth]{--x:49%;--y:64%;--width:10%;--max:130px;--delay:-2s}
@@ -55,7 +55,43 @@ body:has(.universe-link){padding-bottom:4rem}
 .open-universe .solar-moon{--x:52%;--y:82%;--width:4%;--max:50px}
 .open-universe .solar-story{margin:0 auto 10px;width:min(100%,65ch);min-height:0;text-align:center;justify-items:center}
 .open-universe .solar-scene small{text-align:center}
-@media(max-width:600px){.open-universe .solar-line{min-height:360px}.solar-point[data-planet=sun]{--x:16%;--y:53%;--width:32%}.solar-point[data-planet=mercury]{--x:28%;--y:78%}.solar-point[data-planet=venus]{--x:35%;--y:31%}.solar-point[data-planet=earth]{--x:44%;--y:60%;--width:13%}.open-universe .solar-moon{--x:48%;--y:86%}.solar-point[data-planet=mars]{--x:54%;--y:19%}.solar-point[data-planet=jupiter]{--x:65%;--y:49%;--width:21%}.solar-point[data-planet=saturn]{--x:83%;--y:21%;--width:29%}.solar-point[data-planet=uranus]{--x:72%;--y:79%}.solar-point[data-planet=neptune]{--x:91%;--y:62%}}
+@media(max-width:600px){.open-universe .solar-line{min-height:360px}.solar-point[data-planet=sun]{--x:18%;--y:38%;--width:32%}.solar-point[data-planet=mercury]{--x:28%;--y:78%}.solar-point[data-planet=venus]{--x:35%;--y:31%}.solar-point[data-planet=earth]{--x:44%;--y:60%;--width:13%}.open-universe .solar-moon{--x:48%;--y:86%}.solar-point[data-planet=mars]{--x:54%;--y:19%}.solar-point[data-planet=jupiter]{--x:65%;--y:49%;--width:21%}.solar-point[data-planet=saturn]{--x:83%;--y:21%;--width:29%}.solar-point[data-planet=uranus]{--x:72%;--y:79%}.solar-point[data-planet=neptune]{--x:91%;--y:62%}}
+@media(max-height:500px) and (orientation:landscape){.solar-point[data-planet=sun]{--x:18%;--y:50%;--width:20%}}
+.open-universe .solar-stars i{display:none}
+.space-effects{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.space-nebula{position:absolute;inset:-12%;opacity:.25;background:radial-gradient(ellipse at 18% 68%,#4252a855,transparent 36%),radial-gradient(ellipse at 77% 31%,#2d8ea344,transparent 38%),radial-gradient(ellipse at 55% 83%,#b26c3330,transparent 32%);animation:nebula-drift 52s ease-in-out infinite alternate}
+@keyframes nebula-drift{from{transform:translate3d(-1.5%,1%,0) scale(1)}to{transform:translate3d(1.5%,-1%,0) scale(1.04)}}
+.star-twinkles{position:absolute;inset:0;z-index:1}
+.star-twinkles i{position:absolute;width:var(--star-size);height:var(--star-size);border-radius:50%;background:#c9e6ff;opacity:.38;box-shadow:0 0 3px #a8d7ff70}
+.star-twinkles i.is-bright{animation:star-glint 1.8s ease-out both}
+@keyframes star-glint{0%{opacity:.35;transform:scale(1);box-shadow:0 0 3px #a8d7ff70}34%{opacity:1;transform:scale(2.5);box-shadow:0 0 8px 3px #d8efff,0 0 22px 8px #8acbff7a}100%{opacity:.38;transform:scale(1);box-shadow:0 0 3px #a8d7ff70}}
+.space-ufo{position:absolute;z-index:3;width:clamp(54px,9vw,108px);aspect-ratio:1.9;pointer-events:none}
+.space-ufo__body{position:absolute;inset:0;display:block;filter:drop-shadow(0 0 9px #8ee9ff77)}
+.space-ufo__body::before{content:"";position:absolute;left:28%;top:3%;width:44%;height:57%;border-radius:55% 55% 28% 28%;background:radial-gradient(ellipse at 50% 24%,#f2fcff,#93c9d8 46%,#476479 78%);box-shadow:inset 0 0 9px #fff9}
+.space-ufo__body::after{content:"";position:absolute;left:2%;right:2%;bottom:8%;height:44%;border-radius:50% 50% 44% 44%;background:linear-gradient(180deg,#c8eaf0 0%,#6f9cae 35%,#263d55 72%,#14243a 100%);box-shadow:inset 0 3px 4px #fff9,0 4px 12px #0a1828}
+.space-ufo__body i{position:absolute;z-index:1;left:20%;bottom:27%;width:5px;height:5px;border-radius:50%;background:#ffe9a4;box-shadow:0 0 7px 2px #ffd879}
+.space-ufo__body i:nth-child(2){left:48%;bottom:18%;background:#b8ffea;box-shadow:0 0 7px 2px #67ffd2}
+.space-ufo__body i:nth-child(3){left:75%;bottom:27%;background:#ffe9a4}
+.space-ufo--story{left:55%;top:36%;width:clamp(62px,11vw,126px);z-index:3;visibility:hidden;transform:translate(-50%,-50%)}
+.space-ufo--story.is-visible{visibility:visible;animation:ufo-reveal .75s cubic-bezier(.15,.8,.25,1) both}
+.space-ufo--story.is-visible .space-ufo__body{animation:ufo-hover 2.4s ease-in-out .75s infinite alternate}
+@keyframes ufo-reveal{from{opacity:0;transform:translate(-50%,-50%) translate(-6vw,4vh) scale(.5)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+@keyframes ufo-hover{from{transform:translateY(-5px) rotate(-2deg)}to{transform:translateY(6px) rotate(2deg)}}
+.space-ufo--ambient{animation:ufo-cruise var(--ufo-duration,9s) ease-in-out forwards}
+@keyframes ufo-cruise{0%{opacity:0;transform:translate3d(0,0,0) scale(var(--ufo-scale,1)) rotate(-4deg)}12%{opacity:.8}80%{opacity:.7}100%{opacity:0;transform:translate3d(var(--ufo-dx),var(--ufo-dy),0) scale(var(--ufo-end-scale,.6)) rotate(5deg)}}
+.space-asteroid{position:absolute;z-index:1;width:var(--rock-size,38px);height:var(--rock-size,38px);opacity:0;pointer-events:none}
+.space-asteroid::before{content:"";position:absolute;inset:2%;border-radius:38% 52% 43% 55%;clip-path:polygon(24% 3%,54% 0,68% 12%,91% 18%,98% 43%,85% 65%,79% 87%,51% 97%,30% 86%,8% 79%,0 52%,12% 31%);background:radial-gradient(circle at 30% 26%,#d1b99a 0 4%,transparent 5%),radial-gradient(circle at 68% 66%,#332c29 0 9%,transparent 10%),radial-gradient(circle at 41% 72%,#aa9078 0 6%,transparent 7%),linear-gradient(135deg,#d0b38c 0%,#786653 27%,#403a37 59%,#171c24 100%);box-shadow:inset -8px -8px 12px #060b15,inset 4px 3px 8px #f7ddb04f,0 0 20px #c7d1dc44}
+.space-asteroid::after{content:"";position:absolute;inset:8%;border-radius:40%;background:radial-gradient(ellipse at 26% 36%,#211f1d 0 8%,transparent 10%),radial-gradient(ellipse at 67% 30%,#e0c49b 0 5%,transparent 7%),linear-gradient(110deg,transparent 30%,#11192388);mix-blend-mode:multiply}
+.space-asteroid i{position:absolute;z-index:1;left:22%;top:20%;width:14%;height:12%;border-radius:50%;background:#241f1d;box-shadow:inset 1px 1px 2px #d6bd9c88}
+.space-asteroid i:nth-child(2){left:63%;top:57%;width:17%;height:13%}
+.space-asteroid i:nth-child(3){left:44%;top:38%;width:9%;height:8%}
+.space-asteroid.is-moving{animation:asteroid-fly var(--rock-duration,10s) ease-in-out forwards}
+@keyframes asteroid-fly{0%{opacity:0;transform:translate3d(0,0,0) rotate(0) scale(.55)}14%{opacity:.92}50%{opacity:1;transform:translate3d(var(--rock-half-dx),var(--rock-half-dy),0) rotate(380deg) scale(1)}88%{opacity:.8}100%{opacity:0;transform:translate3d(var(--rock-dx),var(--rock-dy),0) rotate(760deg) scale(.26)}}
+.space-meteor{position:absolute;z-index:3;width:var(--meteor-length);height:2px;border-radius:100%;background:linear-gradient(90deg,transparent 0%,#8acaff99 58%,#e8f7ff 91%,#fff 100%);opacity:0;transform-origin:100% 50%;filter:drop-shadow(0 0 4px #84caff);animation:meteor-flight var(--meteor-duration) ease-out forwards}
+.space-meteor::after{content:"";position:absolute;right:-2px;top:-2px;width:5px;height:5px;border-radius:50%;background:#fff;opacity:var(--meteor-glow);box-shadow:0 0 7px 3px #bde8ff}
+@keyframes meteor-flight{0%{opacity:0;transform:translate3d(0,0,0) rotate(var(--meteor-angle)) scaleX(.55)}12%{opacity:var(--meteor-glow)}100%{opacity:0;transform:translate3d(var(--meteor-dx),var(--meteor-dy),0) rotate(var(--meteor-angle)) scaleX(1)}}
+@media(max-width:600px){.space-ufo--story{left:57%;top:41%}.space-asteroid{max-width:42px;max-height:42px}}
+@media(prefers-reduced-motion:reduce){.space-nebula,.star-twinkles,.space-ufo--ambient,.space-asteroid,.space-meteor{display:none!important}.space-ufo--story.is-visible,.space-ufo--story.is-visible .space-ufo__body{animation:none}.open-universe .solar-point[data-planet=sun]::after{animation:none}}
 @media(prefers-reduced-motion:reduce){.open-universe .solar-point canvas,.open-universe .solar-point img,.open-universe .solar-stars::after{animation:none}}
 .open-universe .solar-point span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .open-universe .solar-story:not([open]){display:none}
@@ -81,4 +117,7 @@ body:has(.universe-link){padding-bottom:4rem}
 @keyframes meteor-left{0%,59%,66%,100%{opacity:0}59%{transform:translate(0) rotate(151deg)}61%{opacity:.95}66%,100%{transform:translate(-27vw,15vw) rotate(151deg)}}
 .open-universe .solar-point[data-planet=sun] canvas{animation:solar-warmth 16s ease-in-out infinite alternate}
 @keyframes solar-warmth{from{transform:rotate(-5deg) scale(.98);filter:brightness(.95)}to{transform:rotate(5deg) scale(1.045);filter:brightness(1.09)}}
+.open-universe .solar-point[data-planet=sun]::after{content:"";position:absolute;inset:15%;border-radius:50%;pointer-events:none;background:repeating-linear-gradient(90deg,transparent 0 18%,#fff2 24%,transparent 34% 50%);mix-blend-mode:screen;opacity:.24;mask-image:radial-gradient(circle,#000 38%,transparent 72%);animation:sun-surface 54s linear infinite}
+@keyframes sun-surface{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){.open-universe .solar-point[data-planet=sun] canvas,.open-universe .solar-stars i{animation:none}}
+@media(max-height:500px) and (orientation:landscape){.open-universe .universe-page{padding-top:6px;padding-bottom:6px}.open-universe .solar-scene{padding:2px 0;gap:4px}.open-universe .solar-line{min-height:clamp(140px,38svh,185px)}.planet-drawer>summary{margin-top:0}}

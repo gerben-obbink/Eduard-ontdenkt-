@@ -32,6 +32,10 @@
   cursor: progress;
 }
 
+.eduard-host--astronaut button {
+  animation: astronaut-weightless 6.8s ease-in-out infinite;
+}
+
 .eduard-host button:focus-visible {
   outline: 3px solid #ffc857;
   outline-offset: -8px;
@@ -128,6 +132,16 @@
   28% { transform: rotate(-2deg) translateY(-2px); }
   58% { transform: rotate(1.5deg); }
   82% { transform: rotate(-1deg); }
+}
+
+@keyframes astronaut-weightless {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(-.7deg); }
+  50% { transform: translate3d(0, -9px, 0) rotate(1deg); }
+}
+
+.eduard-host--astronaut.is-gone {
+  visibility: hidden;
+  pointer-events: none;
 }
 
 @media (max-width: 900px) {

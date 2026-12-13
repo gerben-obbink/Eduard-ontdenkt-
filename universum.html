@@ -1,15 +1,20 @@
 <!DOCTYPE html>
 
 <!-- saved from url=(0061)https://wereldwijs-met-eduard.g-obbink.chatgpt.site/universum -->
-<html lang="nl"><head><meta content="text/html; charset=utf-8" http-equiv="Content-Type"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Universum — Eduard ontdekt</title><link href="styles.css" rel="stylesheet"/><link href="universe.css?v=1.6-universe" rel="stylesheet"/><link href="avatar.css?v=1.6-universe" rel="stylesheet"/></head>
+<html lang="nl"><head><meta content="text/html; charset=utf-8" http-equiv="Content-Type"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Universum — Eduard ontdekt</title><link href="styles.css" rel="stylesheet"/><link href="universe.css?v=1.8-universe" rel="stylesheet"/><link href="avatar.css?v=1.8-universe" rel="stylesheet"/></head>
 <body class="open-universe">
 <main class="universe-page">
 <a class="quiet-button" href="index.html">Terug naar de wereldbol</a>
 <h1>Universum</h1>
 <section aria-labelledby="solar-title" class="solar-scene">
 <header><h2 id="solar-title">Ons zonnestelsel</h2></header>
-<p>Tik op een planeet, de zon of de maan en luister.</p>
 <div aria-hidden="true" class="solar-stars"><i></i><i></i></div>
+<div aria-hidden="true" class="space-effects" id="space-effects">
+<div class="space-nebula"></div>
+<div class="star-twinkles" id="star-twinkles"></div>
+<div class="space-ufo space-ufo--story" id="story-ufo"><span class="space-ufo__body"><i></i><i></i><i></i></span></div>
+<div class="space-asteroid" id="space-asteroid"><i></i><i></i><i></i></div>
+</div>
 <div class="solar-line" id="solar-line"></div>
 <dialog aria-label="Raad het hemellichaam" class="solar-story" id="solar-story">
 <button aria-label="Toon het antwoord" id="solar-reveal" type="button"></button>
@@ -19,10 +24,8 @@
 <button class="quiet-button" id="solar-listen" type="button">🔊 Luister</button>
 <form method="dialog"><button class="quiet-button">Terug naar de ruimte</button></form>
 </dialog>
-<small>Van dichtbij naar ver van de zon. Grotere planeten zijn groter getekend, maar de maten en afstanden zijn niet op schaal.</small>
 </section>
 <details class="planet-drawer"><summary>Planetenrad</summary>
-<h2 class="planet-wheel-title">Ontdek één planeet tegelijk</h2>
 <div aria-label="Planetenrad" class="planet-wheel" id="planet-grid"></div>
 <div aria-live="polite" class="planet-story">
 <h2 id="planet-name"></h2>
@@ -40,4 +43,4 @@
 </button>
 <span class="eduard-host__status" aria-live="polite"></span>
 </aside>
-<script src="audio-map.js?v=1.6-universe"></script><script src="audio-playback.js?v=1.6-universe"></script><script src="universe.js"></script><script src="avatar.js?v=1.6-universe"></script></body></html>
+<script src="audio-map.js?v=1.8-universe"></script><script src="audio-playback.js?v=1.6-universe"></script><script src="universe.js?v=1.8-universe"></script><script src="avatar.js?v=1.8-universe"></script></body></html>

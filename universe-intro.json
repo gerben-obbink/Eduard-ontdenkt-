@@ -8,7 +8,64 @@
       "voice": "nl-NL-Wavenet-G",
       "audioKey": "avatar:Eduard-Universum",
       "filename": "eduard-universe-nl.mp3",
-      "text": "Hallo, ik ben astronaut Eduard! Zullen we samen het heelal verkennen? We beginnen bij de zon, een ster die de aarde licht en warmte geeft. De aarde is ons thuis, en de maan draait om haar heen. Verderop ligt Mars, de rode planeet, en Jupiter is de grootste planeet van ons zonnestelsel. Saturnus kun je herkennen aan zijn indrukwekkende ringen van ijs en steen. Het heelal is ongelooflijk groot, vol sterren, planeten en mysteries. Ik kijk ernaar uit om samen met jou op ontdekkingstocht te gaan!"
+      "text": "Hallo allemaal! Hier is astronaut Eduard! Toen ik nog klein was, vond ik de planeten, de maan en de sterren al ontzettend interessant. Inmiddels weet ik er al heel veel van, maar ik wil nog veel meer ontdekken! Ik vind Saturnus met zijn prachtige ringen heel bijzonder. Jupiter is de grootste planeet van ons zonnestelsel. En de zon? Dat is eigenlijk een enorme, gloeiende ster! Maar ik heb nog een hele belangrijke vraag. Zouden er ergens in het grote heelal buitenaardse wezens leven? En bestaan er echt vliegende schotels? Ik heb zelf nog nooit een UFO gezien. Maar misschien kom ik er tijdens mijn ruimtereis wel eentje tegen. Wie weet! Daarom heb ik besloten om zelf op ontdekkingsreis te gaan. Mijn astronautenpak heb ik al aan en ik ben helemaal klaar voor vertrek. Hé, wacht eens even! Wat vliegt daar voorbij? Dat lijkt wel een UFO! Daar ga ik snel achteraan, want daar wil ik meer over weten! Tot straks allemaal! Ik ga het heelal ontdekken!",
+      "segments": [
+        {
+          "audioKey": "avatar:Eduard-Universum-01",
+          "filename": "eduard-universe-nl-01.mp3",
+          "text": "Hallo allemaal! Hier is astronaut Eduard! Toen ik nog klein was, vond ik de planeten, de maan en de sterren al ontzettend interessant. Inmiddels weet ik er al heel veel van, maar ik wil nog veel meer ontdekken!"
+        },
+        {
+          "audioKey": "avatar:Eduard-Universum-02",
+          "filename": "eduard-universe-nl-02.mp3",
+          "text": "Ik vind Saturnus met zijn prachtige ringen heel bijzonder. Jupiter is de grootste planeet van ons zonnestelsel. En de zon? Dat is eigenlijk een enorme, gloeiende ster!"
+        },
+        {
+          "audioKey": "avatar:Eduard-Universum-03",
+          "filename": "eduard-universe-nl-03.mp3",
+          "text": "Maar ik heb nog een hele belangrijke vraag. Zouden er ergens in het grote heelal buitenaardse wezens leven? En bestaan er echt vliegende schotels?"
+        },
+        {
+          "audioKey": "avatar:Eduard-Universum-04",
+          "filename": "eduard-universe-nl-04.mp3",
+          "text": "Ik heb zelf nog nooit een UFO gezien. Maar misschien kom ik er tijdens mijn ruimtereis wel eentje tegen. Wie weet!"
+        },
+        {
+          "audioKey": "avatar:Eduard-Universum-05",
+          "filename": "eduard-universe-nl-05.mp3",
+          "text": "Daarom heb ik besloten om zelf op ontdekkingsreis te gaan. Mijn astronautenpak heb ik al aan en ik ben helemaal klaar voor vertrek."
+        },
+        {
+          "audioKey": "avatar:Eduard-Universum-06",
+          "filename": "eduard-universe-nl-06.mp3",
+          "text": "Hé, wacht eens even!"
+        },
+        {
+          "audioKey": "avatar:Eduard-Universum-07",
+          "filename": "eduard-universe-nl-07.mp3",
+          "text": "Wat vliegt daar voorbij?",
+          "onStart": "show-ufo"
+        },
+        {
+          "audioKey": "avatar:Eduard-Universum-08",
+          "filename": "eduard-universe-nl-08.mp3",
+          "text": "Dat lijkt wel een UFO!"
+        },
+        {
+          "audioKey": "avatar:Eduard-Universum-09",
+          "filename": "eduard-universe-nl-09.mp3",
+          "text": "Daar ga ik snel achteraan, want daar wil ik meer over weten!",
+          "onStart": "departure",
+          "flightRange": [0, 0.56]
+        },
+        {
+          "audioKey": "avatar:Eduard-Universum-10",
+          "filename": "eduard-universe-nl-10.mp3",
+          "text": "Tot straks allemaal! Ik ga het heelal ontdekken!",
+          "flightRange": [0.56, 1],
+          "onEnd": "complete"
+        }
+      ]
     },
     "ru": null,
     "es": null,

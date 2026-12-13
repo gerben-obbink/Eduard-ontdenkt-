@@ -70,6 +70,10 @@ body:has(.universe-link){padding-bottom:4rem}
 .open-universe .universe-page h1{font-size:clamp(1.7rem,5vh,3rem);margin:8px 0 0}
 .open-universe .solar-scene{flex:1;padding:8px 0;gap:6px}
 .open-universe .solar-line{flex:1;min-height:clamp(210px,48svh,650px)}
+.open-universe .solar-scene{z-index:5;pointer-events:none}
+.open-universe .solar-point,.open-universe .solar-story,.open-universe .solar-story button{pointer-events:auto}
+.open-universe .planet-drawer{position:relative;z-index:5;pointer-events:none}
+.open-universe .planet-drawer summary,.open-universe .planet-drawer button,.open-universe .planet-drawer a{pointer-events:auto}
 .planet-drawer>summary{cursor:pointer;width:max-content;padding:10px 16px;border:1px solid #536e94;border-radius:20px;margin:6px auto 0}
 .open-universe .solar-stars i{top:19%;left:12%;width:clamp(44px,9vw,108px);height:3px;background:linear-gradient(90deg,transparent,#9bcfff 75%,#fff);border-radius:100%;filter:drop-shadow(0 0 5px #87bfff);animation:meteor-right 24s linear infinite}
 .open-universe .solar-stars i+i{top:51%;left:78%;animation:meteor-left 24s linear infinite}

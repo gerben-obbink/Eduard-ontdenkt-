@@ -8,6 +8,10 @@
   pointer-events: none;
 }
 
+.eduard-host--astronaut {
+  aspect-ratio: 600 / 900;
+}
+
 .eduard-host button {
   position: relative;
   display: block;
@@ -162,6 +166,24 @@
 
   .wheel-layout .game-card {
     padding-top: 0;
+  }
+}
+
+@media (min-width: 901px) {
+  .eduard-host--astronaut {
+    height: clamp(220px, 26vh, 250px);
+  }
+}
+
+@media (min-width: 901px) and (max-width: 1200px) and (min-height: 541px) and (max-height: 900px) {
+  .eduard-host--astronaut {
+    height: clamp(150px, 19vh, 200px);
+  }
+}
+
+@media (pointer: coarse) and (min-width: 901px) and (min-height: 541px) {
+  .eduard-host--astronaut {
+    height: clamp(150px, 19vh, 200px);
   }
 }
 

@@ -3163,6 +3163,16 @@
       "technology": "WaveNet",
       "filename": "eduard-intro-nl.mp3",
       "sha256": "c4ff45cfe0afaba347c5e128bc27282feb6014cee0d6af792cece51c8f84486a"
+    },
+    {
+      "key": "avatar:Eduard-Universum",
+      "name": "Astronaut Eduard",
+      "text": "Hallo, ik ben astronaut Eduard! Zullen we samen het heelal verkennen? We beginnen bij de zon, een ster die de aarde licht en warmte geeft. De aarde is ons thuis, en de maan draait om haar heen. Verderop ligt Mars, de rode planeet, en Jupiter is de grootste planeet van ons zonnestelsel. Saturnus kun je herkennen aan zijn indrukwekkende ringen van ijs en steen. Het heelal is ongelooflijk groot, vol sterren, planeten en mysteries. Ik kijk ernaar uit om samen met jou op ontdekkingstocht te gaan!",
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "eduard-universe-nl.mp3",
+      "sha256": "3caf208855779b694e37a11813c4bb11e3793e1524a1d6692687a540eeec1733"
     }
   ]
 }

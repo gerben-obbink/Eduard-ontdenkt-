@@ -6,11 +6,10 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parent.parent
-CONFIG_PATH = ROOT / "avatar-intro.json"
+DEFAULT_CONFIG_PATH = ROOT / "avatar-intro.json"
 AUDIO_SCRIPT = ROOT / "tools" / "generate-audio.py"
 MANIFEST_PATH = ROOT / "audio" / "manifest.json"
 MAP_PATH = ROOT / "audio-map.js"
-KEY = "avatar:Eduard"
 MAX_ESTIMATED_COST_USD = 0.25
 
 
@@ -24,8 +23,9 @@ def load_audio_generator():
 
 
 def save_audio_index(entry):
+    key = entry["key"]
     manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
-    entries = [item for item in manifest["entries"] if item.get("key") != KEY]
+    entries = [item for item in manifest["entries"] if item.get("key") != key]
     entries.append(entry)
     MANIFEST_PATH.write_text(
         json.dumps({"entries": entries}, ensure_ascii=False, indent=2) + "\n",
@@ -34,7 +34,7 @@ def save_audio_index(entry):
 
     source = MAP_PATH.read_text(encoding="utf-8")
     mapping = json.loads(source.split("=", 1)[1].strip().rstrip(";"))
-    mapping[KEY] = f"audio/{entry['filename']}?v=1.5-avatar"
+    mapping[key] = f"audio/{entry['filename']}?v=1.6-avatar"
     MAP_PATH.write_text(
         "window.EduardAudioFiles = "
         + json.dumps(mapping, ensure_ascii=False, separators=(",", ":"))
@@ -44,12 +44,13 @@ def save_audio_index(entry):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Generate the local Dutch avatar introduction.")
+    parser = argparse.ArgumentParser(description="Generate a local Dutch Eduard-host introduction.")
     parser.add_argument("--generate", action="store_true", help="send the Dutch text to the existing Google Cloud TTS API")
+    parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG_PATH, help="host narration config JSON")
     args = parser.parse_args()
 
     generator = load_audio_generator()
-    config = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
+    config = json.loads(args.config.read_text(encoding="utf-8"))
     language = config["activeLanguage"]
     if language != "nl":
         raise RuntimeError("Only the Dutch avatar introduction is enabled for this preview.")
@@ -61,9 +62,12 @@ def main():
     if not voice or voice["gender"] != "Man":
         raise RuntimeError("The avatar introduction must use one of the approved Dutch male voices.")
 
+    key = intro.get("audioKey")
+    if not isinstance(key, str) or not key.startswith("avatar:"):
+        raise RuntimeError("The avatar introduction must use a unique avatar: audio key.")
     entry = {
-        "key": KEY,
-        "name": "Eduard",
+        "key": key,
+        "name": intro.get("name", "Eduard"),
         "text": intro["text"],
         "voice": voice["name"],
         "gender": voice["gender"],
@@ -71,7 +75,7 @@ def main():
         "filename": intro["filename"],
         "sha256": generator.fingerprint(intro["text"], voice["name"]),
     }
-    previous = generator.load_manifest().get(KEY, {})
+    previous = generator.load_manifest().get(key, {})
     audio_path = generator.OUTPUT / entry["filename"]
     changed = previous.get("sha256") != entry["sha256"] or not audio_path.is_file()
     estimates, cost = generator.cost_estimate([entry] if changed else [])

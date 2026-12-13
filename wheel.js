@@ -1,17 +1,4 @@
-const catalog = [
-  ['Spanje',40,-4,'Spanje ligt in Zuid-Europa.','In Spanje groeien veel sinaasappels.','<path fill="#aa151b" d="M0 0h90v60H0z"/><path fill="#f1bf00" d="M0 15h90v30H0z"/><path fill="#aa151b" d="M22 24h9v12h-9z"/>'],
-  ['Duitsland',51,10,'Duitsland ligt in Europa, naast Nederland.','Je kunt er kastelen op heuvels zien.','<path d="M0 0h90v20H0z"/><path fill="#d00" d="M0 20h90v20H0z"/><path fill="#ffce00" d="M0 40h90v20H0z"/>'],
-  ['Denemarken',56,10,'Denemarken ligt in Noord-Europa.','LEGO is daar bedacht.','<path fill="#c8102e" d="M0 0h90v60H0z"/><path stroke="white" stroke-width="8" d="M32 0v60M0 30h90"/>'],
-  ['Jamaica',18,-77,'Jamaica ligt in de Caribische Zee.','Reggaemuziek komt daarvandaan.','<path fill="#009b3a" d="M0 0h90v60H0z"/><path d="M0 0l45 30L0 60zm90 0L45 30l45 30z"/><path stroke="#fed100" stroke-width="9" d="m0 0 90 60m0-60L0 60"/>']
-];
-catalog.forEach((item,i)=>item[6]=i<3?'Europa':'Noord-Amerika');
-catalog.splice(0,3,...europeFlags);
-catalog.push(
-  ['Japan',36,138,'Japan ligt in Azië.','Japan bestaat uit eilanden.','jp','Azië'],
-  ['Zuid-Afrika',-29,25,'Zuid-Afrika ligt in Afrika.','Er leven olifanten.','za','Afrika'],
-  ['Brazilië',-12,-53,'Brazilië ligt in Zuid-Amerika.','Een groot deel van het Amazonewoud ligt hier.','br','Zuid-Amerika'],
-  ['Australië',-25,134,'Australië ligt in Oceanië.','Hier leven kangoeroes.','au','Oceanië']
-);
+const catalog = [...countryData, antarcticaFlag];
 const regions={
   Wereld:null,Europa:[49,15,2.1],Afrika:[6,19,1.42],Azië:[39,94,1.35],
   'Noord-Amerika':[35,-96,1.42],'Zuid-Amerika':[-16,-60,1.48],
@@ -44,7 +31,7 @@ for(const name of Object.keys(regions)){
     for(const button of regionBar.children)button.setAttribute('aria-pressed',String(button===b));
     index=0; revealed=false; replay.hidden=true;
     factBox.hidden=true;
-    nameBox.textContent=name==='Antarctica'?'Antarctica heeft geen landenvlaggen.':'';
+    nameBox.textContent=name==='Antarctica'?'Antarctica heeft geen landen. De True South-vlag is een onofficieel ontwerp.':'';
     const view=regions[name];
     if(view)window.focusEarth(view[0],view[1],name,true,view[2]);
     else window.resumeEarth();
@@ -62,7 +49,7 @@ function render(){
   buttons.forEach((b,k)=>{
     b.style.visibility=items.length===1&&k!==1?'hidden':'visible';
     const flag=items[wrap(index+k-1)][5];
-    b.innerHTML=flag.length===2?'<img alt="" src="flag-'+flag+'.svg">':'<svg viewBox="0 0 90 60" aria-hidden="true">'+flag+'</svg>';
+    b.innerHTML=/^[a-z]{2}(?:-[a-z]{2})?$/.test(flag)?'<img alt="" src="flag-'+flag+'.svg">':'<svg viewBox="0 0 90 60" aria-hidden="true">'+flag+'</svg>';
   });
 }
 function move(by){
@@ -92,8 +79,8 @@ function say(text){
 }
 function speakCountry(){
   const [name,,,where,fact]=items[index];
-  const story=['Dit is de vlag van '+name+'.',where,fact].filter(Boolean).join(' ');
-  window.EduardAudio?.play('country:'+name,story);
+  const story=[items[index][9]?'':`Dit is de vlag van ${name}.`,where,fact].filter(Boolean).join(' ');
+  window.EduardAudio?.play(items[index][9]||'country:'+name,story);
 }
 buttons[0].onclick=()=>move(-1);
 buttons[2].onclick=()=>move(1);

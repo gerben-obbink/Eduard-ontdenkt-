@@ -17,8 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CLI = ROOT / ".local" / "google-cloud-cli" / "google-cloud-sdk" / "bin" / "gcloud.cmd"
 PYTHON = ROOT / ".local" / "python" / "python.exe"
 CONFIG = ROOT / ".local" / "gcloud-config"
-DATA = ROOT / "europe.js"
-WHEEL = ROOT / "wheel.js"
+DATA = ROOT / "country-data.js"
 UNIVERSE = ROOT / "universe.js"
 OUTPUT = ROOT / "audio"
 MANIFEST_PATH = OUTPUT / "manifest.json"
@@ -32,7 +31,14 @@ VOICES = [
     {"name": "nl-NL-Chirp3-HD-Aoede", "gender": "Vrouw", "model": "Chirp 3 HD"},
     {"name": "nl-NL-Chirp3-HD-Achird", "gender": "Man", "model": "Chirp 3 HD"},
 ]
-PRIVATE_COUNTRY_NAMES = {"Nederland", "Estland", "Luxemburg", "Oekraïne", "Spanje"}
+EXPECTED_COUNTRY_COUNT = 197
+PERSONAL_CONTENT_TERMS = {
+    "sammy",
+    "alejandro",
+    "babushka",
+    "dedushka",
+    "opa en oma nu ook",
+}
 def slug(value):
     replacements = {
         "ë": "e", "é": "e", "è": "e", "ï": "i", "ö": "o",
@@ -46,32 +52,51 @@ def slug(value):
 
 def country_entries():
     source = DATA.read_text(encoding="utf-8")
-    block = source.split("const europeFlags = [", 1)[1].split("];", 1)[0]
+    block = source.split("const countryData = [", 1)[1].split("];", 1)[0]
     countries = []
     for line in block.splitlines():
         line = line.strip().rstrip(",")
         if line:
             row = json.loads(line)
-            name, _lat, _lon, where, fact, *_rest = row
+            name, _lat, _lon, where, fact, code, region, *extras = row
             story = " ".join(part for part in (where, fact) if part)
-            countries.append({"key": f"country:{name}", "name": name, "text": f"Dit is de vlag van {name}. {story}"})
+            voice_override = extras[0] if extras else ""
+            sources = extras[1] if len(extras) > 1 else []
+            audio_key = extras[2] if len(extras) > 2 and extras[2] else f"country:{name}"
+            prefix = "" if audio_key.startswith("region:") else f"Dit is de vlag van {name}. "
+            countries.append({
+                "key": audio_key,
+                "name": name,
+                "text": f"{prefix}{story}".strip(),
+                "countryCode": code,
+                "region": region,
+                "voiceOverride": voice_override,
+                "sources": sources,
+            })
 
-    wheel_source = WHEEL.read_text(encoding="utf-8")
-    for row in re.findall(
-        r"\['(Japan|Zuid-Afrika|Brazilië|Australië)',(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?),'([^']*)','([^']*)','[^']*','[^']*'\]",
-        wheel_source,
-    ):
-        name, _lat, _lon, where, fact = row
-        countries.append({
-            "key": f"country:{name}",
-            "name": name,
-            "text": f"Dit is de vlag van {name}. {where} {fact}".strip(),
-        })
+    antarctica_block = source.split("const antarcticaFlag = ", 1)[1].split(";", 1)[0]
+    row = json.loads(antarctica_block)
+    name, _lat, _lon, where, fact, code, region, *extras = row
+    story = " ".join(part for part in (where, fact) if part)
+    countries.append({
+        "key": extras[2] if len(extras) > 2 and extras[2] else "region:Antarctica",
+        "name": name,
+        "text": story,
+        "countryCode": code,
+        "region": region,
+        "voiceOverride": extras[0] if extras else "",
+        "sources": extras[1] if len(extras) > 1 else [],
+    })
+
     names = [entry["name"] for entry in countries]
-    if not countries or len(names) != len(set(names)):
-        raise RuntimeError("The country list is empty or contains duplicate names.")
-    if not PRIVATE_COUNTRY_NAMES.issubset(names):
-        raise RuntimeError("The country list is missing one or more safe story overrides.")
+    country_codes = [entry["countryCode"] for entry in countries if entry["key"].startswith("country:")]
+    if len(country_codes) != EXPECTED_COUNTRY_COUNT or len(set(country_codes)) != EXPECTED_COUNTRY_COUNT:
+        raise RuntimeError(f"Expected {EXPECTED_COUNTRY_COUNT} unique country codes, found {len(set(country_codes))}.")
+    if len(names) != len(set(names)):
+        raise RuntimeError("The country and special-region list contains duplicate names.")
+    for entry in countries:
+        if any(term in entry["text"].casefold() for term in PERSONAL_CONTENT_TERMS):
+            raise RuntimeError(f"Personal family detail found in public narration for {entry['name']}.")
     return countries
 
 
@@ -151,7 +176,13 @@ def assign_voices(entries, previous):
     usage = {voice["name"]: 0 for voice in VOICES}
     for entry in entries:
         saved = previous.get(entry["key"])
-        if saved and saved.get("voice") in usage:
+        override = entry.pop("voiceOverride", "")
+        if override:
+            if override not in usage:
+                raise RuntimeError(f"Unknown voice override for {entry['name']}: {override}")
+            entry["voice"] = override
+            usage[override] += 1
+        elif saved and saved.get("voice") in usage:
             entry["voice"] = saved["voice"]
             usage[entry["voice"]] += 1
     for entry in entries:
@@ -177,13 +208,24 @@ def cost_estimate(entries):
     return details, total
 
 
-def save_state(entries):
+def save_state(entries, completed_keys=None):
     OUTPUT.mkdir(parents=True, exist_ok=True)
-    MANIFEST_PATH.write_text(
-        json.dumps({"entries": entries}, ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8",
-    )
-    file_map = {entry["key"]: f"audio/{entry['filename']}" for entry in entries}
+    previous = load_manifest()
+    desired = {entry["key"]: entry for entry in entries}
+    completed = set(desired) if completed_keys is None else set(completed_keys)
+    saved = dict(previous)
+    for key in completed:
+        if key in desired:
+            saved[key] = desired[key]
+    ordered = [saved[entry["key"]] for entry in entries if entry["key"] in saved]
+    MANIFEST_PATH.write_text(json.dumps({"entries": ordered}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    file_map = {
+        key: f"audio/{entry['filename']}"
+        for key, entry in saved.items()
+        if key in desired
+        and entry.get("sha256") == desired[key].get("sha256")
+        and (OUTPUT / entry["filename"]).is_file()
+    }
     MAP_PATH.write_text(
         "window.EduardAudioFiles = "
         + json.dumps(file_map, ensure_ascii=False, separators=(",", ":"))
@@ -267,18 +309,12 @@ def synthesize(entry, token):
 def main():
     parser = argparse.ArgumentParser(description="Generate and cache safe, general Dutch narration MP3s.")
     parser.add_argument("--generate", action="store_true", help="send only changed, non-personal narration to Google TTS")
+    parser.add_argument("--only-country", help="limit synthesis to one country or territory code or exact name")
     args = parser.parse_args()
 
     previous = load_manifest()
     entries = country_entries() + planet_entries()
     voice_counts = assign_voices(entries, previous)
-    estimates, total_cost = cost_estimate(entries)
-    if total_cost > MAX_ESTIMATED_COST_USD:
-        raise RuntimeError(
-            f"Estimated worst-case cost ${total_cost:.4f} exceeds the "
-            f"${MAX_ESTIMATED_COST_USD:.2f} limit; no requests were sent."
-        )
-
     pending = []
     for entry in entries:
         voice = next(item for item in VOICES if item["name"] == entry["voice"])
@@ -295,24 +331,47 @@ def main():
         if saved.get("sha256") != digest or not (OUTPUT / filename).is_file():
             pending.append(entry)
 
+    selected_entries = entries
+    if args.only_country:
+        matches = [
+            entry for entry in entries
+            if entry["key"].startswith(("country:", "territory:"))
+            and (
+                entry["countryCode"].casefold() == args.only_country.casefold()
+                or entry["name"].casefold() == args.only_country.casefold()
+            )
+        ]
+        if len(matches) != 1:
+            raise RuntimeError(f"--only-country must match one country name or ISO code: {args.only_country}")
+        selected_entries = matches
+        pending = [entry for entry in pending if entry["key"] == matches[0]["key"]]
+
+    estimates, total_cost = cost_estimate(pending)
     country_count = sum(item["key"].startswith("country:") for item in entries)
     solar_count = sum(item["key"].startswith("planet:") for item in entries)
-    print(f"Audio items: {len(entries)} ({country_count} countries, {solar_count} solar narrations)")
+    special_count = len(entries) - country_count - solar_count
+    print(f"Audio items: {len(entries)} ({country_count} countries, {special_count} special-region narrations, {solar_count} solar narrations)")
     print(f"Voice balance: {', '.join(f'{name}={count}' for name, count in voice_counts.items())}")
-    print("Projected cost at official list rates, conservatively charging every character:")
+    print(f"Projected cost for {len(pending)} changed clip(s), conservatively charging every character:")
     for voice in VOICES:
         detail = estimates[voice["name"]]
         print(f"  {voice['name']}: {detail['characters']} characters, ${detail['worst_case_usd']:.4f} max")
     print(f"Total estimate: ${total_cost:.4f} USD (hard cap ${MAX_ESTIMATED_COST_USD:.2f})")
-    print(f"Unchanged cached MP3s: {len(entries) - len(pending)}; new/changed MP3s: {len(pending)}")
+    print(f"Unchanged cached MP3s: {len(selected_entries) - len(pending)}; new/changed MP3s: {len(pending)}")
+    if total_cost > MAX_ESTIMATED_COST_USD:
+        raise RuntimeError(
+            f"Estimated worst-case cost ${total_cost:.4f} exceeds the "
+            f"${MAX_ESTIMATED_COST_USD:.2f} limit; no requests were sent."
+        )
 
     if not args.generate:
         print("Estimate only. Re-run with --generate to synthesize missing or changed clips.")
         return
 
     if not pending:
-        save_state(entries)
-        print("All MP3s are current; no Google TTS requests were made.")
+        if not args.only_country:
+            save_state(entries)
+        print("The selected MP3 is current; no Google TTS requests were made." if args.only_country else "All MP3s are current; no Google TTS requests were made.")
         return
 
     OUTPUT.mkdir(parents=True, exist_ok=True)
@@ -323,10 +382,12 @@ def main():
             audio_bytes = synthesize(entry, token)
             generated += 1
             print(f"Generated {entry['key']}: {entry['voice']}, {audio_bytes} bytes")
-            save_state(entries)
+            save_state(entries, {entry["key"]})
     finally:
         token = None
 
+    if not args.only_country:
+        save_state(entries)
     print(f"Complete: generated {generated} MP3s. No personal story text was sent to Google.")
 
 

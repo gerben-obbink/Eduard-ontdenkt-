@@ -1,9 +1,19 @@
-Open deze map in VS Code en start een lokale webserver (bijv. Live Server). Beide paginas zijn gekoppeld. Ontbrekende originele beelden: earth-day.jpg, sun-warm.webp, planet-mercury.jpg, planet-venus_atmosphere.jpg, planet-mars.jpg, planet-jupiter.jpg, planet-uranus.jpg, planet-neptune.jpg en diverse flag-*.svg. Nog niet gepubliceerd of getest op tablet.
+Open deze map in VS Code en start een lokale webserver (bijv. Live Server). Beide paginas zijn gekoppeld. Ontbrekende originele planeetbeelden: earth-day.jpg, sun-warm.webp, planet-mercury.jpg, planet-venus_atmosphere.jpg, planet-mars.jpg, planet-jupiter.jpg, planet-uranus.jpg en planet-neptune.jpg. De landenlijst en vlagbestanden staan lokaal in deze map.
+
+Wereldwijde landen- en gebiedsverhalen
+- country-data.js is de bron voor de 197 landen: 193 VN-lidstaten, Vaticaanstad, Palestina, Kosovo en Taiwan. De twaalf aanvullende gebieden zijn Aruba, Bonaire, Curaçao, Sint Maarten, Saba, Sint Eustatius, Groenland, Faeröer, Puerto Rico, Hongkong, Macau en Gibraltar. Antarctica staat afzonderlijk. Kosovo en Taiwan zijn opgenomen zoals gevraagd; hun internationale status wordt niet als universeel erkend voorgesteld. De bestaande goedgekeurde verhalen blijven daar behouden.
+- Per land of gebied staat een regel in deze vorm: [naam, breedtegraad, lengtegraad, extra, verhaal, vlagcode, werelddeel, stemoverride, bronnen, audiocode]. De stemoverride, bronnen en audiocode zijn optioneel. Laat de stemoverride leeg om de vaste stem uit audio/manifest.json te behouden. De afzonderlijke vlagcodes bq-bo, bq-sa en bq-se verwijzen naar Bonaire, Saba en Sint Eustatius.
+- Bewerk uitsluitend het verhaal van het gewenste land. Voeg betrouwbare bron-URL's toe aan het bronnenveld. Nieuwe verhalen zijn algemeen en bevatten geen persoonlijke familiegegevens.
+- Antarctica staat apart als Antarctica-vlagontwerp; Antarctica heeft geen landen of officiële nationale vlag. True South is een onofficieel voorstel.
+- Land- en gebiedsvlaggen zijn lokale SVG-bestanden. De bestaande vlaggen en de nieuwe vlaggen met ISO-code zijn afkomstig van FlagCDN. De vlag van Saba is van Mysid via Wikimedia Commons (CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Flag_of_Saba.svg); de vlag van Sint Eustatius is van Andrwsc via Wikimedia Commons (CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Flag_of_Sint_Eustatius.svg). Behoud deze naamsvermelding en licentie bij herpublicatie. De Bonaire-vlag is publiek domein. De Antarctica-vlag is het CC0-ontwerp True South, dat geen officiële nationale vlag is.
 
 Nederlandse audio
 - De lokale MP3-bestanden staan in audio/ en worden afgespeeld zonder Google Cloud-verbinding.
 - Bekijk eerst de kostenraming en controleer welke clips ontbreken of gewijzigd zijn: .local\python\python.exe tools\generate-audio.py
 - Genereer alleen die clips: .local\python\python.exe tools\generate-audio.py --generate
+- Voor een afzonderlijke land- of gebiedswijziging: controleer de raming met --only-country am (ISO-code of exacte naam), en genereer daarna alleen die clip met --generate --only-country am. Gebieden gebruiken de audiocodes territory:Naam.
+- De generator behoudt bestaande stemmen en bestanden. Een gewijzigde tekst krijgt alleen opnieuw audio als de fingerprint verandert; een expliciete stemoverride staat als achtste veld in country-data.js.
+- Publiceer zo'n wijziging als een eigen commit met de betreffende landregel, MP3 en bijgewerkte audio/manifest.json en audio-map.js.
 - De generator gebruikt Application Default Credentials en stopt boven de ingestelde kostengrens.
 - Persoonlijke oorspronkelijke verhalen staan lokaal in .local\personal-country-stories.json. Deze map wordt door Git genegeerd; de generator verstuurt of publiceert die teksten niet.
 

@@ -4,6 +4,9 @@
       "key": "country:Nederland",
       "name": "Nederland",
       "text": "Dit is de vlag van Nederland. Nederland staat bekend om tulpen, molens en gezellige feesten.",
+      "countryCode": "nl",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Wavenet-F",
       "gender": "Vrouw",
       "technology": "WaveNet",
@@ -14,6 +17,9 @@
       "key": "country:Albanië",
       "name": "Albanië",
       "text": "Dit is de vlag van Albanië. In Albanië kun je ’s morgens tussen hoge bergen wandelen en ’s middags aan de blauwe zee zwemmen!",
+      "countryCode": "al",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Wavenet-G",
       "gender": "Man",
       "technology": "WaveNet",
@@ -24,6 +30,9 @@
       "key": "country:Andorra",
       "name": "Andorra",
       "text": "Dit is de vlag van Andorra. Andorra is een piepklein land hoog in de Pyreneeën. In de winter kun je er heerlijk skiën!",
+      "countryCode": "ad",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Chirp3-HD-Aoede",
       "gender": "Vrouw",
       "technology": "Chirp 3 HD",
@@ -34,6 +43,9 @@
       "key": "country:België",
       "name": "België",
       "text": "Dit is de vlag van België. Hou jij van chocolade, wafels en frietjes? Dan is België echt iets voor jou!",
+      "countryCode": "be",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Chirp3-HD-Achird",
       "gender": "Man",
       "technology": "Chirp 3 HD",
@@ -44,6 +56,9 @@
       "key": "country:Bosnië en Herzegovina",
       "name": "Bosnië en Herzegovina",
       "text": "Dit is de vlag van Bosnië en Herzegovina. In Bosnië en Herzegovina ligt een prachtige oude brug in Mostar. Durf jij van die hoge brug in het water te springen? Kijk liever hoe ervaren duikers dat doen!",
+      "countryCode": "ba",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Wavenet-F",
       "gender": "Vrouw",
       "technology": "WaveNet",
@@ -54,6 +69,9 @@
       "key": "country:Bulgarije",
       "name": "Bulgarije",
       "text": "Dit is de vlag van Bulgarije. In Bulgarije groeien zoveel rozen dat een hele vallei ernaar is vernoemd. Kun jij je voorstellen hoe lekker dat ruikt?",
+      "countryCode": "bg",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Wavenet-G",
       "gender": "Man",
       "technology": "WaveNet",
@@ -64,6 +82,9 @@
       "key": "country:Belarus",
       "name": "Belarus",
       "text": "Dit is de vlag van Belarus. In Belarus leven grote Europese bizons in een eeuwenoud bos. Die zijn een stuk groter dan een hond!",
+      "countryCode": "by",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Chirp3-HD-Aoede",
       "gender": "Vrouw",
       "technology": "Chirp 3 HD",
@@ -74,6 +95,9 @@
       "key": "country:Denemarken",
       "name": "Denemarken",
       "text": "Dit is de vlag van Denemarken. Wist je dat LEGO in Denemarken is bedacht? Met die kleine steentjes kun je een hele wereld bouwen!",
+      "countryCode": "dk",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Chirp3-HD-Achird",
       "gender": "Man",
       "technology": "Chirp 3 HD",
@@ -84,6 +108,9 @@
       "key": "country:Duitsland",
       "name": "Duitsland",
       "text": "Dit is de vlag van Duitsland. Duitsland is het land van sprookjeskastelen en de lekkerste pretzels. Sommige kastelen staan hoog boven op een berg!",
+      "countryCode": "de",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Wavenet-F",
       "gender": "Vrouw",
       "technology": "WaveNet",
@@ -94,6 +121,9 @@
       "key": "country:Estland",
       "name": "Estland",
       "text": "Dit is de vlag van Estland. Estland heeft meer dan duizend eilanden. Stel je voor dat je die allemaal met een boot zou bezoeken!",
+      "countryCode": "ee",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Wavenet-G",
       "gender": "Man",
       "technology": "WaveNet",
@@ -104,6 +134,9 @@
       "key": "country:Finland",
       "name": "Finland",
       "text": "Dit is de vlag van Finland. Finland heeft duizenden meren en enorme bossen. In het noorden kun je soms het dansende noorderlicht zien!",
+      "countryCode": "fi",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Chirp3-HD-Aoede",
       "gender": "Vrouw",
       "technology": "Chirp 3 HD",
@@ -114,6 +147,9 @@
       "key": "country:Frankrijk",
       "name": "Frankrijk",
       "text": "Dit is de vlag van Frankrijk. Bonjour! In Frankrijk staat de Eiffeltoren en eten mensen graag croissants. Een toren zo hoog als deze zie je niet iedere dag!",
+      "countryCode": "fr",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Chirp3-HD-Achird",
       "gender": "Man",
       "technology": "Chirp 3 HD",
@@ -124,6 +160,9 @@
       "key": "country:Griekenland",
       "name": "Griekenland",
       "text": "Dit is de vlag van Griekenland. In Griekenland vind je blauwe zee, witte huisjes en heel veel eilanden. De Olympische Spelen zijn hier lang geleden ontstaan!",
+      "countryCode": "gr",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Wavenet-F",
       "gender": "Vrouw",
       "technology": "WaveNet",
@@ -134,6 +173,9 @@
       "key": "country:Hongarije",
       "name": "Hongarije",
       "text": "Dit is de vlag van Hongarije. In Hongarije stroomt de Donau dwars door Boedapest. Je kunt er zelfs zwemmen in heerlijk warm bronwater!",
+      "countryCode": "hu",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Wavenet-G",
       "gender": "Man",
       "technology": "WaveNet",
@@ -144,6 +186,9 @@
       "key": "country:Ierland",
       "name": "Ierland",
       "text": "Dit is de vlag van Ierland. Ierland wordt het groene eiland genoemd. Je vindt er groene heuvels, muziek en verhalen over kleine kabouters!",
+      "countryCode": "ie",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Chirp3-HD-Aoede",
       "gender": "Vrouw",
       "technology": "Chirp 3 HD",
@@ -154,6 +199,9 @@
       "key": "country:IJsland",
       "name": "IJsland",
       "text": "Dit is de vlag van IJsland. In IJsland spuit heet water soms zomaar uit de grond omhoog. Zo’n natuurlijke fontein heet een geiser!",
+      "countryCode": "is",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Chirp3-HD-Achird",
       "gender": "Man",
       "technology": "Chirp 3 HD",
@@ -164,6 +212,9 @@
       "key": "country:Italië",
       "name": "Italië",
       "text": "Dit is de vlag van Italië. Pizza, pasta en heerlijk ijs komen uit Italië. En daar staat ook een beroemde toren die helemaal scheef staat!",
+      "countryCode": "it",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Wavenet-F",
       "gender": "Vrouw",
       "technology": "WaveNet",
@@ -174,6 +225,9 @@
       "key": "country:Kroatië",
       "name": "Kroatië",
       "text": "Dit is de vlag van Kroatië. Kroatië heeft een prachtige kust met meer dan duizend eilanden en eilandjes. Pak je zwembroek maar!",
+      "countryCode": "hr",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Wavenet-G",
       "gender": "Man",
       "technology": "WaveNet",
@@ -184,6 +238,9 @@
       "key": "country:Letland",
       "name": "Letland",
       "text": "Dit is de vlag van Letland. In Letland kun je lange wandelingen maken over zandstranden en door groene bossen. Misschien vind je wel een stukje barnsteen!",
+      "countryCode": "lv",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Chirp3-HD-Aoede",
       "gender": "Vrouw",
       "technology": "Chirp 3 HD",
@@ -194,6 +251,9 @@
       "key": "country:Liechtenstein",
       "name": "Liechtenstein",
       "text": "Dit is de vlag van Liechtenstein. Liechtenstein is zo klein dat het tussen twee andere kleine en grote berglanden past. Hoog boven de hoofdstad staat een echt kasteel!",
+      "countryCode": "li",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Chirp3-HD-Achird",
       "gender": "Man",
       "technology": "Chirp 3 HD",
@@ -204,6 +264,9 @@
       "key": "country:Litouwen",
       "name": "Litouwen",
       "text": "Dit is de vlag van Litouwen. In Litouwen liggen enorme zandduinen aan zee. Het lijkt soms wel een kleine woestijn naast het water!",
+      "countryCode": "lt",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Wavenet-F",
       "gender": "Vrouw",
       "technology": "WaveNet",
@@ -214,6 +277,9 @@
       "key": "country:Luxemburg",
       "name": "Luxemburg",
       "text": "Dit is de vlag van Luxemburg. Luxemburg is een klein land met kastelen, bruggen en diepe valleien. De hoofdstad ligt deels boven op rotsen!",
+      "countryCode": "lu",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Wavenet-G",
       "gender": "Man",
       "technology": "WaveNet",
@@ -224,6 +290,9 @@
       "key": "country:Malta",
       "name": "Malta",
       "text": "Dit is de vlag van Malta. Malta is een zonnig eiland met tempels die ouder zijn dan de Egyptische piramides. Wat een oude stenen!",
+      "countryCode": "mt",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Chirp3-HD-Aoede",
       "gender": "Vrouw",
       "technology": "Chirp 3 HD",
@@ -234,6 +303,9 @@
       "key": "country:Moldavië",
       "name": "Moldavië",
       "text": "Dit is de vlag van Moldavië. In Moldavië groeien veel druiven op groene heuvels. Je kunt er heerlijke druivensap maken!",
+      "countryCode": "md",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Chirp3-HD-Achird",
       "gender": "Man",
       "technology": "Chirp 3 HD",
@@ -244,6 +316,9 @@
       "key": "country:Monaco",
       "name": "Monaco",
       "text": "Dit is de vlag van Monaco. Monaco is een heel klein land aan de blauwe Middellandse Zee. Er rijden zelfs Formule 1-auto’s door de straten tijdens een race!",
+      "countryCode": "mc",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Wavenet-F",
       "gender": "Vrouw",
       "technology": "WaveNet",
@@ -254,6 +329,9 @@
       "key": "country:Montenegro",
       "name": "Montenegro",
       "text": "Dit is de vlag van Montenegro. In Montenegro liggen hoge bergen vlak naast de zee. De baai van Kotor lijkt wel een landschap uit een sprookje!",
+      "countryCode": "me",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Wavenet-G",
       "gender": "Man",
       "technology": "WaveNet",
@@ -264,6 +342,9 @@
       "key": "country:Noord-Macedonië",
       "name": "Noord-Macedonië",
       "text": "Dit is de vlag van Noord-Macedonië. In Noord-Macedonië ligt het prachtige Meer van Ohrid. Het is een van de oudste meren van Europa!",
+      "countryCode": "mk",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Chirp3-HD-Aoede",
       "gender": "Vrouw",
       "technology": "Chirp 3 HD",
@@ -274,6 +355,9 @@
       "key": "country:Noorwegen",
       "name": "Noorwegen",
       "text": "Dit is de vlag van Noorwegen. In Noorwegen stroomt de zee diep tussen hoge bergen. Dat noemen we fjorden. In het noorden kun je soms het noorderlicht zien!",
+      "countryCode": "no",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Chirp3-HD-Achird",
       "gender": "Man",
       "technology": "Chirp 3 HD",
@@ -284,6 +368,9 @@
       "key": "country:Oekraïne",
       "name": "Oekraïne",
       "text": "Dit is de vlag van Oekraïne. In Oekraïne groeien prachtige gele zonnebloemen. De blauwe en gele vlag doet denken aan een blauwe lucht boven een geel veld!",
+      "countryCode": "ua",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Wavenet-F",
       "gender": "Vrouw",
       "technology": "WaveNet",
@@ -294,6 +381,9 @@
       "key": "country:Oostenrijk",
       "name": "Oostenrijk",
       "text": "Dit is de vlag van Oostenrijk. In Oostenrijk kun je in de winter skiën en in de zomer door de Alpen wandelen. En in Salzburg werd Mozart geboren!",
+      "countryCode": "at",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Wavenet-G",
       "gender": "Man",
       "technology": "WaveNet",
@@ -304,6 +394,9 @@
       "key": "country:Polen",
       "name": "Polen",
       "text": "Dit is de vlag van Polen. In Polen ligt de stad Krakau, waar een legende vertelt over een draak die onder een kasteel woonde!",
+      "countryCode": "pl",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Chirp3-HD-Aoede",
       "gender": "Vrouw",
       "technology": "Chirp 3 HD",
@@ -314,6 +407,9 @@
       "key": "country:Portugal",
       "name": "Portugal",
       "text": "Dit is de vlag van Portugal. In Portugal vind je mooie gekleurde tegels, grote golven en lekkere kleine gebakjes. Surfers komen er graag!",
+      "countryCode": "pt",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Chirp3-HD-Achird",
       "gender": "Man",
       "technology": "Chirp 3 HD",
@@ -324,6 +420,9 @@
       "key": "country:Roemenië",
       "name": "Roemenië",
       "text": "Dit is de vlag van Roemenië. In Roemenië liggen de Karpaten. In die grote bossen leven echte bruine beren!",
+      "countryCode": "ro",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Wavenet-F",
       "gender": "Vrouw",
       "technology": "WaveNet",
@@ -334,6 +433,9 @@
       "key": "country:Rusland",
       "name": "Rusland",
       "text": "Dit is de vlag van Rusland. Rusland is het grootste land ter wereld. Het ligt in Europa én Azië. In Moskou staan gebouwen met bijzondere kleurrijke koepels!",
+      "countryCode": "ru",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Wavenet-G",
       "gender": "Man",
       "technology": "WaveNet",
@@ -344,6 +446,9 @@
       "key": "country:San Marino",
       "name": "San Marino",
       "text": "Dit is de vlag van San Marino. San Marino is een piepklein land op een berg, helemaal omringd door Italië. Er staan drie beroemde oude torens!",
+      "countryCode": "sm",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Chirp3-HD-Aoede",
       "gender": "Vrouw",
       "technology": "Chirp 3 HD",
@@ -354,6 +459,9 @@
       "key": "country:Servië",
       "name": "Servië",
       "text": "Dit is de vlag van Servië. In Servië komen twee grote rivieren samen in Belgrado. Nikola Tesla, de uitvinder, had Servische ouders!",
+      "countryCode": "rs",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Chirp3-HD-Achird",
       "gender": "Man",
       "technology": "Chirp 3 HD",
@@ -364,6 +472,9 @@
       "key": "country:Slovenië",
       "name": "Slovenië",
       "text": "Dit is de vlag van Slovenië. In Slovenië ligt het Meer van Bled met een klein eiland en een kerkje. Het lijkt wel een plaatje uit een sprookjesboek!",
+      "countryCode": "si",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Wavenet-F",
       "gender": "Vrouw",
       "technology": "WaveNet",
@@ -374,6 +485,9 @@
       "key": "country:Slowakije",
       "name": "Slowakije",
       "text": "Dit is de vlag van Slowakije. In Slowakije vind je hoge bergen, grotten en kastelen. Misschien zou jij er wel een ridder willen zijn!",
+      "countryCode": "sk",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Wavenet-G",
       "gender": "Man",
       "technology": "WaveNet",
@@ -384,6 +498,9 @@
       "key": "country:Spanje",
       "name": "Spanje",
       "text": "Dit is de vlag van Spanje. Spanje is het land van de zon, sinaasappels, lekkere tapas en vrolijke muziek. Hier kun je heerlijk aan zee wandelen!",
+      "countryCode": "es",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Chirp3-HD-Aoede",
       "gender": "Vrouw",
       "technology": "Chirp 3 HD",
@@ -394,6 +511,9 @@
       "key": "country:Tsjechië",
       "name": "Tsjechië",
       "text": "Dit is de vlag van Tsjechië. In Tsjechië ligt Praag, een stad vol torens, kastelen en een beroemde oude brug met beelden!",
+      "countryCode": "cz",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Chirp3-HD-Achird",
       "gender": "Man",
       "technology": "Chirp 3 HD",
@@ -404,6 +524,9 @@
       "key": "country:Vaticaanstad",
       "name": "Vaticaanstad",
       "text": "Dit is de vlag van Vaticaanstad. Vaticaanstad is het kleinste land ter wereld. Het ligt midden in Rome en heeft een enorme kerk met een prachtige koepel!",
+      "countryCode": "va",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Wavenet-F",
       "gender": "Vrouw",
       "technology": "WaveNet",
@@ -414,6 +537,9 @@
       "key": "country:Verenigd Koninkrijk",
       "name": "Verenigd Koninkrijk",
       "text": "Dit is de vlag van Verenigd Koninkrijk. In het Verenigd Koninkrijk vind je rode dubbeldekkerbussen, kastelen en de beroemde Big Ben. Hello Eduard!",
+      "countryCode": "gb",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Wavenet-G",
       "gender": "Man",
       "technology": "WaveNet",
@@ -424,6 +550,9 @@
       "key": "country:Zweden",
       "name": "Zweden",
       "text": "Dit is de vlag van Zweden. In Zweden leven elanden in grote bossen. Ook Pippi Langkous komt uit Zweden. Ken jij haar?",
+      "countryCode": "se",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Chirp3-HD-Aoede",
       "gender": "Vrouw",
       "technology": "Chirp 3 HD",
@@ -434,6 +563,9 @@
       "key": "country:Zwitserland",
       "name": "Zwitserland",
       "text": "Dit is de vlag van Zwitserland. In Zwitserland liggen hoge bergen, rijden treinen door de Alpen en maken mensen heerlijke chocolade!",
+      "countryCode": "ch",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Chirp3-HD-Achird",
       "gender": "Man",
       "technology": "Chirp 3 HD",
@@ -444,6 +576,9 @@
       "key": "country:Kosovo",
       "name": "Kosovo",
       "text": "Dit is de vlag van Kosovo. Op de vlag van Kosovo zie je een gouden kaart van het land met zes witte sterren erboven. Kun jij ze tellen?",
+      "countryCode": "xk",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Wavenet-F",
       "gender": "Vrouw",
       "technology": "WaveNet",
@@ -454,6 +589,9 @@
       "key": "country:Cyprus",
       "name": "Cyprus",
       "text": "Dit is de vlag van Cyprus. Cyprus is een zonnig eiland in de Middellandse Zee. In de zomer komen zeeschildpadden er op sommige stranden hun eieren leggen!",
+      "countryCode": "cy",
+      "region": "Europa",
+      "sources": [],
       "voice": "nl-NL-Wavenet-G",
       "gender": "Man",
       "technology": "WaveNet",
@@ -464,6 +602,9 @@
       "key": "country:Turkije",
       "name": "Turkije",
       "text": "Dit is de vlag van Turkije. In Istanbul kun je van Europa naar Azië reizen over een brug. Twee werelddelen in één stad!",
+      "countryCode": "tr",
+      "region": "Azië",
+      "sources": [],
       "voice": "nl-NL-Chirp3-HD-Aoede",
       "gender": "Vrouw",
       "technology": "Chirp 3 HD",
@@ -474,6 +615,9 @@
       "key": "country:Georgië",
       "name": "Georgië",
       "text": "Dit is de vlag van Georgië. In Georgië liggen de hoge bergen van de Kaukasus. Je kunt er brood eten dat eruitziet als een bootje met kaas en ei!",
+      "countryCode": "ge",
+      "region": "Azië",
+      "sources": [],
       "voice": "nl-NL-Chirp3-HD-Achird",
       "gender": "Man",
       "technology": "Chirp 3 HD",
@@ -484,6 +628,9 @@
       "key": "country:Armenië",
       "name": "Armenië",
       "text": "Dit is de vlag van Armenië. In Armenië staan eeuwenoude kloosters tussen hoge bergen. De abrikoos is er een bekende vrucht!",
+      "countryCode": "am",
+      "region": "Azië",
+      "sources": [],
       "voice": "nl-NL-Wavenet-F",
       "gender": "Vrouw",
       "technology": "WaveNet",
@@ -494,6 +641,9 @@
       "key": "country:Azerbeidzjan",
       "name": "Azerbeidzjan",
       "text": "Dit is de vlag van Azerbeidzjan. Azerbeidzjan wordt ook wel het land van vuur genoemd. Op sommige plekken brandt aardgas vanzelf aan de oppervlakte!",
+      "countryCode": "az",
+      "region": "Azië",
+      "sources": [],
       "voice": "nl-NL-Wavenet-G",
       "gender": "Man",
       "technology": "WaveNet",
@@ -504,6 +654,9 @@
       "key": "country:Kazachstan",
       "name": "Kazachstan",
       "text": "Dit is de vlag van Kazachstan. Kazachstan ligt voor het grootste deel in Azië en voor een klein deel in Europa. Er zijn enorme grasvlaktes waar paarden kunnen galopperen!",
+      "countryCode": "kz",
+      "region": "Azië",
+      "sources": [],
       "voice": "nl-NL-Chirp3-HD-Aoede",
       "gender": "Vrouw",
       "technology": "Chirp 3 HD",
@@ -511,9 +664,25 @@
       "sha256": "1a354f34ee70347b3337f56116c4c09a73029245a1d095769bcc809ca222372c"
     },
     {
+      "key": "country:Jamaica",
+      "name": "Jamaica",
+      "text": "Dit is de vlag van Jamaica. Jamaica ligt in de Caribische Zee. Reggaemuziek komt daarvandaan.",
+      "countryCode": "jm",
+      "region": "Noord-Amerika",
+      "sources": [],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-jamaica.mp3",
+      "sha256": "b489aafd55ae235201b9e0f8764e602520898c74abed96923a93651dcf1575b6"
+    },
+    {
       "key": "country:Japan",
       "name": "Japan",
       "text": "Dit is de vlag van Japan. Japan ligt in Azië. Japan bestaat uit eilanden.",
+      "countryCode": "jp",
+      "region": "Azië",
+      "sources": [],
       "voice": "nl-NL-Chirp3-HD-Achird",
       "gender": "Man",
       "technology": "Chirp 3 HD",
@@ -524,6 +693,9 @@
       "key": "country:Zuid-Afrika",
       "name": "Zuid-Afrika",
       "text": "Dit is de vlag van Zuid-Afrika. Zuid-Afrika ligt in Afrika. Er leven olifanten.",
+      "countryCode": "za",
+      "region": "Afrika",
+      "sources": [],
       "voice": "nl-NL-Wavenet-F",
       "gender": "Vrouw",
       "technology": "WaveNet",
@@ -534,6 +706,9 @@
       "key": "country:Brazilië",
       "name": "Brazilië",
       "text": "Dit is de vlag van Brazilië. Brazilië ligt in Zuid-Amerika. Een groot deel van het Amazonewoud ligt hier.",
+      "countryCode": "br",
+      "region": "Zuid-Amerika",
+      "sources": [],
       "voice": "nl-NL-Wavenet-G",
       "gender": "Man",
       "technology": "WaveNet",
@@ -544,11 +719,2330 @@
       "key": "country:Australië",
       "name": "Australië",
       "text": "Dit is de vlag van Australië. Australië ligt in Oceanië. Hier leven kangoeroes.",
+      "countryCode": "au",
+      "region": "Oceanië",
+      "sources": [],
       "voice": "nl-NL-Chirp3-HD-Aoede",
       "gender": "Vrouw",
       "technology": "Chirp 3 HD",
       "filename": "country-australie.mp3",
       "sha256": "504f1872114c374d737513ffc5818af7529877314aaf92723d512e1ca5208ff1"
+    },
+    {
+      "key": "country:Verenigde Arabische Emiraten",
+      "name": "Verenigde Arabische Emiraten",
+      "text": "Dit is de vlag van Verenigde Arabische Emiraten. De Verenigde Arabische Emiraten bestaan uit zeven emiraten langs de Perzische Golf.",
+      "countryCode": "ae",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/ae"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-verenigde-arabische-emiraten.mp3",
+      "sha256": "5c9a07d5c5dda30306810a036dccbe3fb3a0ce94231c32e2e397a385e7707766"
+    },
+    {
+      "key": "country:Afghanistan",
+      "name": "Afghanistan",
+      "text": "Dit is de vlag van Afghanistan. In Afghanistan liggen hoge bergketens en dalen waarin mensen al duizenden jaren steden bouwden.",
+      "countryCode": "af",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/af"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-afghanistan.mp3",
+      "sha256": "67a24d690daade48495ea3498b04d65d0f0cefef4fb75ae86d6ae8ef0dbbf1e6"
+    },
+    {
+      "key": "country:Antigua en Barbuda",
+      "name": "Antigua en Barbuda",
+      "text": "Dit is de vlag van Antigua en Barbuda. Antigua en Barbuda zijn twee eilanden met koraalriffen en lange witte stranden.",
+      "countryCode": "ag",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://www.britannica.com/place/Antigua-and-Barbuda"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-antigua-en-barbuda.mp3",
+      "sha256": "ea343d73457eae5988b4ca9353b49ce6b4883322745bc21dc6e404ea584ab521"
+    },
+    {
+      "key": "country:Angola",
+      "name": "Angola",
+      "text": "Dit is de vlag van Angola. Angola heeft een Atlantische kust, bossen, savannen en hoge binnenlandse plateaus.",
+      "countryCode": "ao",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/ao"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-angola.mp3",
+      "sha256": "433251c5b80d99c6e9c0d4c986bd235357fa8f22894ca437b522443ae69fe5f6"
+    },
+    {
+      "key": "country:Argentinië",
+      "name": "Argentinië",
+      "text": "Dit is de vlag van Argentinië. In Argentinië liggen de machtige Iguazú-watervallen: een brede watervalrand waar het water midden in het groene regenwoud naar beneden stort.",
+      "countryCode": "ar",
+      "region": "Zuid-Amerika",
+      "sources": [
+        "https://whc.unesco.org/en/list/303"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-argentinie.mp3",
+      "sha256": "0333cca5be753dafa3b3893cb33f66d614ccc25dc71e7109ce83a5181a59181b"
+    },
+    {
+      "key": "country:Barbados",
+      "name": "Barbados",
+      "text": "Dit is de vlag van Barbados. Barbados is een Caribisch eiland met kalksteenstranden en koraalriffen.",
+      "countryCode": "bb",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://www.britannica.com/place/Barbados"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-barbados.mp3",
+      "sha256": "8987c2627c62af46ea448bc399188b46a56376604d33a8f9f342c249e31b8bc8"
+    },
+    {
+      "key": "country:Bangladesh",
+      "name": "Bangladesh",
+      "text": "Dit is de vlag van Bangladesh. Bangladesh heeft een van 's werelds grootste rivierdeltas, gevormd door de Ganges en andere rivieren.",
+      "countryCode": "bd",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/bd"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-bangladesh.mp3",
+      "sha256": "f25a109ea00ef6a0f2fe22454a443478598b6ece34865f932d9257fc1c9a7374"
+    },
+    {
+      "key": "country:Burkina Faso",
+      "name": "Burkina Faso",
+      "text": "Dit is de vlag van Burkina Faso. Burkina Faso heeft savannen, oude ruïnes en beschermde natuurgebieden.",
+      "countryCode": "bf",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/bf"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-burkina-faso.mp3",
+      "sha256": "363019237f07ca15396e88e3ee03b792008d9eb9a7901095f652a266b676793c"
+    },
+    {
+      "key": "country:Bahrein",
+      "name": "Bahrein",
+      "text": "Dit is de vlag van Bahrein. Bahrein is een eilandkoninkrijk in de Perzische Golf met oude parelvissers en moderne havens.",
+      "countryCode": "bh",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/bh"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-bahrein.mp3",
+      "sha256": "8bf41e1fc9d8009ea7b59d9fef3aec0455e23010e0d065b82e59dad59db108a2"
+    },
+    {
+      "key": "country:Burundi",
+      "name": "Burundi",
+      "text": "Dit is de vlag van Burundi. Burundi ligt rond heuvels en het diepe meer Tanganjika.",
+      "countryCode": "bi",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/bi"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-burundi.mp3",
+      "sha256": "eca2aa4597e6d9520bbf78c58c0e0e45c508b9ec7da33ed744e38f0964141956"
+    },
+    {
+      "key": "country:Benin",
+      "name": "Benin",
+      "text": "Dit is de vlag van Benin. Benin heeft savannen, kustmeren en het oude koninkrijk Dahomey.",
+      "countryCode": "bj",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/bj"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-benin.mp3",
+      "sha256": "e0cabad93815092c0efd14578224d1bbb198385a12aa94733ff276d299f2c3f5"
+    },
+    {
+      "key": "country:Brunei",
+      "name": "Brunei",
+      "text": "Dit is de vlag van Brunei. Brunei heeft regenwoud, mangroven en waterhuizen langs rivieren en kusten.",
+      "countryCode": "bn",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/bn"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-brunei.mp3",
+      "sha256": "0980df3659b8ba4ecd9f7fc1277123e7777231f18b18b356a79db5416102b8a8"
+    },
+    {
+      "key": "country:Bolivia",
+      "name": "Bolivia",
+      "text": "Dit is de vlag van Bolivia. Bolivia heeft de Andes, zoutvlaktes en lama’s in bergweiden.",
+      "countryCode": "bo",
+      "region": "Zuid-Amerika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/bo"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-bolivia.mp3",
+      "sha256": "b56180e9ddbe7f4814e4b6ed3ac1d742f7fc5bfbcee6f1c6204cf47948ccbdc5"
+    },
+    {
+      "key": "country:Bahama’s",
+      "name": "Bahama’s",
+      "text": "Dit is de vlag van Bahama’s. De Bahama’s bestaan uit honderden lage eilanden in helderblauwe Caribische zee.",
+      "countryCode": "bs",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/bs"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-bahamas.mp3",
+      "sha256": "1768b09fc0c0e4ce76a7968f6c40d6a71cbac953e55db4a0f17b430e16e6531f"
+    },
+    {
+      "key": "country:Bhutan",
+      "name": "Bhutan",
+      "text": "Dit is de vlag van Bhutan. Bhutan ligt in de Himalaya, waar groene dalen tussen hoge bergtoppen liggen.",
+      "countryCode": "bt",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/bt"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-bhutan.mp3",
+      "sha256": "80913903c849700c7c0ca03a13168e81816aa99754d74aa8add5382df54906b3"
+    },
+    {
+      "key": "country:Botswana",
+      "name": "Botswana",
+      "text": "Dit is de vlag van Botswana. Botswana heeft de Okavango-delta, waarin rivieren een groot moerasgebied vormen.",
+      "countryCode": "bw",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/list/1432"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-botswana.mp3",
+      "sha256": "8d8a25b16073349d7786cf3e0403bad4f5f8ec763a41703b54e56200bebc09bc"
+    },
+    {
+      "key": "country:Belize",
+      "name": "Belize",
+      "text": "Dit is de vlag van Belize. Belize heeft regenwoud, Maya-restanten en het Belize Barrier Reef.",
+      "countryCode": "bz",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/bz"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-belize.mp3",
+      "sha256": "55b5e889a4a04daa8b2d70ab90bc38c2bbb20d525b9f3d0bccb541c6cce85200"
+    },
+    {
+      "key": "country:Canada",
+      "name": "Canada",
+      "text": "Dit is de vlag van Canada. Canada heeft duizenden meren, grote bossen, ijsvelden en de Rockies.",
+      "countryCode": "ca",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://parks.canada.ca/pn-np"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-canada.mp3",
+      "sha256": "220e99c85f67d15d0321d5e8d4213b45b2981f3f7d130ea8d280aa4f8d159c24"
+    },
+    {
+      "key": "country:Congo-Kinshasa",
+      "name": "Congo-Kinshasa",
+      "text": "Dit is de vlag van Congo-Kinshasa. Congo-Kinshasa heeft een groot regenwoudgebied en de brede Congostroom.",
+      "countryCode": "cd",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/cd"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-congo-kinshasa.mp3",
+      "sha256": "2bea3036890a04a385f5348fc9b929a59b5d7943345bc38a0c2eac383a3d52d8"
+    },
+    {
+      "key": "country:Centraal-Afrikaanse Republiek",
+      "name": "Centraal-Afrikaanse Republiek",
+      "text": "Dit is de vlag van Centraal-Afrikaanse Republiek. De Centraal-Afrikaanse Republiek heeft bossen en savannen met olifanten, apen en vele vogelsoorten.",
+      "countryCode": "cf",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/cf"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-centraal-afrikaanse-republiek.mp3",
+      "sha256": "0182f5633fcb01066764d0a6da50535c528ee1cb556649bc2bad5f2f10984470"
+    },
+    {
+      "key": "country:Congo-Brazzaville",
+      "name": "Congo-Brazzaville",
+      "text": "Dit is de vlag van Congo-Brazzaville. Congo-Brazzaville heeft tropisch regenwoud, rivieren en beschermde dierengebieden.",
+      "countryCode": "cg",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/cg"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-congo-brazzaville.mp3",
+      "sha256": "c9710c4c5eeea1b23908460b182ba1e131fd7164f180179c8d0697fbcfe32d56"
+    },
+    {
+      "key": "country:Ivoorkust",
+      "name": "Ivoorkust",
+      "text": "Dit is de vlag van Ivoorkust. Ivoorkust heeft Atlantische stranden, bossen en boerderijen met cacaobonen.",
+      "countryCode": "ci",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/ci"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-ivoorkust.mp3",
+      "sha256": "16b2737c3bd4f3d4219460454d18638a44d7f70e26fafa9fe0a7d1e21ba0e869"
+    },
+    {
+      "key": "country:Chili",
+      "name": "Chili",
+      "text": "Dit is de vlag van Chili. Chili is een lang smal land met Andesbergen, woestijn en verre zuidelijke gletsjers.",
+      "countryCode": "cl",
+      "region": "Zuid-Amerika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/cl"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-chili.mp3",
+      "sha256": "da29a40dbc900b0037ecdace3321bd396e0dcb0be70b3206706da310db0433a3"
+    },
+    {
+      "key": "country:Kameroen",
+      "name": "Kameroen",
+      "text": "Dit is de vlag van Kameroen. Kameroen heeft kust, regenwoud, savannes en hoge vulkanische bergen.",
+      "countryCode": "cm",
+      "region": "Afrika",
+      "sources": [
+        "https://www.britannica.com/place/Cameroon"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-kameroen.mp3",
+      "sha256": "7899fc2dd86927508271a48fbc0211909206180314fa50ee5f403b46dd9e2239"
+    },
+    {
+      "key": "country:China",
+      "name": "China",
+      "text": "Dit is de vlag van China. China heeft enorme bergketens, rivieren, woestijnen en eeuwenoude tempels en paleizen.",
+      "countryCode": "cn",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/cn"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-china.mp3",
+      "sha256": "42d5e34c425a9c199703c56ea167ccdac80de2d0148f08afc514635c020904e7"
+    },
+    {
+      "key": "country:Colombia",
+      "name": "Colombia",
+      "text": "Dit is de vlag van Colombia. Colombia heeft kust aan twee oceanen, Andesbergen en tropisch regenwoud.",
+      "countryCode": "co",
+      "region": "Zuid-Amerika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/co"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-colombia.mp3",
+      "sha256": "fdcd4efff413fe595e7a59679924c2bc8273615f3cbe99f0b8914f251d1d2f66"
+    },
+    {
+      "key": "country:Costa Rica",
+      "name": "Costa Rica",
+      "text": "Dit is de vlag van Costa Rica. Costa Rica heeft vulkanen, regenwoud, papegaaien en schildpadden aan het strand.",
+      "countryCode": "cr",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/cr"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-costa-rica.mp3",
+      "sha256": "9ac6c630f8dcb298dc6364105879986bcd02ba258c3263a452fe1aa2af23e9d7"
+    },
+    {
+      "key": "country:Cuba",
+      "name": "Cuba",
+      "text": "Dit is de vlag van Cuba. Cuba is het grootste eiland van de Antillen met mangroven, riffen en oude steden.",
+      "countryCode": "cu",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/cu"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-cuba.mp3",
+      "sha256": "f09c5b13a37517b425615bc3d1f9ea056f9bad6ca98577705ed1a51e7fcef742"
+    },
+    {
+      "key": "country:Kaapverdië",
+      "name": "Kaapverdië",
+      "text": "Dit is de vlag van Kaapverdië. Kaapverdië bestaat uit vulkanische eilanden voor de westkust van Afrika.",
+      "countryCode": "cv",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/cv"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-kaapverdie.mp3",
+      "sha256": "24e91f62160f579cdf5b05f5d4e2819c1b219db7eb2b77e883aab1ba97a0b714"
+    },
+    {
+      "key": "country:Djibouti",
+      "name": "Djibouti",
+      "text": "Dit is de vlag van Djibouti. Djibouti ligt aan de Rode Zee en heeft hete zoutmeren en vulkanische landschappen.",
+      "countryCode": "dj",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/dj"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-djibouti.mp3",
+      "sha256": "19ee524f4d5968d285c3c8580879b60c07b70b64fbb0bba405b342885be65a60"
+    },
+    {
+      "key": "country:Dominica",
+      "name": "Dominica",
+      "text": "Dit is de vlag van Dominica. Dominica heeft vulkanische bergen, warme bronnen en regenwoud.",
+      "countryCode": "dm",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/dm"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-dominica.mp3",
+      "sha256": "bbe4be375a629f492fee850591807f58789f092f6fd31756af89628e4f28b117"
+    },
+    {
+      "key": "country:Dominicaanse Republiek",
+      "name": "Dominicaanse Republiek",
+      "text": "Dit is de vlag van Dominicaanse Republiek. De Dominicaanse Republiek deelt het eiland Hispaniola met Haïti.",
+      "countryCode": "do",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/do"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-dominicaanse-republiek.mp3",
+      "sha256": "2861df91323c7698fb296677dd80a23db94665820a1d454e482b2cd120798813"
+    },
+    {
+      "key": "country:Algerije",
+      "name": "Algerije",
+      "text": "Dit is de vlag van Algerije. Algerije heeft een groot deel van de Sahara en het berggebied van de Atlas.",
+      "countryCode": "dz",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/dz"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-algerije.mp3",
+      "sha256": "1001e4224a21920bf27dbbe91aeb948c8133e7a20e2588bf99a38e14c1bbded9"
+    },
+    {
+      "key": "country:Ecuador",
+      "name": "Ecuador",
+      "text": "Dit is de vlag van Ecuador. Ecuador heeft Andesbergen, Amazonewoud en de bijzondere Galápagos-eilanden.",
+      "countryCode": "ec",
+      "region": "Zuid-Amerika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/ec"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-ecuador.mp3",
+      "sha256": "74b2bd36355a0df1506ea8ea5d21b9d1a916d9514bbff8f4bf8049d403fdb310"
+    },
+    {
+      "key": "country:Egypte",
+      "name": "Egypte",
+      "text": "Dit is de vlag van Egypte. Egypte heeft oude piramides en de Nijl, die door woestijnlandschap naar zee stroomt.",
+      "countryCode": "eg",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/eg"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-egypte.mp3",
+      "sha256": "cac0f9b3761c1ef037a98d517cb936ade4af9c2f5a17b96a30c5f2fe67156f99"
+    },
+    {
+      "key": "country:Eritrea",
+      "name": "Eritrea",
+      "text": "Dit is de vlag van Eritrea. Eritrea heeft bergplateaus, woestijn en een lange kust aan de Rode Zee.",
+      "countryCode": "er",
+      "region": "Afrika",
+      "sources": [
+        "https://www.britannica.com/place/Eritrea"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-eritrea.mp3",
+      "sha256": "1196bbae658b94f5a80fd30a9e3aa3698e354157a9f881f544078b8b44f46696"
+    },
+    {
+      "key": "country:Ethiopië",
+      "name": "Ethiopië",
+      "text": "Dit is de vlag van Ethiopië. Ethiopië heeft hoogland, diepe dalen, oude kerken en hete zoutvlaktes.",
+      "countryCode": "et",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/et"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-ethiopie.mp3",
+      "sha256": "086f3db3b6f4d07929711e0e3a0ed670c6e6cef1cc48c40198ced0697f428781"
+    },
+    {
+      "key": "country:Fiji",
+      "name": "Fiji",
+      "text": "Dit is de vlag van Fiji. Fiji bestaat uit honderden eilanden met koraalriffen, regenwoud en warme zee.",
+      "countryCode": "fj",
+      "region": "Oceanië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/fj"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-fiji.mp3",
+      "sha256": "9845cd8017174c59081ac0c5f885da3c97bf4f5fcab929dca2b6a5ac4f101719"
+    },
+    {
+      "key": "country:Micronesië",
+      "name": "Micronesië",
+      "text": "Dit is de vlag van Micronesië. Micronesië bestaat uit vier deelstaten met eilanden, riffen en oude stenen ruïnes.",
+      "countryCode": "fm",
+      "region": "Oceanië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/fm"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-micronesie.mp3",
+      "sha256": "872381a25a6f5b771656df815c66f27dfbc0d59067056eb20a9d31f41e1c6aca"
+    },
+    {
+      "key": "country:Gabon",
+      "name": "Gabon",
+      "text": "Dit is de vlag van Gabon. Gabon heeft regenwoud, rivieren, kust mangroven en beschermde dierenparken.",
+      "countryCode": "ga",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/ga"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-gabon.mp3",
+      "sha256": "c9de24914176a97757043ba0cdb74a4e1c4cc7a3cac07260744ee488e0988d54"
+    },
+    {
+      "key": "country:Grenada",
+      "name": "Grenada",
+      "text": "Dit is de vlag van Grenada. Grenada heeft groene bergen, koraalriffen en plantages met muskaatnoten.",
+      "countryCode": "gd",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://www.britannica.com/place/Grenada"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-grenada.mp3",
+      "sha256": "3e208a52368d584de2d59de76b7f8eeaf88af6af3bbfc54a04fffc1afa84f8d1"
+    },
+    {
+      "key": "country:Ghana",
+      "name": "Ghana",
+      "text": "Dit is de vlag van Ghana. Ghana heeft regenwoud, kustforten en de grote Volta-rivier.",
+      "countryCode": "gh",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/gh"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-ghana.mp3",
+      "sha256": "46e1be1058970246b81c3fcad1c2ba004f1887ab6b29506035e28c8a8513a441"
+    },
+    {
+      "key": "country:Gambia",
+      "name": "Gambia",
+      "text": "Dit is de vlag van Gambia. Gambia is een smal land langs de Gambia-rivier, met mangroven en veel vogels.",
+      "countryCode": "gm",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/gm"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-gambia.mp3",
+      "sha256": "ce4ba89d0bb226f448b89f80b61ba403b78e5f5ab8917194f3341238c6a3fab3"
+    },
+    {
+      "key": "country:Guinee",
+      "name": "Guinee",
+      "text": "Dit is de vlag van Guinee. Guinee heeft berggebieden waar belangrijke West-Afrikaanse rivieren beginnen.",
+      "countryCode": "gn",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/gn"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-guinee.mp3",
+      "sha256": "0d67cd64c9ba99ba984a46eb3027f11792ff3b70ec0dc28a3f5efed1472301dc"
+    },
+    {
+      "key": "country:Equatoriaal-Guinea",
+      "name": "Equatoriaal-Guinea",
+      "text": "Dit is de vlag van Equatoriaal-Guinea. Equatoriaal-Guinea heeft regenwoud op het vasteland en vulkanische eilanden.",
+      "countryCode": "gq",
+      "region": "Afrika",
+      "sources": [
+        "https://www.britannica.com/place/Equatorial-Guinea"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-equatoriaal-guinea.mp3",
+      "sha256": "819c82af182c0cae304be957a474ace430cfd3bb1aa4150d2c62570eef7bc9cf"
+    },
+    {
+      "key": "country:Guatemala",
+      "name": "Guatemala",
+      "text": "Dit is de vlag van Guatemala. Guatemala heeft vulkanen, regenwoud en oude Maya-tempels.",
+      "countryCode": "gt",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/gt"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-guatemala.mp3",
+      "sha256": "1c5cbd38734880bfec8fc3da0385e9a8cbaf494e871619aef4e202e17219474c"
+    },
+    {
+      "key": "country:Guinee-Bissau",
+      "name": "Guinee-Bissau",
+      "text": "Dit is de vlag van Guinee-Bissau. Guinee-Bissau heeft kust eilanden, mangroven en palmbossen.",
+      "countryCode": "gw",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/gw"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-guinee-bissau.mp3",
+      "sha256": "38e498b6e470df0fe0c7b66b523ce5eddfec3fdd5f020d54836f384f0f976b1c"
+    },
+    {
+      "key": "country:Guyana",
+      "name": "Guyana",
+      "text": "Dit is de vlag van Guyana. Guyana heeft regenwoud, savanne en hoge watervallen in het binnenland.",
+      "countryCode": "gy",
+      "region": "Zuid-Amerika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/gy"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-guyana.mp3",
+      "sha256": "7afdb8b00704f4c43f7d349327575f2bf7cd8af73ece5d2379ba9eb16bb27517"
+    },
+    {
+      "key": "country:Honduras",
+      "name": "Honduras",
+      "text": "Dit is de vlag van Honduras. Honduras heeft regenwoud, Maya-restanten en koraalriffen langs de kust.",
+      "countryCode": "hn",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://www.britannica.com/place/Honduras"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-honduras.mp3",
+      "sha256": "1477de40f59c18a6ffd3540b98ffd47dc8ebabcba65327f7860bc28751c55d49"
+    },
+    {
+      "key": "country:Haïti",
+      "name": "Haïti",
+      "text": "Dit is de vlag van Haïti. Haïti is een bergachtig land op het eiland Hispaniola.",
+      "countryCode": "ht",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/ht"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-haiti.mp3",
+      "sha256": "22d9fb60f18d085873e65d0d1067a9c566abb2db17c8cffc0d37dfc88d7bfdad"
+    },
+    {
+      "key": "country:Indonesië",
+      "name": "Indonesië",
+      "text": "Dit is de vlag van Indonesië. Indonesië bestaat uit duizenden eilanden met vulkanen, regenwoud en tropische riffen.",
+      "countryCode": "id",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/id"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-indonesie.mp3",
+      "sha256": "a2998c08972710fb345d61921024c74d3c79e18b84153981b8c3d6b7d31b8acc"
+    },
+    {
+      "key": "country:Israël",
+      "name": "Israël",
+      "text": "Dit is de vlag van Israël. In Israël liggen een Middellandse Zeekust, bergen en het lage zoutmeer de Dode Zee.",
+      "countryCode": "il",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/il"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-israel.mp3",
+      "sha256": "b49209dd6e274ff08d8096978146f3834791065f6be90f3afbb11ac0641c1e41"
+    },
+    {
+      "key": "country:India",
+      "name": "India",
+      "text": "Dit is de vlag van India. In India liggen hoge bergen, regenwouden, woestijnen en oude tempels.",
+      "countryCode": "in",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/in"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-india.mp3",
+      "sha256": "d7bdcb556d938eec180775d1bbb2b7007d24be5386ca8db57bb7fc4cafb1bcf7"
+    },
+    {
+      "key": "country:Irak",
+      "name": "Irak",
+      "text": "Dit is de vlag van Irak. In Irak stromen de Tigris en Eufraat door een gebied vol oude Mesopotamische steden.",
+      "countryCode": "iq",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/iq"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-irak.mp3",
+      "sha256": "14b2258d81923c3e6fe6bf58c51cca92e99045873221e83e8c1e96ff635d2268"
+    },
+    {
+      "key": "country:Iran",
+      "name": "Iran",
+      "text": "Dit is de vlag van Iran. Iran heeft hoge bergketens, woestijnen en oude steden met kleurrijke tegels.",
+      "countryCode": "ir",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/ir"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-iran.mp3",
+      "sha256": "4aa18cf768c2f1137cb2909d6b559c5e7ec277ebab48391338d428995a0b3e72"
+    },
+    {
+      "key": "country:Jordanië",
+      "name": "Jordanië",
+      "text": "Dit is de vlag van Jordanië. In Jordanië zijn oude gebouwen in de rotsen van Petra uitgehouwen.",
+      "countryCode": "jo",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/list/326"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-jordanie.mp3",
+      "sha256": "f8d53c6b789ac7fa621dbaf9331e3130b51d738a90946527d60743919d51dc95"
+    },
+    {
+      "key": "country:Kenia",
+      "name": "Kenia",
+      "text": "Dit is de vlag van Kenia. Kenia heeft savannen, de Grote Riftvallei en dierenparken met leeuwen en olifanten.",
+      "countryCode": "ke",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/ke"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-kenia.mp3",
+      "sha256": "fe722d7e0ed9cdb84c23ce33ba8595038d3207a45633d645f9dda6b53f44fc93"
+    },
+    {
+      "key": "country:Kirgizië",
+      "name": "Kirgizië",
+      "text": "Dit is de vlag van Kirgizië. In Kirgizië liggen hoge bergweiden en het grote meer Issyk-Kul.",
+      "countryCode": "kg",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/kg"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-kirgizie.mp3",
+      "sha256": "86e497065a33baaaa0b984e5906fb6662c2f29026a2616d1f43f976007f80117"
+    },
+    {
+      "key": "country:Cambodja",
+      "name": "Cambodja",
+      "text": "Dit is de vlag van Cambodja. In Cambodja staat Angkor Wat, een oud tempelcomplex met lange gangen en hoge torens.",
+      "countryCode": "kh",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/list/668"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-cambodja.mp3",
+      "sha256": "79355f3784046e027e9118e7571ab29ae88921adec51068b86f6967a88990d77"
+    },
+    {
+      "key": "country:Kiribati",
+      "name": "Kiribati",
+      "text": "Dit is de vlag van Kiribati. Kiribati bestaat uit lage koraaleilanden verspreid over de Stille Oceaan.",
+      "countryCode": "ki",
+      "region": "Oceanië",
+      "sources": [
+        "https://www.britannica.com/place/Kiribati"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-kiribati.mp3",
+      "sha256": "e136795a11aa78cd8cd984a4ee20b29fe7b110c76b0b3da5b008fb596c68f10f"
+    },
+    {
+      "key": "country:Comoren",
+      "name": "Comoren",
+      "text": "Dit is de vlag van Comoren. De Comoren bestaan uit vulkanische eilanden in de Indische Oceaan.",
+      "countryCode": "km",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/km"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-comoren.mp3",
+      "sha256": "35114f5fb7f4c6d951d236a214b1885b22dacb66b3b7609bd020f045b8a3be43"
+    },
+    {
+      "key": "country:Saint Kitts en Nevis",
+      "name": "Saint Kitts en Nevis",
+      "text": "Dit is de vlag van Saint Kitts en Nevis. Saint Kitts en Nevis bestaan uit twee kleine vulkanische eilanden in het Caribisch gebied.",
+      "countryCode": "kn",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://www.britannica.com/place/Saint-Kitts-and-Nevis"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-saint-kitts-en-nevis.mp3",
+      "sha256": "e6ee7c5e4eb4eaaa9634671a4dbd301f5f47a113bbd1bbf5e20cb17fe21c9a62"
+    },
+    {
+      "key": "country:Noord-Korea",
+      "name": "Noord-Korea",
+      "text": "Dit is de vlag van Noord-Korea. Noord-Korea heeft bergketens, rivieren en kustgebieden aan de gele zee.",
+      "countryCode": "kp",
+      "region": "Azië",
+      "sources": [
+        "https://www.britannica.com/place/North-Korea"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-noord-korea.mp3",
+      "sha256": "2d014ffd886c09900c08dccb6cee3276e16840118a96558ad7a2a6861ff881cc"
+    },
+    {
+      "key": "country:Zuid-Korea",
+      "name": "Zuid-Korea",
+      "text": "Dit is de vlag van Zuid-Korea. Zuid-Korea heeft groene berggebieden, eilandkusten en oude paleizen.",
+      "countryCode": "kr",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/kr"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-zuid-korea.mp3",
+      "sha256": "7567a3eb6e7e41bd3410cd4fc1fb4435fd0010ee09046f34eb62d0ec8f2665ca"
+    },
+    {
+      "key": "country:Koeweit",
+      "name": "Koeweit",
+      "text": "Dit is de vlag van Koeweit. Koeweit ligt aan de Perzische Golf, met woestijnlandschap en een belangrijke haven.",
+      "countryCode": "kw",
+      "region": "Azië",
+      "sources": [
+        "https://www.britannica.com/place/Kuwait"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-koeweit.mp3",
+      "sha256": "8c16088ca3230d5cbe6be25d0b58d09aa825bb3a8384c3e6f2f388153df2e84c"
+    },
+    {
+      "key": "country:Laos",
+      "name": "Laos",
+      "text": "Dit is de vlag van Laos. Laos heeft dichte bossen, kalksteengrotten en de lange Mekong-rivier.",
+      "countryCode": "la",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/la"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-laos.mp3",
+      "sha256": "1fe32b2a188e8fc4ff67d6616ca9ea90b690096952ad5f5194dd450a320e13e9"
+    },
+    {
+      "key": "country:Libanon",
+      "name": "Libanon",
+      "text": "Dit is de vlag van Libanon. Libanon heeft een Middellandse Zeekust en hoge berggebieden met cederbomen.",
+      "countryCode": "lb",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/lb"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-libanon.mp3",
+      "sha256": "a0a6a5b06f5cb692d30571312ce3e47c09c2a3af5c2abc8e0810074fd5feb9e6"
+    },
+    {
+      "key": "country:Saint Lucia",
+      "name": "Saint Lucia",
+      "text": "Dit is de vlag van Saint Lucia. Saint Lucia heeft regenwoud, koraalriffen en de markante bergpieken de Pitons.",
+      "countryCode": "lc",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/lc"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-saint-lucia.mp3",
+      "sha256": "9f3236dee623e1d60d6d1eb826ad30a46c224ac9e8bad0f20c062ef8b2157684"
+    },
+    {
+      "key": "country:Sri Lanka",
+      "name": "Sri Lanka",
+      "text": "Dit is de vlag van Sri Lanka. Sri Lanka heeft theevelden, regenwoud, olifanten en lange zandkusten.",
+      "countryCode": "lk",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/lk"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-sri-lanka.mp3",
+      "sha256": "bf01a34958f095e31291497acb3e267b941fd054ba6046f10860fef24f1233cc"
+    },
+    {
+      "key": "country:Liberia",
+      "name": "Liberia",
+      "text": "Dit is de vlag van Liberia. Liberia heeft Atlantische stranden, regenwoud en brede rivieren.",
+      "countryCode": "lr",
+      "region": "Afrika",
+      "sources": [
+        "https://www.britannica.com/place/Liberia"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-liberia.mp3",
+      "sha256": "24c921e1d38a05534cf80375e2452e18cc68a1dfaaa1a30f41164c29e8e64e05"
+    },
+    {
+      "key": "country:Lesotho",
+      "name": "Lesotho",
+      "text": "Dit is de vlag van Lesotho. Lesotho ligt hoog in bergland en wordt volledig omringd door Zuid-Afrika.",
+      "countryCode": "ls",
+      "region": "Afrika",
+      "sources": [
+        "https://www.britannica.com/place/Lesotho"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-lesotho.mp3",
+      "sha256": "6e78fdcbca8924aa81d2cf2815d1fd0a161db8167d0fd5d99fa0d104581427e9"
+    },
+    {
+      "key": "country:Libië",
+      "name": "Libië",
+      "text": "Dit is de vlag van Libië. Libië heeft woestijn, Middellandse Zeekust en oude Romeinse ruïnes.",
+      "countryCode": "ly",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/ly"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-libie.mp3",
+      "sha256": "592d2e6a274fc6b7620ca064490e2a321383f737065556ca31c87159a3b2c9ed"
+    },
+    {
+      "key": "country:Marokko",
+      "name": "Marokko",
+      "text": "Dit is de vlag van Marokko. Marokko heeft Sahara, Atlasbergen, oude medina’s en Atlantische kust.",
+      "countryCode": "ma",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/ma"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-marokko.mp3",
+      "sha256": "badea2edb9aceea287a6147ace46d0f01b3ff5fa1f8b9f2664e41bbbc433ab29"
+    },
+    {
+      "key": "country:Madagaskar",
+      "name": "Madagaskar",
+      "text": "Dit is de vlag van Madagaskar. Madagaskar heeft lemuren, baobabs en dieren die niet in het wild elders leven.",
+      "countryCode": "mg",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/mg"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-madagaskar.mp3",
+      "sha256": "97cccf30cde53502c943c540b3ff121ed03d858a3b30566514a1fcbd8007f60f"
+    },
+    {
+      "key": "country:Marshalleilanden",
+      "name": "Marshalleilanden",
+      "text": "Dit is de vlag van Marshalleilanden. De Marshalleilanden bestaan uit atollen met heldere lagunes en koraal.",
+      "countryCode": "mh",
+      "region": "Oceanië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/mh"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-marshalleilanden.mp3",
+      "sha256": "9a82523a58e5cd523310701cae51ba2f06355eb98742d5e526157cf36a97d150"
+    },
+    {
+      "key": "country:Mali",
+      "name": "Mali",
+      "text": "Dit is de vlag van Mali. Mali heeft woestijn, savannes, oude moddermoskeeën en de Nigerrivier.",
+      "countryCode": "ml",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/ml"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-mali.mp3",
+      "sha256": "ae1572689590af478bec1767038839b60122f7c16d51210a69a2e9acf03a931e"
+    },
+    {
+      "key": "country:Myanmar",
+      "name": "Myanmar",
+      "text": "Dit is de vlag van Myanmar. Myanmar heeft oude tempels in Bagan en de grote Irrawaddy-rivier.",
+      "countryCode": "mm",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/mm"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-myanmar.mp3",
+      "sha256": "d93b62bd7fac139628f984e2ed2b110d0b44a2a6251b95d6c956c8dc694ffece"
+    },
+    {
+      "key": "country:Mongolië",
+      "name": "Mongolië",
+      "text": "Dit is de vlag van Mongolië. Mongolië heeft uitgestrekte steppen, hoge bergen en het woestijngebied de Gobi.",
+      "countryCode": "mn",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/mn"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-mongolie.mp3",
+      "sha256": "fb3ce1253e0227f826cee871d8c0d0e41c9187dccac5d17f958fd2da87be1b69"
+    },
+    {
+      "key": "country:Mauritanië",
+      "name": "Mauritanië",
+      "text": "Dit is de vlag van Mauritanië. Mauritanië heeft woestijnvlaktes, kustland en oude handelspunten.",
+      "countryCode": "mr",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/mr"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-mauritanie.mp3",
+      "sha256": "641468173b2c6171d829e719aedb5df020b92981170733c79d9f9d6ee54e88af"
+    },
+    {
+      "key": "country:Mauritius",
+      "name": "Mauritius",
+      "text": "Dit is de vlag van Mauritius. Mauritius is een vulkanisch eiland in de Indische Oceaan met stranden en bergkammen.",
+      "countryCode": "mu",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/mu"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-mauritius.mp3",
+      "sha256": "14d3746214b5cd16124b1ef7b8d200e22ce87633650936288d875a4937441a66"
+    },
+    {
+      "key": "country:Maldiven",
+      "name": "Maldiven",
+      "text": "Dit is de vlag van Maldiven. De Maldiven bestaan uit lage koraaleilanden verspreid in heldere tropische zee.",
+      "countryCode": "mv",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/mv"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-maldiven.mp3",
+      "sha256": "d1004465a047eefee7118aa37cbb0ddf303d4dc634ab01d790ae112bc03717c3"
+    },
+    {
+      "key": "country:Malawi",
+      "name": "Malawi",
+      "text": "Dit is de vlag van Malawi. Malawi heeft berggebieden en het lange Malawi-meer vol kleurrijke vissen.",
+      "countryCode": "mw",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/mw"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-malawi.mp3",
+      "sha256": "653b3aceef02d0d26e6eb524865a37678ac4bda7d63704d3ea792ca21732158b"
+    },
+    {
+      "key": "country:Mexico",
+      "name": "Mexico",
+      "text": "Dit is de vlag van Mexico. Mexico heeft vulkanen, woestijnen, regenwoud, Maya-sites en lange kusten.",
+      "countryCode": "mx",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/mx"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-mexico.mp3",
+      "sha256": "844bce693eb9d3461d2d76950a08ae6ee8d5b68cae68c298c0ff0b3ac6857160"
+    },
+    {
+      "key": "country:Maleisië",
+      "name": "Maleisië",
+      "text": "Dit is de vlag van Maleisië. Maleisië heeft regenwoud, tropische eilanden en een deel van het eiland Borneo.",
+      "countryCode": "my",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/my"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-maleisie.mp3",
+      "sha256": "74aa643c657be243d8f8cec78ebd906bce79b5629a4c80b169356fbdd4a1dc3c"
+    },
+    {
+      "key": "country:Mozambique",
+      "name": "Mozambique",
+      "text": "Dit is de vlag van Mozambique. Mozambique heeft een lange Indische Oceaankust met riffen, mangroven en eilanden.",
+      "countryCode": "mz",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/mz"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-mozambique.mp3",
+      "sha256": "f2ecc3cbdc9bc796a06a9d0fb4ff0107170dd49fa1796579b9af0f4c9f9571e8"
+    },
+    {
+      "key": "country:Namibië",
+      "name": "Namibië",
+      "text": "Dit is de vlag van Namibië. Namibië heeft rode zandduinen, Atlantische kust en dieren in droge savannes.",
+      "countryCode": "na",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/na"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-namibie.mp3",
+      "sha256": "c3de777eb6d232d2a7c250ce95fcd827546a32a344ad5249b587fb7f4e93dd17"
+    },
+    {
+      "key": "country:Niger",
+      "name": "Niger",
+      "text": "Dit is de vlag van Niger. Niger heeft woestijnen, savannes en een deel van de Nigerrivier.",
+      "countryCode": "ne",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/ne"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-niger.mp3",
+      "sha256": "aec073c9c3d58c59cf492be8c7dd640b67d7e2e92f2791c5615af09ce83e33e8"
+    },
+    {
+      "key": "country:Nigeria",
+      "name": "Nigeria",
+      "text": "Dit is de vlag van Nigeria. Nigeria heeft Atlantische mangroven, savannes, rivieren en grote steden.",
+      "countryCode": "ng",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/ng"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-nigeria.mp3",
+      "sha256": "52ef41570d75b4a60001704584edb3c5b22c2b3a03bce0a643f37dc9915fc9cf"
+    },
+    {
+      "key": "country:Nicaragua",
+      "name": "Nicaragua",
+      "text": "Dit is de vlag van Nicaragua. Nicaragua heeft vulkanen, het Nicaragua-meer en kusten aan twee oceanen.",
+      "countryCode": "ni",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://www.britannica.com/place/Nicaragua"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-nicaragua.mp3",
+      "sha256": "68e1a63c79240d37ff183969c491fca32b6df0a7332680d7bd15e1da1a889140"
+    },
+    {
+      "key": "country:Nepal",
+      "name": "Nepal",
+      "text": "Dit is de vlag van Nepal. Nepal ligt in de Himalaya en heeft de berg Mount Everest.",
+      "countryCode": "np",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/np"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-nepal.mp3",
+      "sha256": "709df4146b792c07baa3cd7daafe4aff8cc8c03e04885946b9d651f2cbbf358a"
+    },
+    {
+      "key": "country:Nauru",
+      "name": "Nauru",
+      "text": "Dit is de vlag van Nauru. Nauru is een klein koraaleiland in de Stille Oceaan.",
+      "countryCode": "nr",
+      "region": "Oceanië",
+      "sources": [
+        "https://www.britannica.com/place/Nauru"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-nauru.mp3",
+      "sha256": "47439d2e43960e3df0c1cdb64a64c3bf31838e117d0c875f91dab8b7f4f8e33f"
+    },
+    {
+      "key": "country:Nieuw-Zeeland",
+      "name": "Nieuw-Zeeland",
+      "text": "Dit is de vlag van Nieuw-Zeeland. Nieuw-Zeeland heeft fjorden, vulkanen, geisers en bijzondere vogels als de kiwi.",
+      "countryCode": "nz",
+      "region": "Oceanië",
+      "sources": [
+        "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/kiwi/"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-nieuw-zeeland.mp3",
+      "sha256": "841e49f2dfd653e0af870b8b62ebb9159b44b20614f1949f9199481f8daca39d"
+    },
+    {
+      "key": "country:Oman",
+      "name": "Oman",
+      "text": "Dit is de vlag van Oman. Oman heeft zandwoestijnen, berggebieden en een lange kust aan de Arabische Zee.",
+      "countryCode": "om",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/om"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-oman.mp3",
+      "sha256": "ab9e126904f1b5f2788e7ff2158f07f54343cecca191dcde650c1ac9c7cab155"
+    },
+    {
+      "key": "country:Panama",
+      "name": "Panama",
+      "text": "Dit is de vlag van Panama. Panama verbindt Noord- en Zuid-Amerika en heeft een kanaal dat twee oceanen verbindt.",
+      "countryCode": "pa",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/pa"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-panama.mp3",
+      "sha256": "e3b7d8df6333257471a2663ac63f2777c5e52094f79c646caf31b393aea319a1"
+    },
+    {
+      "key": "country:Peru",
+      "name": "Peru",
+      "text": "Dit is de vlag van Peru. Peru heeft Andesbergen, Machu Picchu, lama’s en Amazone-regenwoud.",
+      "countryCode": "pe",
+      "region": "Zuid-Amerika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/pe"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-peru.mp3",
+      "sha256": "487afa5242eea318c7aff2af9198eafc89caaf9ef527e9b2a92f0c5eda62c0d5"
+    },
+    {
+      "key": "country:Papoea-Nieuw-Guinea",
+      "name": "Papoea-Nieuw-Guinea",
+      "text": "Dit is de vlag van Papoea-Nieuw-Guinea. Papoea-Nieuw-Guinea heeft regenwoudbergen, koraalriffen en vele vogelsoorten.",
+      "countryCode": "pg",
+      "region": "Oceanië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/pg"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-papoea-nieuw-guinea.mp3",
+      "sha256": "78e3e0ad6e5ae33f33ce917387520b81ab43ac073b6eeced452766f81d50e527"
+    },
+    {
+      "key": "country:Filipijnen",
+      "name": "Filipijnen",
+      "text": "Dit is de vlag van Filipijnen. De Filipijnen bestaan uit duizenden eilanden met vulkanen, regenwoud en koraalriffen.",
+      "countryCode": "ph",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/ph"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-filipijnen.mp3",
+      "sha256": "4a3ed805c2355ea3aca3d48b9bb1ef39af8b7cdaaf6b90dc468c67d2dfcae011"
+    },
+    {
+      "key": "country:Pakistan",
+      "name": "Pakistan",
+      "text": "Dit is de vlag van Pakistan. Pakistan heeft hoge berggebieden in het noorden en de lange Indus-rivier.",
+      "countryCode": "pk",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/pk"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-pakistan.mp3",
+      "sha256": "8a2a0ff8d7ff1177bca210c989ee5b34ef3cc4f233bcded3e96af3b8d52b13ba"
+    },
+    {
+      "key": "country:Palestina",
+      "name": "Palestina",
+      "text": "Dit is de vlag van Palestina. Palestina heeft historische steden, heuvels en een Middellandse Zeekust.",
+      "countryCode": "ps",
+      "region": "Azië",
+      "sources": [
+        "https://www.un.org/unispal/"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-palestina.mp3",
+      "sha256": "cb889002faad38c5124ef404d3dd82cd3839a243eefb379feda03ec0b78e549b"
+    },
+    {
+      "key": "country:Palau",
+      "name": "Palau",
+      "text": "Dit is de vlag van Palau. Palau heeft koraalriffen, rotsachtige eilanden en het unieke Jellyfish Lake.",
+      "countryCode": "pw",
+      "region": "Oceanië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/pw"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-palau.mp3",
+      "sha256": "1b0038b2fd64bc6aa59e63d9d50f365e679ff24c463733335f332321902cdb4d"
+    },
+    {
+      "key": "country:Paraguay",
+      "name": "Paraguay",
+      "text": "Dit is de vlag van Paraguay. Paraguay ligt zonder kust tussen rivieren, graslanden en droge bossen.",
+      "countryCode": "py",
+      "region": "Zuid-Amerika",
+      "sources": [
+        "https://www.britannica.com/place/Paraguay"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-paraguay.mp3",
+      "sha256": "de9c2599fd4557aa2a28359c2333e9340b8ecaf16ea2840ab3f42d0d63d52141"
+    },
+    {
+      "key": "country:Qatar",
+      "name": "Qatar",
+      "text": "Dit is de vlag van Qatar. Qatar is een woestijnschiereiland in de Perzische Golf.",
+      "countryCode": "qa",
+      "region": "Azië",
+      "sources": [
+        "https://www.britannica.com/place/Qatar"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-qatar.mp3",
+      "sha256": "1881cae3d41884ad1ff87d85a0229947cb5815dcb8c836c23c823e45ff8984cc"
+    },
+    {
+      "key": "country:Rwanda",
+      "name": "Rwanda",
+      "text": "Dit is de vlag van Rwanda. Rwanda wordt het land van duizend heuvels genoemd en heeft berggorilla’s.",
+      "countryCode": "rw",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/rw"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-rwanda.mp3",
+      "sha256": "b13024de50c384243b760724b3cfd3c2edc7c8e5c5a39e3c5a247692d8afb165"
+    },
+    {
+      "key": "country:Saudi-Arabië",
+      "name": "Saudi-Arabië",
+      "text": "Dit is de vlag van Saudi-Arabië. Saudi-Arabië heeft uitgestrekte woestijnen, berggebieden en lange kusten.",
+      "countryCode": "sa",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/sa"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-saudi-arabie.mp3",
+      "sha256": "13108f44209b38467ff348c72aec58816c0fd46e149d561d2e26134819f46929"
+    },
+    {
+      "key": "country:Salomonseilanden",
+      "name": "Salomonseilanden",
+      "text": "Dit is de vlag van Salomonseilanden. De Salomonseilanden hebben regenwoud, vulkanische eilanden en grote koraalriffen.",
+      "countryCode": "sb",
+      "region": "Oceanië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/sb"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-salomonseilanden.mp3",
+      "sha256": "2bff799ae914f18c1a40465f16e174111b0cb55167da8123d5157c4a273b9bf7"
+    },
+    {
+      "key": "country:Seychellen",
+      "name": "Seychellen",
+      "text": "Dit is de vlag van Seychellen. De Seychellen hebben granieteilanden, koraalriffen en reuzenschildpadden.",
+      "countryCode": "sc",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/sc"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-seychellen.mp3",
+      "sha256": "5fab45b1422c3d41748b45fdb40ffb31f0354658883995d077651343dd6d222b"
+    },
+    {
+      "key": "country:Soedan",
+      "name": "Soedan",
+      "text": "Dit is de vlag van Soedan. Soedan heeft woestijn, oude piramides en rivieren die bij Khartoem samenkomen.",
+      "countryCode": "sd",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/sd"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-soedan.mp3",
+      "sha256": "7be0d4062048d5d6acdc3f2f1a9ee275ca0115cdc25a76dcb2fcb2d9d4d28e8f"
+    },
+    {
+      "key": "country:Singapore",
+      "name": "Singapore",
+      "text": "Dit is de vlag van Singapore. Singapore is een stadstaat op eilanden met een grote haven, tuinen en natuurgebieden.",
+      "countryCode": "sg",
+      "region": "Azië",
+      "sources": [
+        "https://www.nparks.gov.sg/visit/parks"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-singapore.mp3",
+      "sha256": "8fc538ec2a2625c5e6f93722fdb0f51d90b691b3bf282de52717fbac089c1f2f"
+    },
+    {
+      "key": "country:Sierra Leone",
+      "name": "Sierra Leone",
+      "text": "Dit is de vlag van Sierra Leone. Sierra Leone heeft heuvels, regenwoud, mangroven en brede Atlantische stranden.",
+      "countryCode": "sl",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/sl"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-sierra-leone.mp3",
+      "sha256": "bdbdf8e906a61c4ec0a03382da37ea5120a6a90962608f2843a694752982f536"
+    },
+    {
+      "key": "country:Senegal",
+      "name": "Senegal",
+      "text": "Dit is de vlag van Senegal. Senegal heeft Atlantische kust, rivieren, vogels en het roze Lac Rose.",
+      "countryCode": "sn",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/sn"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-senegal.mp3",
+      "sha256": "a49e42e9a03f96493fab7c913300154e4347b5fc198665954aafdfa57e3c6967"
+    },
+    {
+      "key": "country:Somalië",
+      "name": "Somalië",
+      "text": "Dit is de vlag van Somalië. Somalië heeft een lange kust aan de Indische Oceaan en droge binnenlanden.",
+      "countryCode": "so",
+      "region": "Afrika",
+      "sources": [
+        "https://www.britannica.com/place/Somalia"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-somalie.mp3",
+      "sha256": "c0d3f0940b548e378d1ef78a1243fef88c8d4ba1aea31ff8b5f811c47150847a"
+    },
+    {
+      "key": "country:Suriname",
+      "name": "Suriname",
+      "text": "Dit is de vlag van Suriname. Suriname heeft een groot gebied met tropisch regenwoud, rivieren en brede kust.",
+      "countryCode": "sr",
+      "region": "Zuid-Amerika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/sr"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-suriname.mp3",
+      "sha256": "fc1aec5df9e0f29e0afc63db508d9c3a45108bd7d635f857bccacaad9384287a"
+    },
+    {
+      "key": "country:Zuid-Soedan",
+      "name": "Zuid-Soedan",
+      "text": "Dit is de vlag van Zuid-Soedan. Zuid-Soedan heeft grote savannes en het natte moerasgebied de Sudd.",
+      "countryCode": "ss",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/ss"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-zuid-soedan.mp3",
+      "sha256": "048dd761477d0577513096adffb2389032062d6b93d47a611c191ad0be787e8f"
+    },
+    {
+      "key": "country:São Tomé en Principe",
+      "name": "São Tomé en Principe",
+      "text": "Dit is de vlag van São Tomé en Principe. São Tomé en Principe zijn vulkanische eilanden met regenwoud en cacao-plantages.",
+      "countryCode": "st",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/st"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-so-tome-en-principe.mp3",
+      "sha256": "db2f5591f716d491e58ae9fb8da775e463e2d187ff2beb000694b84196697240"
+    },
+    {
+      "key": "country:El Salvador",
+      "name": "El Salvador",
+      "text": "Dit is de vlag van El Salvador. El Salvador heeft vulkanen, bergmeren en een lange Stille Oceaankust.",
+      "countryCode": "sv",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://www.britannica.com/place/El-Salvador"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-el-salvador.mp3",
+      "sha256": "ade829a9d3a5f898af88879fdf9f8f1793716a6e4b286da96912f574adb720d2"
+    },
+    {
+      "key": "country:Syrië",
+      "name": "Syrië",
+      "text": "Dit is de vlag van Syrië. Syrië heeft oude steden, woestijngebieden en bergen langs de Middellandse Zee.",
+      "countryCode": "sy",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/sy"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-syrie.mp3",
+      "sha256": "d8e2c101e9ae6aee2330226065fbc251da465743533f11863367f1d951ba5a72"
+    },
+    {
+      "key": "country:Eswatini",
+      "name": "Eswatini",
+      "text": "Dit is de vlag van Eswatini. Eswatini heeft bergland, dalen en natuurgebieden met wilde dieren.",
+      "countryCode": "sz",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/sz"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-eswatini.mp3",
+      "sha256": "4087b6dcec9de6665305956f98301bffea9b17a615360ca6e8e6f785a6581582"
+    },
+    {
+      "key": "country:Tsjaad",
+      "name": "Tsjaad",
+      "text": "Dit is de vlag van Tsjaad. Tsjaad heeft woestijn in het noorden en het Tsjaadmeer in het westen.",
+      "countryCode": "td",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/td"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-tsjaad.mp3",
+      "sha256": "918164c70fa24ce5d62d8ae4ddad78b1726a66407f9a074b534b08a1ffae6e48"
+    },
+    {
+      "key": "country:Togo",
+      "name": "Togo",
+      "text": "Dit is de vlag van Togo. Togo is een smal land met kust, heuvels en savanne in het noorden.",
+      "countryCode": "tg",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/tg"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-togo.mp3",
+      "sha256": "ff52c23fea2e6a2455c5306d756a73ff1a5c109f1604c1b3e426dda25733d208"
+    },
+    {
+      "key": "country:Thailand",
+      "name": "Thailand",
+      "text": "Dit is de vlag van Thailand. Thailand heeft tropische eilanden, regenwouden, rivieren en oude tempels.",
+      "countryCode": "th",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/th"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-thailand.mp3",
+      "sha256": "96e910b9814c5ad7dca523d371f1fc1ab8494c393a8bf67e7d8947f0ffd795a2"
+    },
+    {
+      "key": "country:Tadzjikistan",
+      "name": "Tadzjikistan",
+      "text": "Dit is de vlag van Tadzjikistan. Tadzjikistan heeft bergpassen, gletsjers en diepe bergmeren.",
+      "countryCode": "tj",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/tj"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-tadzjikistan.mp3",
+      "sha256": "52a030fff8c316dfb098a9638b45d8a5ec0dabd6d253d2e555341a6118f89409"
+    },
+    {
+      "key": "country:Oost-Timor",
+      "name": "Oost-Timor",
+      "text": "Dit is de vlag van Oost-Timor. Oost-Timor ligt op het eiland Timor, met bergdalen, tropische kusten en kleurrijke riffen.",
+      "countryCode": "tl",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/tl"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-oost-timor.mp3",
+      "sha256": "dedc59cea87788413eacbb86c02bd75fafc563c12b4edcca2f40ffae882105c3"
+    },
+    {
+      "key": "country:Turkmenistan",
+      "name": "Turkmenistan",
+      "text": "Dit is de vlag van Turkmenistan. Turkmenistan heeft woestijn, oude oasesteden en de brandende Darvaza-gaskrater.",
+      "countryCode": "tm",
+      "region": "Azië",
+      "sources": [
+        "https://www.britannica.com/place/Turkmenistan"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-turkmenistan.mp3",
+      "sha256": "674e0fac92771c96cbb855ced0c670693037ca1606c40b62f42bf2af0d8e322b"
+    },
+    {
+      "key": "country:Tunesië",
+      "name": "Tunesië",
+      "text": "Dit is de vlag van Tunesië. Tunesië heeft Middellandse Zeestranden, Atlasheuvels en Sahara-landschap.",
+      "countryCode": "tn",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/tn"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-tunesie.mp3",
+      "sha256": "57231edf4ca4bc5150f6b263d1376e27ad2fbbdde4785f31bb0d0ea792ae2f02"
+    },
+    {
+      "key": "country:Tonga",
+      "name": "Tonga",
+      "text": "Dit is de vlag van Tonga. Tonga bestaat uit eilandgroepen met koraalstranden, vulkanen en walvissen.",
+      "countryCode": "to",
+      "region": "Oceanië",
+      "sources": [
+        "https://www.britannica.com/place/Tonga"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-tonga.mp3",
+      "sha256": "208e6fe969c3e3493221274d3a4a2b37a6a871aa54e29806524f5b5314876b57"
+    },
+    {
+      "key": "country:Trinidad en Tobago",
+      "name": "Trinidad en Tobago",
+      "text": "Dit is de vlag van Trinidad en Tobago. Trinidad en Tobago hebben regenwoud, mangroven, vogels en koraalriffen.",
+      "countryCode": "tt",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/tt"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-trinidad-en-tobago.mp3",
+      "sha256": "2eaf28fb122ad96abdef2c3d79cc5ca4c55dbefee6b0586bd00af21d9c281df4"
+    },
+    {
+      "key": "country:Tuvalu",
+      "name": "Tuvalu",
+      "text": "Dit is de vlag van Tuvalu. Tuvalu bestaat uit lage koraaleilanden in de Stille Oceaan.",
+      "countryCode": "tv",
+      "region": "Oceanië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/tv"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-tuvalu.mp3",
+      "sha256": "404e3fa698e8f4719a16adbf722286c1874da6d104afb03c54459b61ea34d8d4"
+    },
+    {
+      "key": "country:Taiwan",
+      "name": "Taiwan",
+      "text": "Dit is de vlag van Taiwan. Taiwan heeft hoge bergen, warme bronnen en kusten rond een bergachtig eiland.",
+      "countryCode": "tw",
+      "region": "Azië",
+      "sources": [
+        "https://eng.taiwan.net.tw/"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-taiwan.mp3",
+      "sha256": "5db01986c74ca4c60f99880d932290d23644282b940b51e3650234024bef63f2"
+    },
+    {
+      "key": "country:Tanzania",
+      "name": "Tanzania",
+      "text": "Dit is de vlag van Tanzania. Tanzania heeft Mount Kilimanjaro, de Serengeti en het meer Victoria.",
+      "countryCode": "tz",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/tz"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-tanzania.mp3",
+      "sha256": "39bd90493489394e305f9e0c9d38137100b8f6143c805f4eb6cf61c58e01f767"
+    },
+    {
+      "key": "country:Oeganda",
+      "name": "Oeganda",
+      "text": "Dit is de vlag van Oeganda. Oeganda heeft bergregenwouden, grote meren en berggorilla’s.",
+      "countryCode": "ug",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/ug"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-oeganda.mp3",
+      "sha256": "221733bbfd8e531eb6a6ec90584e4aab0719dff9bce5389f16376914c6c2e0e1"
+    },
+    {
+      "key": "country:Verenigde Staten",
+      "name": "Verenigde Staten",
+      "text": "Dit is de vlag van Verenigde Staten. De Verenigde Staten hebben hoge bergen, woestijnen, grote meren en de Grand Canyon.",
+      "countryCode": "us",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://www.nps.gov/index.htm"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-verenigde-staten.mp3",
+      "sha256": "5c599ee7a32139fc0a4a8e4644332f74caaa398652cfb3809206d13c6f85c555"
+    },
+    {
+      "key": "country:Uruguay",
+      "name": "Uruguay",
+      "text": "Dit is de vlag van Uruguay. Uruguay heeft lange Atlantische stranden, grasvlakten en heuvelachtig binnenland.",
+      "countryCode": "uy",
+      "region": "Zuid-Amerika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/uy"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-uruguay.mp3",
+      "sha256": "c76bb517233e9395e23296d8c3e14d670ed33d31c81fa3a443ec7d6fc10a0d85"
+    },
+    {
+      "key": "country:Oezbekistan",
+      "name": "Oezbekistan",
+      "text": "Dit is de vlag van Oezbekistan. Oezbekistan heeft oude steden als Samarkand, met kleurrijke mozaïeken en koepels.",
+      "countryCode": "uz",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/uz"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-oezbekistan.mp3",
+      "sha256": "120242337c4420f43b8debba67eaf1b95ebe342e7c24a7b7d8693a2c0ef27aac"
+    },
+    {
+      "key": "country:Saint Vincent en de Grenadines",
+      "name": "Saint Vincent en de Grenadines",
+      "text": "Dit is de vlag van Saint Vincent en de Grenadines. Dit eilandrijk heeft vulkanische bergen en vele kleine Caribische eilanden.",
+      "countryCode": "vc",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/vc"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-saint-vincent-en-de-grenadines.mp3",
+      "sha256": "dce04894c5f33a46c48775f0d71c8f22037d89d4fbbb67a226511aa3e946f762"
+    },
+    {
+      "key": "country:Venezuela",
+      "name": "Venezuela",
+      "text": "Dit is de vlag van Venezuela. Venezuela heeft Amazonewoud, Caribische kusten en de hoge Angel Falls.",
+      "countryCode": "ve",
+      "region": "Zuid-Amerika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/ve"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-venezuela.mp3",
+      "sha256": "b64950abd45d6ef654a46e0427c58f0943601e43a8c6f361e02ad6bcdc453ee1"
+    },
+    {
+      "key": "country:Vietnam",
+      "name": "Vietnam",
+      "text": "Dit is de vlag van Vietnam. Vietnam heeft rijstvelden, hoge bergen en kalksteeneilanden in Ha Long Bay.",
+      "countryCode": "vn",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/vn"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-vietnam.mp3",
+      "sha256": "6a053c377f77bc4206546339b3bf9ef90fa423c3dae68782c39aa635bfd41953"
+    },
+    {
+      "key": "country:Vanuatu",
+      "name": "Vanuatu",
+      "text": "Dit is de vlag van Vanuatu. Vanuatu heeft vulkanische eilanden, regenwoud en warme koraalwateren.",
+      "countryCode": "vu",
+      "region": "Oceanië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/vu"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-vanuatu.mp3",
+      "sha256": "f54ad3ae938b8f6b4bd6ba581a474f33a497bfcd2f0bd2aa003b6663eb6486cf"
+    },
+    {
+      "key": "country:Samoa",
+      "name": "Samoa",
+      "text": "Dit is de vlag van Samoa. Samoa heeft vulkanische eilanden met regenwoud, watervallen en warme stranden.",
+      "countryCode": "ws",
+      "region": "Oceanië",
+      "sources": [
+        "https://www.britannica.com/place/Samoa"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "country-samoa.mp3",
+      "sha256": "23f895e10b482bf1de8c1b6ad83e521fa788917bfa6363b63401d5f2fd15fa7c"
+    },
+    {
+      "key": "country:Jemen",
+      "name": "Jemen",
+      "text": "Dit is de vlag van Jemen. Jemen heeft woestijn, oude torenhuizen en het bijzondere eiland Socotra.",
+      "countryCode": "ye",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/ye"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "country-jemen.mp3",
+      "sha256": "6dedb4c183c720afc51bc24b7f861e869409a79798d8b7a18fc18da55155db41"
+    },
+    {
+      "key": "country:Zambia",
+      "name": "Zambia",
+      "text": "Dit is de vlag van Zambia. Zambia heeft de Victoriawatervallen, savannes, rivieren en veel dierenparken.",
+      "countryCode": "zm",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/zm"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "country-zambia.mp3",
+      "sha256": "bab5abda024e9aee8c322805a37c87f27687e14bb9f8239d70f4f52fb02661c2"
+    },
+    {
+      "key": "country:Zimbabwe",
+      "name": "Zimbabwe",
+      "text": "Dit is de vlag van Zimbabwe. Zimbabwe heeft oude ruïnes van stenen muren, savannes en wildparken.",
+      "countryCode": "zw",
+      "region": "Afrika",
+      "sources": [
+        "https://whc.unesco.org/en/statesparties/zw"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "country-zimbabwe.mp3",
+      "sha256": "6292b92843fb9b841ddd26e3b803224dcd4a7f93b7b7ece92486fb706829cd0e"
+    },
+    {
+      "key": "territory:Aruba",
+      "name": "Aruba",
+      "text": "Dit is de vlag van Aruba. In natuurpark Arikok vind je cactussen, rotsen en een ruige kust. Aruba ligt in het zonnige zuiden van de Cariben.",
+      "countryCode": "aw",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://www.aruba.com/us/our-island"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "territory-aruba.mp3",
+      "sha256": "945c3624f502d0b7fa8dd44557129c6e8309e8904ff01c0890f9047c48b91e05"
+    },
+    {
+      "key": "territory:Bonaire",
+      "name": "Bonaire",
+      "text": "Dit is de vlag van Bonaire. Onder de golven van Bonaire liggen kleurrijke koraalriffen. Het eiland beschermt een groot zeereservaat waar vissen en zeeschildpadden leven.",
+      "countryCode": "bq-bo",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://stinapabonaire.org/bonaire-national-marine-park/"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "territory-bonaire.mp3",
+      "sha256": "cc06e5ee6e6244802875bd5b7e0ae4e021345b659114e947bca21aea72882568"
+    },
+    {
+      "key": "territory:Curaçao",
+      "name": "Curaçao",
+      "text": "Dit is de vlag van Curaçao. In Willemstad staan kleurrijke huizen langs een natuurlijke haven. De historische binnenstad laat zien hoe Nederlandse bouwstijlen zijn aangepast aan het Caribische klimaat.",
+      "countryCode": "cw",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://whc.unesco.org/en/list/819/"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "territory-curacao.mp3",
+      "sha256": "6fd0516387b1dbdb210b2d6c6e641f25016300d286da0c2a0157a86f180f0735"
+    },
+    {
+      "key": "territory:Sint Maarten",
+      "name": "Sint Maarten",
+      "text": "Dit is de vlag van Sint Maarten. Op Sint Maarten liggen stranden aan zowel de Caribische Zee als de Atlantische Oceaan. Het eiland deelt zijn land met het Franse Saint-Martin.",
+      "countryCode": "sx",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://www.visitstmaarten.com/beaches/"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "territory-sint-maarten.mp3",
+      "sha256": "b9db4fcbb89c0dee49a02a617b5ae38dd48161e16b5565fa85ebaa571f689c30"
+    },
+    {
+      "key": "territory:Saba",
+      "name": "Saba",
+      "text": "Dit is de vlag van Saba. Saba is een steile vulkanische eilandtop. Een wandelpad klimt naar Mount Scenery, de hoogste top van het Koninkrijk der Nederlanden.",
+      "countryCode": "bq-sa",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://www.sabatourism.com/mount-scenery/"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "territory-saba.mp3",
+      "sha256": "24c37b813fbe4c5d530fc8839c25b4db863407bcc6435da1178aba1608ce4b87"
+    },
+    {
+      "key": "territory:Sint Eustatius",
+      "name": "Sint Eustatius",
+      "text": "Dit is de vlag van Sint Eustatius. Boven Sint Eustatius ligt de groene krater van de slapende vulkaan The Quill. In de krater kun je door tropisch bos wandelen.",
+      "countryCode": "bq-se",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://www.statiagovernment.com/",
+        "https://www.statiapark.org/"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "territory-sint-eustatius.mp3",
+      "sha256": "915a3d15941c71e00778ec9a15b4dedcd909e3d112740a5b6c4b8e3da0453b13"
+    },
+    {
+      "key": "territory:Groenland",
+      "name": "Groenland",
+      "text": "Dit is de vlag van Groenland. Een enorme ijskap bedekt het grootste deel van Groenland. Aan de kust liggen kleurrijke dorpen en fjorden waar ijsbergen langzaam naar zee drijven.",
+      "countryCode": "gl",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://visitgreenland.com/"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "territory-groenland.mp3",
+      "sha256": "330beb1db6c6fadc668476be08c60e2aa45eba6827b7440d862bed4e31010606"
+    },
+    {
+      "key": "territory:Faeröer",
+      "name": "Faeröer",
+      "text": "Dit is de vlag van Faeröer. De Faeröer bestaan uit achttien eilanden in de Noord-Atlantische Oceaan. Tunnels, zelfs tunnels onder zee, verbinden verschillende eilanden met elkaar.",
+      "countryCode": "fo",
+      "region": "Europa",
+      "sources": [
+        "https://visitfaroeislands.com/en/plan-your-stay/getting-around"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "territory-faeroer.mp3",
+      "sha256": "b47935fd05378eed86f61e2cbccf7aeea89727b0ff4129c0ff4228d99d22c737"
+    },
+    {
+      "key": "territory:Puerto Rico",
+      "name": "Puerto Rico",
+      "text": "Dit is de vlag van Puerto Rico. In het bergachtige El Yunque groeien tropische bomen en varens. Watervallen en beekjes stromen door dit bijzondere regenwoud.",
+      "countryCode": "pr",
+      "region": "Noord-Amerika",
+      "sources": [
+        "https://www.fs.usda.gov/elyunque"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "territory-puerto-rico.mp3",
+      "sha256": "2306d3e5fe3e6c6a205705c212f2d24f83e9f4f527ae8883524ed8136026e787"
+    },
+    {
+      "key": "territory:Hongkong",
+      "name": "Hongkong",
+      "text": "Dit is de vlag van Hongkong. Veerboten varen over Victoria Harbour tussen de wolkenkrabbers van Hongkong en de heuvels aan de overkant. Na zonsondergang lichten de gebouwen op aan het water.",
+      "countryCode": "hk",
+      "region": "Azië",
+      "sources": [
+        "https://www.discoverhongkong.com/eng/attractions.html"
+      ],
+      "voice": "nl-NL-Wavenet-G",
+      "gender": "Man",
+      "technology": "WaveNet",
+      "filename": "territory-hongkong.mp3",
+      "sha256": "aeb4450b5a48e5ceae9ce7da5a574ce743a7e8cd06819956e40128d149832189"
+    },
+    {
+      "key": "territory:Macau",
+      "name": "Macau",
+      "text": "Dit is de vlag van Macau. In Macau staan Chinese tempels naast Portugese kerken. De historische binnenstad laat zien hoe oosterse en westerse bouwkunst samenkomen.",
+      "countryCode": "mo",
+      "region": "Azië",
+      "sources": [
+        "https://whc.unesco.org/en/list/1110/"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Aoede",
+      "gender": "Vrouw",
+      "technology": "Chirp 3 HD",
+      "filename": "territory-macau.mp3",
+      "sha256": "53fa5c58861f764f09b066e9bbbde0bc83ebbb28d97abb79ad3cf041879cdfec"
+    },
+    {
+      "key": "territory:Gibraltar",
+      "name": "Gibraltar",
+      "text": "Dit is de vlag van Gibraltar. Op de Rots van Gibraltar leven berberapen, de enige wilde apen in Europa. Vanaf de hoge rots kijk je uit over de Straat van Gibraltar.",
+      "countryCode": "gi",
+      "region": "Europa",
+      "sources": [
+        "https://www.visitgibraltar.gi/see-and-do"
+      ],
+      "voice": "nl-NL-Chirp3-HD-Achird",
+      "gender": "Man",
+      "technology": "Chirp 3 HD",
+      "filename": "territory-gibraltar.mp3",
+      "sha256": "2075473f11b2666c139c372f8ec778bbc4fa706d0dd6e6d89563c1de494f200a"
+    },
+    {
+      "key": "region:Antarctica",
+      "name": "Antarctica",
+      "text": "Antarctica is het koudste continent en ligt onder een dikke laag ijs. Op en rond het ijs leven pinguïns en zeehonden. Wetenschappers onderzoeken hier het klimaat en de natuur. Antarctica heeft geen landen en geen officiële nationale vlag. True South is een voorgesteld, onofficieel vlagontwerp.",
+      "countryCode": "aq",
+      "region": "Antarctica",
+      "sources": [
+        "https://www.ats.aq/e/antarctica.html",
+        "https://www.ats.aq/e/science.html",
+        "https://www.antarctica.gov.au/about-antarctica/animals/penguins/",
+        "https://www.antarctica.gov.au/about-antarctica/animals/seals/",
+        "https://www.fotw.info/flags/aq!true.html",
+        "https://commons.wikimedia.org/wiki/File:True_South_Antarctic_Flag.svg"
+      ],
+      "voice": "nl-NL-Wavenet-F",
+      "gender": "Vrouw",
+      "technology": "WaveNet",
+      "filename": "region-antarctica.mp3",
+      "sha256": "00ba6acae041e3af19b4b703710ff3ef1d5b5df24f8eaff2e8f94e28e027fbb3"
     },
     {
       "key": "planet:Zon",
